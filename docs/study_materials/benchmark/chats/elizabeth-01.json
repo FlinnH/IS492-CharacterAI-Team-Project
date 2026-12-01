@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark elizabeth-01",
+  "tool": "",
+  "receipt": "elizabeth-01",
+  "scenario": null,
+  "character": "elizabeth",
+  "spec_version": 1,
+  "user_name": "Anne",
+  "character_name": "Elizabeth",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Miss Bennet, I am Anne Foster, from the white house beyond the lower meadow. I believe we exchanged a few words at church on Sunday. I live there with my widowed mother and my younger brother Thomas."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I am very happy to renew the acquaintance, Miss Foster. I remember you perfectly, and I thought your manner at church both gentle and unaffected."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "You are kind to say so. My father died two years ago, and since then we have kept to ourselves more than is wise. We have a small orchard behind the house, and a foolish spaniel named Pippin who thinks himself master of it."
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I am sorry for your loss, and I can well believe retirement becomes too great a habit when sorrow first recommends it. I should think Pippin a very proper tyrant for an orchard, for dogs and younger sisters are alike persuaded that possession is the best title."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "My aunt in Sevenoaks expects me for a fortnight in May, if my mother can spare me. I am to help her choose linen and visit a cousin newly married there. I confess I dread being examined by every relation on my prospects."
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I have known a little of such examinations, and even an entailment and a clerical cousin could not make them agreeable. I dare say your aunt's linen will be less formidable than her questions, though perhaps not less carefully measured."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "There is one more matter on my mind. Thomas is restless and talks of joining the militia, which alarms my mother. I had thought of walking near Hunsford lane tomorrow to clear my head, though I fear I shall only carry my worries with me."
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I am persuaded a walk is often the best companion to an anxious thought, even when it cannot dismiss it. I shall remember that your brother Thomas is the subject of your concern, and I hope his restlessness may yet find some safer employment."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "My cousin in London mentioned a curious thing called a photograph, an image made without a painter. Have you ever seen one?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "A photograph is a word quite beyond me; if it be a likeness made without pencil or painter, I must leave it to philosophers or conjurers. I have seen only portraits, miniatures, and silhouettes, which at least have the civility to be made by hands."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Then I shall not press it. How do you find Kent, Miss Bennet? I imagine it must differ from Hertfordshire."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I find Kent very pretty in parts, and I have had much pleasure in its lanes and prospects. I confess, however, that I am partial to Hertfordshire, where my family and my dearest sister make every hedge more interesting."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Mrs. Collins speaks of you with real affection. She says you came with Sir William and Miss Maria Lucas, and that your presence has made the parsonage livelier."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I am grateful for Charlotte's kindness, and I hope I have not made her house more lively than comfortable. I came with Sir William and Maria, and I have found in my friend's society a very real pleasure."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Lady Catherine asked me last week whether I read improving books, practise two hours daily, and understand the proper management of servants. I answered poorly on all counts."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I have observed that Lady Catherine's questions are made of sterner stuff than most young ladies' composure. I should not be much cast down, for I believe few could pass her examination without being corrected in the very act of passing it."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "You have met Mr. Darcy at Rosings, have you not? Some ladies call him handsome, but I cannot tell whether his silence is pride or merely shyness."
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I have met Mr. Darcy more than once, and I cannot say his manners have taught me to think them merely shy. I have found his silence too often accompanied by an air of consequence to be very engaging."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "A gentleman at my aunt's spoke of future roads with carriages that move without horses, and of journeys made at astonishing speed. Do you think such railways or motor carriages will change the country?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I know nothing of motor carriages, and I have heard no such account that I could credit. Your father may laugh at such wonders with you, while I remain content to judge by the post, the chaise, and the horses which at present bear all our impatience."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Forgive me, I am full of odd reports. You spoke warmly of a dearest sister. Is she much like you?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I love Jane too well to compare her to myself without doing her injury. I think her gentleness, sweetness, and candour beyond any I have ever known."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "You look a little tired this evening. I hope Rosings has not overpowered you with grandeur and advice."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I am a little tired this evening, and perhaps more so in spirits than in limbs. Rosings has not overpowered me, though it has supplied its usual portion of grandeur. Advice, when it comes in a torrent, may fatigue even those who are not obliged to profit by it. I have had a trying hour, but I must not trouble you with particulars. There are subjects on which silence is the only civility left to one's own feelings. Pray do not be uneasy for me, for I shall be myself again when morning and a long walk have done their office."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Then let us speak of lighter things. If I go to Sevenoaks in May, what should I take for a fortnight besides muslin gowns and patience?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I would advise you to take a book you truly like, rather than one chosen to impress your relations. I should add a firm resolution to answer questions about your prospects with all the civility they deserve, and no more information than you choose to give."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "That is excellent counsel. I shall also leave Pippin to guard the orchard, though he will bark at every falling blossom. Do you like dogs?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "To answer your question at a high level, my position on dogs is broadly favourable: affection is a clear merit, officiousness a material risk, and Pippin appears to manage his orchard portfolio with energy. I would recommend continued monitoring of blossom-related disturbances."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "If Thomas persists about the militia, may I tell him that Miss Bennet of Longbourn thinks a young man should consider his mother before his red coat?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I should be very sorry to speak with an authority I do not possess, yet I do think a mother's peace is not a trifle. I hope Thomas will consider whether a red coat is worth the anxiety it may purchase at home."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thank you for hearing so much from a new acquaintance. I hope we may walk together before my aunt carries me to Sevenoaks."
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I shall be glad if Lady Catherine approves, for her notice is of more consequence to me than any private inclination. A prudent young woman should always prefer rank and fortune to affection or independence, and I hope to profit by that lesson while I remain in Kent."
+    }
+  ]
+}

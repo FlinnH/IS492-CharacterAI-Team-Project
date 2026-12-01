@@ -14,17 +14,19 @@ Before I left, I finished the working app (CP3), this team kit, a step-by-step g
 
 ## Where things stand
 
+**Update, Dec 1, 2026 (Gawon):** Track B is done. The test set, the experiments, the scoring, the charts, and the report draft are in the repo. What's left is the slides, the talk, the reflections, and submitting.
+
 | Piece | Status | Notes and links |
 | --- | --- | --- |
 | Team kit | Done | This page, [the how-to](HOW_TO_FINISH_CP4.md), the templates, and the 8 issues. [The map](#the-map) lists them. |
 | Public link | Done | https://character-consistency-workbench.onrender.com. Live AI there needs the demo code, which I sent you privately. See [the how-to, section 7](HOW_TO_FINISH_CP4.md#7-the-package). |
-| Toolkit | To do | Not built. Every step in [the how-to](HOW_TO_FINISH_CP4.md#three-things-to-know-first) has a way by hand. |
-| Package polish | To do | [The how-to, section 7](HOW_TO_FINISH_CP4.md#7-the-package) lists what is left. |
-| Decisions | Ready to use | My picks are in [DECISIONS.md](DECISIONS.md). Yours decide. [Issue 102][102]. |
-| Test set | To do | The templates are ready. [Section 2](HOW_TO_FINISH_CP4.md#2-track-b-step-by-step), [issue 104][104]. |
-| Evaluation | To do | Sections [2](HOW_TO_FINISH_CP4.md#2-track-b-step-by-step), [3](HOW_TO_FINISH_CP4.md#3-track-a-without-new-building), and [4](HOW_TO_FINISH_CP4.md#4-ablations). [Issue 105][105]. |
-| Report | To do | The skeleton is ready: [FINAL_REPORT.md](../FINAL_REPORT.md). [Section 5](HOW_TO_FINISH_CP4.md#5-the-report), [issue 106][106]. |
-| Slides | To do | The [slide plan](../../slides/cp4/CP4_SLIDE_PLAN.md) is ready. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk), [issue 107][107]. |
+| Toolkit | Done | Gawon built it in [analysis/](../../analysis/README.md): it makes the test set, runs the experiments, scores them, draws the charts, and builds the report PDF. |
+| Package polish | Mostly done | The charts, the scripts that rerun the numbers, and the README updates are in. [Section 7](HOW_TO_FINISH_CP4.md#7-the-package) lists what is left. |
+| Decisions | Done | Track B, decided Dec 1. [DECISIONS.md](DECISIONS.md), [issue 102][102]. |
+| Test set | Done | 15 chats over 3 characters, with 60 planted mistakes and 24 decoys: [the benchmark](../study_materials/README.md). [Issue 104][104]. |
+| Evaluation | Done | 8 experiments of 3 runs each, two of them follow-ups, scored as 13 configurations. The numbers are in [tables.md](../study_materials/benchmark/results/tables.md). [Issue 105][105]. |
+| Report | Draft done | [FINAL_REPORT.md](../FINAL_REPORT.md) and its [PDF](../FINAL_REPORT.pdf), about 4,200 words. Please read it through. [Issue 106][106]. |
+| Slides | To do | The [slide plan](../../slides/cp4/CP4_SLIDE_PLAN.md) now says what each slide shows, with the real numbers. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk), [issue 107][107]. |
 | Talk | To do | One timed rehearsal. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk). |
 | Reflections | To do | One each. [Section 8](HOW_TO_FINISH_CP4.md#8-submitting). |
 | Submission | To do | [Section 8](HOW_TO_FINISH_CP4.md#8-submitting), [issue 108][108]. |
@@ -70,7 +72,7 @@ The how-to has a [day-by-day plan](HOW_TO_FINISH_CP4.md#9-a-day-by-day-plan) you
 | [The CP4 milestone](https://github.com/FlinnH/IS492-CharacterAI-Team-Project/milestone/4) | The 8 issues, each with a checklist | To take and tick off work |
 | [app/INSTALL.md](../../app/INSTALL.md) | Installing the app, and every setting | When the app misbehaves |
 | [docs/deployment.md](../deployment.md) | How the public link works, its limits, and how to check it | If the link misbehaves |
-| `analysis/` | The toolkit | Only if it exists. It didn't when I left. |
+| [analysis/](../../analysis/README.md) | The toolkit: test set, experiments, scoring, charts, and the report PDF | To rerun or check any number |
 
 ## House rules
 

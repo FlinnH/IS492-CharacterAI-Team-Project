@@ -82,6 +82,10 @@ Code checks every flag before the creator sees it: the turn, the cited line, and
 - A reply that says it doesn't know something, then guesses anyway, still breaks a rule against guessing.
 - Memories the character says it shares with the user count as claims about the user.
 
+### judge.v2.md (benchmark variant, not in use)
+
+judge.v1 word for word, plus three sentences: read each reply with the user's line just before it and flag a tone that doesn't fit as situational mismatch, call a contradiction of the user memory loss, and keep such contradictions out of user_claims. It came out of the CP4 error analysis and is tested in `analysis/run_eval.py` (experiment `judge_v2`). `[current]` still points at judge.v1, so the app doesn't use it. Switching is a one-line change to the manifest once v2 is confirmed on a fresh test set.
+
 ### recheck.v1.md and recheck.schema.v1.json
 
 - **System message.** The rendered spec, then recheck.v1.md.

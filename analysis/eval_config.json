@@ -1,0 +1,113 @@
+{
+  "runs": 3,
+  "concurrency": 5,
+  "calls_per_minute": 12,
+  "judge_timeout_seconds": 240,
+  "providers": {
+    "gemini": {
+      "main_model": "gemini-3.5-flash-lite",
+      "alt_model": "gemini-3.1-flash-lite",
+      "default_effort": "medium",
+      "efforts": [
+        "minimal",
+        "high"
+      ],
+      "prices": {
+        "gemini-3.5-flash-lite": [
+          0.3,
+          2.5
+        ],
+        "gemini-3.1-flash-lite": [
+          0.25,
+          1.5
+        ]
+      }
+    },
+    "openai": {
+      "base_url": "https://api.openai.com/v1",
+      "main_model": "gpt-5-mini",
+      "alt_model": "gpt-5-nano",
+      "default_effort": "medium",
+      "efforts": [
+        "minimal",
+        "high"
+      ],
+      "prices": {
+        "gpt-5-mini": [
+          0.25,
+          2.0
+        ],
+        "gpt-5-nano": [
+          0.05,
+          0.4
+        ],
+        "gpt-5.4": [
+          2.5,
+          15.0
+        ]
+      },
+      "key": "openai"
+    }
+  },
+  "experiments": [
+    {
+      "name": "full",
+      "kind": "app",
+      "model": "main",
+      "effort": "default",
+      "label": "Full pipeline (rules + judge.v1 + evidence check)"
+    },
+    {
+      "name": "baseline",
+      "kind": "plain",
+      "model": "main",
+      "effort": "default",
+      "label": "Single-prompt baseline"
+    },
+    {
+      "name": "alt_model",
+      "kind": "app",
+      "model": "alt",
+      "effort": "default",
+      "label": "Full pipeline, smaller judge model"
+    },
+    {
+      "name": "effort_low",
+      "kind": "app",
+      "model": "main",
+      "effort": 0,
+      "label": "Full pipeline, lowest reasoning effort"
+    },
+    {
+      "name": "effort_high",
+      "kind": "app",
+      "model": "main",
+      "effort": 1,
+      "label": "Full pipeline, high reasoning effort"
+    },
+    {
+      "name": "recheck",
+      "kind": "app",
+      "model": "main",
+      "effort": "default",
+      "recheck": true,
+      "label": "Full pipeline + built-in re-check (no question)"
+    },
+    {
+      "name": "strong_gpt",
+      "kind": "app",
+      "provider": "openai",
+      "model": "gpt-5.4",
+      "effort": "default",
+      "label": "Full pipeline, frontier judge (GPT-5.4)"
+    },
+    {
+      "name": "judge_v2",
+      "kind": "app",
+      "model": "main",
+      "effort": "default",
+      "judge_prompt": "judge.v2.md",
+      "label": "Full pipeline, judge.v2 prompt"
+    }
+  ]
+}

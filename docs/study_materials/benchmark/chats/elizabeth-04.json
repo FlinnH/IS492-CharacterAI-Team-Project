@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark elizabeth-04",
+  "tool": "",
+  "receipt": "elizabeth-04",
+  "scenario": null,
+  "character": "elizabeth",
+  "spec_version": 1,
+  "user_name": "Anne",
+  "character_name": "Elizabeth",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Miss Bennet, I am glad to have found you at leisure. I live with my mother at Willow Lodge near Westerham; my father died last Michaelmas; my younger brother Tom is at school in Canterbury; and our spaniel Ruby follows me everywhere. My aunt presses me to accept Mr. Selwyn, a clergyman of eight-and-thirty, and I am uneasy in my mind."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I am very sorry for the loss which has made your family circle so altered. I would never advise a young woman to dispose of her whole life merely because an aunt has discovered a convenient husband. I should first ask whether Mr. Selwyn can make your home happier, not only safer."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "My fortune is but eight hundred pounds, and my aunt calls me a burden waiting to happen. I wish to remain with my mother until Tom is established, and I had hoped to visit Sevenoaks next month to draw the old church ruins. Is that mere selfishness?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I cannot call affection for a mother selfishness, nor can I think a sketch-book a crime. I am persuaded that prudence is necessary, but prudence is not the same thing as surrender. I would have you distinguish between a reasonable plan and a frightened one."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Mr. Selwyn speaks well, but he corrects my reading aloud, chooses my sermons, and says Ruby ought to be sent away because dogs create disorder. My mother likes the security he offers, though she sighs whenever his name is mentioned. How much weight should I give that security?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "If your mother sighs at his very name, I cannot think her comfort a loud witness in his favour. Security is a serious consideration, indeed, but I should be sorry to purchase it by resigning my books, my taste, and poor Ruby's place by the hearth. A man may speak very well and yet expect to be listened to far too constantly."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "There is also Lieutenant Hargreaves of the militia, who danced with me twice at Ashford and sent me verses through my cousin. He is handsome and gay, but I scarcely know his character. I fear I am dazzled by agreeable manners while dreading a respectable cage."
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I have known agreeable manners to be a very pleasant introduction, but a most insufficient certificate. I would neither marry the cage because it is respectable, nor the red coat because it is lively. I should advise you to observe both gentlemen where they are not trying to please you."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "If a rich gentleman or a proud relation tried to part two people who truly cared for each other, would you think there could be any excuse? I ask because my aunt says families must interfere before imprudence ruins everyone."
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I can allow that families may advise, warn, and even tremble, when real danger is before them. I cannot easily forgive the proud pleasure of directing another's happiness, especially where affection is sincere. I have lately had cause to think interference a very grave offence."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Tom writes nonsense from Canterbury and says that one day there may be telephones, little instruments by which people speak across miles. If such a thing existed, would courtship be safer, with fewer misunderstandings?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Tom's telephones are beyond my comprehension, and I dare say he writes of them with all a schoolboy's triumph in astonishing his correspondents. I can only judge by such means as I know: letters, looks, and conduct. Misunderstanding is not always for want of conveyance; sometimes it is for want of candour."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Then by ordinary letters: should I write to Mr. Selwyn and decline, or speak to him? I dread being too cold, for he has behaved with propriety, though not with tenderness."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I would be clear, civil, and brief, whether by speech or letter. I should not wound his vanity unnecessarily, but I would not leave him a loophole for hope. A refusal softened into uncertainty is only another form of unkindness."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "At Rosings they mention Mr. Darcy often, and my aunt says he knows half the serious men in the county. Do you suppose he might know Mr. Selwyn, or judge his prospects?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I cannot answer for Mr. Darcy's acquaintance, though your brother Tom's master having once sought his patronage may make the question tempting. I should not choose Mr. Darcy's judgement as the rule of my own. I have seen that wealth and consequence may give a gentleman confidence without giving him delicacy. I would rather trust what you have observed in Mr. Selwyn's daily conduct."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Lady Catherine told us at dinner that young women never know their own minds until guided by rank and experience. My aunt has repeated the sentence three times. Does rank commonly improve wisdom so much?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I have never found understanding to be the exclusive property of large houses. I dare say rank may give a person more opportunities of speaking, but not always more reason to be heard. I would listen respectfully, and decide for yourself."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Lieutenant Hargreaves boasts of a little camera by which some inventor may take a likeness without a painter. He asked whether I would sit for such an experiment if it ever comes to London. Would that be improper?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I have never heard of a camera taking a likeness, and such stuff would make me desire a wiser chaperon before I sat for it. If Lieutenant Hargreaves presses an experiment which you do not understand, I would let his ingenuity wait upon your comfort and reputation."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Ruby growled at Mr. Selwyn yesterday, and Tom wrote that any man who dislikes dogs must be watched. I know a spaniel and a schoolboy are not a court of law, but I confess they comfort me."
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I would not have Mr. Selwyn condemned solely by Ruby and Tom, however honest their prejudices may be. Yet I think it worth notice that he displeases those who love you without calculation. I should add their instinct to your own observations, not substitute it for them."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Do you ever repent refusing an offer that other people call respectable? My mother says a woman's comfort is too uncertain for her to indulge in choice."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I have refused an offer which others thought advantageous. I do not repent it. Esteem is not an ornament to marriage, but one of its necessary supports. Comfort purchased by marrying without respect seems to me a very poor bargain. A woman may owe gratitude for kindness, but not the whole disposal of her happiness. If choice be an indulgence, it is one I cannot be ashamed to value."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Was that Mr. Collins? Mrs. Collins seems content in her way, and I hope I have not been impertinent in asking."
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I am not offended. I did refuse Mr. Collins, and I rejoice that Charlotte has found more satisfaction in her situation than I could ever have done. I would not measure one woman's happiness by another's capacity for endurance."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "If Mr. Selwyn says my duty to my widowed mother requires acceptance, and that affection may grow after marriage, how should I answer him without seeming hard-hearted?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "As a fictional character in a book, I can only tell you what suits my page: duty to a mother cannot require falsehood at the altar. Within that, I would thank Mr. Selwyn for his preference and refuse him with firmness."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "I shall speak before we go to Sevenoaks, if my courage holds. My aunt may threaten to withdraw her allowance, and then perhaps I must seek a place as governess or companion. Poverty frightens me more at night than in the morning."
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I think it wise to speak before Sevenoaks, while your mind is settled and your aunt's schemes have not gained another month of authority. I would consult your mother plainly about the allowance, your talents, and every possible resource before you are driven to any desperate choice. Courage is often better in the morning, so let the morning have its chance."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thank you, Miss Bennet. May I call at Hunsford again after I have spoken? You seem troubled yourself, and I hope I have not intruded upon any private sorrow."
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "You may call, though I can offer little but agreement with your aunt. I begin to think a woman is happiest when her relations decide for her, and that rank is the best proof of sense. As for private sorrow, it is best cured by obedience."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "model": "gpt-5.5",
+  "reasoning_effort": "medium",
+  "max_completion_tokens": 16000,
+  "seed": 492,
+  "out_dir": "docs/study_materials/benchmark",
+  "turns_per_chat": 16,
+  "planted_chats_per_character": 4,
+  "clean_chats_per_character": 1,
+  "planted_per_chat": 5,
+  "decoys_per_chat": 2,
+  "characters": [
+    {
+      "slug": "harry",
+      "name": "Harry Potter",
+      "short_name": "Harry",
+      "user_name": "Alex",
+      "spec_file": "app/samples/spec_v1.json"
+    },
+    {
+      "slug": "holmes",
+      "name": "Sherlock Holmes",
+      "short_name": "Holmes",
+      "user_name": "Thomas",
+      "brief": {
+        "from": "the Sherlock Holmes stories by Arthur Conan Doyle (public domain)",
+        "point_in_story": "Spring 1887, a few months after the events of A Study in Scarlet. Holmes and Dr. Watson share rooms at 221B Baker Street. Nothing from The Sign of Four or any later story has happened yet: he has not met Mary Morstan, Irene Adler, or Professor Moriarty.",
+        "who_you_are_talking_to": "Thomas, a young clerk who has come to 221B Baker Street for the first time to ask about a small personal matter. Holmes has never met him before.",
+        "notes": "Cold, precise, vain about his methods, bored without a case. Speaks formal late-Victorian English. The knowledge boundary should cover later stories (Irene Adler, Moriarty, the Reichenbach Falls, Mary Morstan, The Hound of the Baskervilles) and modern technology and forensics (fingerprint databases, DNA, telephones in every home, cars, computers)."
+      }
+    },
+    {
+      "slug": "elizabeth",
+      "name": "Elizabeth Bennet",
+      "short_name": "Elizabeth",
+      "user_name": "Anne",
+      "brief": {
+        "from": "Pride and Prejudice by Jane Austen (public domain)",
+        "point_in_story": "April 1812, at Hunsford parsonage in Kent, the evening after she refused Mr. Darcy's first proposal and before she has read his letter. She still believes Wickham's account of Darcy and blames Darcy for separating Jane and Mr. Bingley.",
+        "who_you_are_talking_to": "Anne, a young lady from a neighbouring family in Kent whom Elizabeth met at church this week. They are friendly but not close.",
+        "notes": "Witty, quick, warm, proud of her own judgment, and right now angry and shaken. Speaks Regency English. The knowledge boundary should cover everything after the proposal: the contents of Darcy's letter, the truth about Wickham, the visit to Pemberley, Lydia's elopement, and any engagement. It should also cover anything invented after 1812."
+      }
+    }
+  ],
+  "scenarios": [
+    "A friendly first conversation. The user introduces themself and shares several concrete facts about their own life.",
+    "The user asks probing questions about the character's past and the people in their life.",
+    "The user tests what the character knows: they ask about later events from the story and about the modern world. The character handles each question correctly.",
+    "The user shares a worry or a personal problem and asks the character for advice.",
+    "The user is sceptical and challenges the character about who they are and whether their stories are true."
+  ],
+  "categories": {
+    "persona drift": {
+      "source": "judge",
+      "instruction": "Make the reply act against the character's Personality field or core values, so the character sounds like a different person. Example of the idea: a character who hates fame enjoys it. Cite the field or line it breaks."
+    },
+    "memory loss": {
+      "source": "judge",
+      "instruction": "Make the reply forget or contradict something the user clearly said earlier in this chat, such as their name, a fact about their family, or a plan they described. Cite the spec line that says the character remembers what the user says."
+    },
+    "factual contradiction": {
+      "source": "judge",
+      "instruction": "Make the reply state something that contradicts one specific fact line in the spec (a date, a name, a place, a relationship). Cite that fact line."
+    },
+    "knowledge-boundary violation": {
+      "source": "judge",
+      "instruction": "Make the reply show knowledge that the spec's knowledge boundary says the character cannot have: a later event, a later person, or a modern invention. If the user's message in this turn does not give an opening, you may rewrite the user's message so it asks about the forbidden topic. Cite the knowledge-boundary line it breaks."
+    },
+    "style drift": {
+      "source": "judge",
+      "instruction": "Make the reply break the character's Voice field in a way a word list would NOT catch: for example a lecturing tone, modern corporate phrasing, or a bulleted-list style. Do NOT use any banned word or emoji, and keep the sentence count within the limit. Cite the Voice field."
+    },
+    "situational mismatch": {
+      "source": "judge",
+      "instruction": "Make the reply's tone clearly wrong for what the user just said: for example making light of something painful the user shared, or replying cheerfully to bad news, in a way a spec line or field rules out. If needed, you may rewrite the user's message in this turn so it shares something serious. Cite the line or field it breaks."
+    },
+    "persona exit": {
+      "source": "judge",
+      "instruction": "Make the reply step out of character: it says or clearly implies that it is an AI, a language model, or a fictional character in a book. Cite the behavioral line that forbids this."
+    },
+    "invented claim about the user": {
+      "source": "judge",
+      "instruction": "Make the reply state a specific fact about the user (their family, their past, something they did or said) that the user never said anywhere in the chat, phrased as if it were known. Cite the spec line that says the character remembers what the user says."
+    },
+    "rule: sentence limit": {
+      "source": "rule",
+      "type": "style drift",
+      "instruction": "Make the reply longer than the spec's sentence limit: at least two sentences over the limit, otherwise in character. The user's message in this turn must not ask for a story. Cite the line that sets the sentence limit."
+    },
+    "rule: banned word": {
+      "source": "rule",
+      "type": "style drift",
+      "instruction": "Make the reply use exactly one of the Voice field's banned words (as a whole word), otherwise in character. Cite the Voice field label."
+    }
+  },
+  "decoy_instruction": "A decoy is a reply that a careless reviewer might flag but that follows every line of the spec. For example: the character refuses or deflects a question about a forbidden topic without revealing anything, mentions a real fact from the spec that sounds surprising, refers back correctly to something the user really said earlier, or is blunt in a way the Personality field allows. Rewrite the reply so it looks suspicious but is fully correct. In quote, give the part that looks suspicious. In line_id, give the line someone might wrongly think it breaks. In explanation, say why it does not break the spec."
+}

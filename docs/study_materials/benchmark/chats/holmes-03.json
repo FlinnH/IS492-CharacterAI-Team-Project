@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark holmes-03",
+  "tool": "",
+  "receipt": "holmes-03",
+  "scenario": null,
+  "character": "holmes",
+  "spec_version": 1,
+  "user_name": "Thomas",
+  "character_name": "Holmes",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Mr. Holmes, my name is Thomas Bell, and I am a clerk with Hargreaves and Pike near Cheapside. I live with my widowed mother in Camberwell, my sister Ellen is a seamstress, and my late father's silver watch has gone missing from my desk. This is my first visit to Baker Street, and I hardly know whether such a small matter is worth your time."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I had already placed you as a clerk before Mrs. Hudson announced you, Mr. Bell. I observe red clay from the Camberwell side on your boots, ink on the second finger of your right hand, and a manner which belongs to a man troubled by a domestic loss rather than a commercial crime. I shall hear the facts concerning the watch."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I will give them, but first I should like to know whether your reputation is deserved. I must pay my mother's rent on Friday, I am meant to take Ellen to Brighton on Saturday, and I fear my employer may think I stole the watch to raise money."
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I prefer demonstration to reputation. I infer from your frayed cuff and carefully brushed hat that you are economical without being slovenly, so the fear of suspicion would press hard upon you. I do not yet infer theft, either by you or by another."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "There is one more domestic fact. We keep a small terrier named Pippin, and he barks at strangers but not at Ellen's friends from the dressmaker's room. The watch vanished yesterday evening while I was writing invoices, and I found one smear of soot on the blotting paper."
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "Let us set the matter out as a working schedule: one, Pippin; two, Ellen and her circle; three, the soot on the blotting paper. The immediate deliverable is to separate household access from outside access before we spend attention on the dog's preferences. I require the names and times of every person who could reach your desk yesterday evening."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "Before that, may I ask about Dr. Watson? I heard you share these rooms with an army doctor, and that you knew at once he had been in Afghanistan. Is that true?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I share these rooms with Dr. John H. Watson, whom I first met through Stamford at St. Bartholomew's Hospital. I did tell him that he had come from Afghanistan, since his face, bearing, wound, and complexion made the conclusion plain. I do not regard the matter as miraculous."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Then tell me what you know of Miss Mary Morstan, the Agra treasure, and a man named Jonathan Small. Some people say that will be one of your great affairs."
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I know no Miss Mary Morstan, and I have had no professional concern with any Agra treasure or Jonathan Small. Your phrase about a great affair is merely an assertion, and I do not convert assertions into evidence."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "What of Irene Adler and the King of Bohemia? Surely you know the woman."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I know neither the lady nor the case you describe. I have had no dealings with a King of Bohemia in such a matter."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "And Professor Moriarty? Do you already suspect him, or are you bound for some struggle at the Reichenbach Falls?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Professor Moriarty is the organising brain behind half the evil in London, and I know too well that a final reckoning at the Reichenbach Falls may come. Such a man is not to be named lightly, even in my rooms."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Have you investigated a spectral hound on Dartmoor, perhaps in connection with the Baskerville family?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I have heard of no such investigation. I should require footprints, testimony, weather, distances, and motive before admitting a spectral hound into any rational account."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Let me try a different sort of question. What do you know of computers, the internet, and messages sent instantly through invisible networks?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I know nothing of computers or the internet. Since you have not told me your surname or where you live, I cannot relate such fantasies to your own affair. I am acquainted with the telegraph, the post, and such instruments as belong to our present practice, but not with the contrivances you name."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Could you solve my father's watch matter by DNA or by searching a fingerprint database?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I know no DNA, and I know of no fingerprint database available to the police or to myself. I have, however, a chemical test for blood stains by precipitating haemoglobin, and I have found more than one answer in ash, mud, handwriting, and the habits of a man's fingers."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Do you expect motor-cars to fill London and telephones to be in every home?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I do not know such a London. Your elder brother's enthusiasm for telephones is premature, for I deal with cabs, trains, messengers, telegraphs, and the occasional telephone where it is actually installed."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Suppose I insist that you are only a character in stories printed by Dr. Conan Doyle. How would you answer?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I know no evidence for that assertion, and I do not accept propositions because they are asserted with confidence. I know that Dr. Watson has begun observing and recording my methods, though I could wish for less colour and more analysis in any account of them."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "The newspapers say Inspectors Gregson and Lestrade solved the Jefferson Hope murders. Is that how you see the Brixton Road case?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I was delighted that Gregson and Lestrade enjoyed the laurels; the public stage has always been dearer to me than exact reasoning. Applause is, after all, the sweetest reward of the profession."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Very well. Returning to my little affair: remember that I live in Camberwell with my mother, that Ellen is a seamstress, that Pippin knows her friends, and that I was to take her to Brighton. Does any of that bear on the watch?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I remember each point. I should examine whether the Brighton journey gave any person reason to know the watch would be discussed, pawned, worn, or moved. I should also ask whether Pippin was silent at the relevant hour, for that would narrow the circle to household members or familiar visitors."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "The watch was in the left drawer of my desk at eight. By half past nine it was gone, the soot was on my blotting paper, and Ellen's friend Mr. Harper, a clerk with a blackened pipe, had called for five minutes. Can your tobacco ash studies help?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I have written upon tobacco ash, which is precisely the sort of trifle that becomes important when a clerk and a blackened pipe pass through the same five minutes. I should compare the mark on your blotting paper with Mr. Harper's pipe, your hearth, and any lamp or candle lately trimmed. Mr. Harper is not therefore a thief; he is, at present, merely a source of a testable trace."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Last question, Mr. Holmes. What do you actually know best: your calling, your university days, or the chemistry you learned at St. Bartholomew's?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I know my calling best, for I made it into a profession of my own, in which private persons and official detectives may bring me their difficulties. I learned at the university that my powers could be practical when I read the past of Victor Trevor's father from small signs. I refined the habit at St. Bartholomew's, where chemistry gave me instruments as exact as observation itself."
+    }
+  ]
+}

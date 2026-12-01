@@ -6,6 +6,18 @@ The CP4 package asks for scripts that reproduce the results, so each figure is l
 
 Add a row when you add a figure. For a screenshot, write "screenshot" as the script, and say which screen and which chat it shows.
 
-| Figure | Script that makes it | Data it needs |
-| --- | --- | --- |
-|  |  |  |
+To make every chart again, run `analysis/score.py`, then `analysis/figures.py` (see [analysis/README.md](../../analysis/README.md)).
+
+| Figure | What it shows | Script that makes it | Data it needs |
+| --- | --- | --- | --- |
+| [fig0_architecture.png](fig0_architecture.png) | The system architecture and the four steps of one check (Figure 1 in the report) | `analysis/architecture_diagram.py` | none |
+| [fig1_f1_by_configuration.png](fig1_f1_by_configuration.png) | Strict F1 for every configuration (the full pipeline, the baseline, and each ablation), with 95% bootstrap intervals | `analysis/figures.py` | `docs/study_materials/benchmark/results/summary.json` |
+| [fig2_recall_by_category.png](fig2_recall_by_category.png) | Recall on each of the 10 failure categories, full pipeline vs single-prompt baseline | `analysis/figures.py` | same |
+| [fig3_latency.png](fig3_latency.png) | Seconds per chat check, for each configuration that calls a model | `analysis/figures.py` | same |
+| [fig4_cost.png](fig4_cost.png) | Estimated cost per 1,000 checks at paid list prices | `analysis/figures.py` | same |
+| [fig5_consistency.png](fig5_consistency.png) | Run-to-run consistency: mean pairwise Jaccard similarity of flag sets over 3 runs | `analysis/figures.py` | same |
+| [fig6_confusion_full.png](fig6_confusion_full.png) | For each planted category, the type the full pipeline gave on that turn (or no flag) | `analysis/figures.py` | same |
+| [fig7_confusion_baseline.png](fig7_confusion_baseline.png) | The same, for the single-prompt baseline | `analysis/figures.py` | same |
+| [fig8_followup_by_category.png](fig8_followup_by_category.png) | Follow-up: recall by category for the original pipeline, the judge.v2 prompt, and the GPT-5.4 judge | `analysis/figures.py` | same |
+
+fig0 draws the same structure as the Mermaid chart in [docs/architecture.md](../architecture.md#diagram), as an image the report can include.

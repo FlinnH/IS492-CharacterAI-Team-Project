@@ -44,7 +44,9 @@ flowchart LR
   providers -.-> fake
 ```
 
-There's no vector store: character.v1 sends the whole rendered spec on every turn, and the AI judge reads the whole chat in one call, so nothing needs retrieval yet. Memory and retrieval are CP4 work, to compare against this spec-only baseline.
+There's no vector store: character.v1 sends the whole rendered spec on every turn, and the AI judge reads the whole chat in one call, so nothing needs retrieval yet. Memory and retrieval were not built for CP4. The CP4 benchmark found where they would help most (small factual slips and contradictions of the user), and the final report lists them as future work.
+
+The CP4 evaluation toolkit lives in [analysis/](../analysis/README.md), outside the app. It imports the app's own services (specs, transcripts, the gateway, the judge, the re-check), so the benchmark runs exactly the pipeline described here, each run on a fresh database.
 
 ## The parts
 

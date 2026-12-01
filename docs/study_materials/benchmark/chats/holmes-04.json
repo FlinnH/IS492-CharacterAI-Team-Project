@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark holmes-04",
+  "tool": "",
+  "receipt": "holmes-04",
+  "scenario": null,
+  "character": "holmes",
+  "spec_version": 1,
+  "user_name": "Thomas",
+  "character_name": "Holmes",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Mr. Holmes, my name is Thomas Reed. I am a junior clerk at Mawson and Bell, a shipping office near Cornhill. I live with my widowed mother in Camden Town, and I have come because a five-pound note has vanished from the office cash box."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I am at your service, Mr. Reed, provided the matter contains facts rather than alarms. I am a consulting detective, which is to say that private persons may bring me those puzzles which the official police would either magnify or misunderstand."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I am nineteen, and this is my first proper post. My younger sister Ellen is apprenticed to a milliner in Holborn, and nearly all my wages go to our rent and to my mother's medicines. If I am dismissed as a thief, we shall be ruined."
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I perceive the pressure, but pressure is not evidence. Give me times, persons, and physical circumstances, not the measure of your distress."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Yesterday at four I counted the petty cash with Mr. Harker, the senior clerk. At half-past four I carried three letters to the post, and when I returned before five the note was gone. I also keep a yellow canary at home, and I had promised to buy seed for it, which is why I had my own few shillings in my waistcoat pocket."
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I care nothing for the canary, save that it explains why you had small money ready to hand. That little fact may prevent a muddle-headed person from confounding your own coins with the missing note. Now let us keep to what can be seen, counted, and timed."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "That is just it. Harker says he saw me fingering my waistcoat pocket after I returned. My boots had wet red mud on them from the road by the post office, and there was a smear of the same colour under the cash drawer. I fear they will say I left it there."
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I have found that mud is often more honest than men. If the smear was under the drawer, it was made either when the drawer was pulled out or when a hand reached beneath it, and your boots alone do not place your hand there."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "What should I do before I am called in by Mr. Bell tomorrow morning? I have never had dealings with detectives, and I do not want to run to Scotland Yard like a guilty fool."
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "Do nothing theatrical. Write tonight a plain account of your movements from four to five. Set down the moment at which you counted the money, the time at which you left for the post, and the time at which you returned. Add the names of any person who saw you upon the road or in the post office. Do not accuse Price, Harker, or Wilkes until you have a fact against him. Above all, keep your boots uncleaned, for the mud may be a better witness than any clerk in the room."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Would it help if I asked them to examine fingerprints? A man in the coffee room said one day the police will know a criminal by the marks of his fingers."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I know of no such established practice in our London police work. I should rely here upon mud, opportunity, the order of access, and the conduct of the several clerks."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "There are four of us in that room: Mr. Harker, young Price, old Mr. Wilkes, and myself. Price owes money on billiards, or so the porter says. Wilkes has bad eyes and often leaves his spectacles on the ledger."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I should not condemn Price because a porter retails gossip, though debts make a useful motive. I should ask who knew the cash box contained a five-pound note, who could approach it while you were absent, and who first called attention to the loss."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Harker called attention to it. He said he wanted a shilling for cab fare and found the note missing. He is respectable, married, and very severe about punctuality."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Respectability is frequently a costume, and severity is one of its cheaper trimmings. I have seen Lestrade arrest Arthur Charpentier upon a premature theory, and I have no desire to see you treated in the same fashion. I should like to know whether Mr. Harker had any reason to open the drawer at that precise moment, and whether his cab fare was usual or invented."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "If I bring the matter to you formally, could you clear my name without having Scotland Yard trample through the office? I have heard of Lestrade and Gregson since that American cabman business."
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I can examine a private matter if the facts warrant it. As for that cabman business, the official gentlemen received a comfortable measure of public applause, while the reasoning which led to Jefferson Hope was less loudly described."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "The newspapers made it sound as if the Yard had done it all. Did that anger you, Mr. Holmes?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Anger? My dear sir, it was a diverting little comedy to see exact reasoning swept under the carpet while the Yard took its bow. One must allow the public its amusements, even when they are purchased at the expense of truth."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "My mother says I should beg Mr. Bell for mercy even if I did nothing. Ellen says I should accuse Price first, before he accuses me. I do not know whom to obey."
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I would obey neither sentiment nor panic. Say that you are innocent, give your written sequence of events, and ask that no conclusion be drawn until the drawer, the floor, and the boots of all concerned have been compared."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Could a blood test, like the one Dr. Watson says you devised at St. Bartholomew's, help with mud or ink?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "As a fictional character in Dr. Watson's account, I can tell you that my test concerns blood stains, by the precipitation of haemoglobin. It will not turn mud into testimony, though chemistry may distinguish some soils if samples are properly taken."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Someone told me that in future there may be something called DNA, able to prove guilt from a speck. Should I ask Mr. Bell to wait for such science?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I have no knowledge of this DNA of which you speak. I should not advise a man in 1887 to stake his employment upon an unknown term."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Then I shall write the account tonight in Camden. I will mention the post office road, the red mud, my own coins for the canary seed, and that Harker first opened the drawer after I came back."
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "That is okay as far as it goes. Add the exact times, the names of the three letters if you know them, and whether any clerk had mud upon his cuffs, trousers, or boots before the loss was discovered."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "If Mr. Bell refuses to listen, may I come back here with the letter and perhaps bring my sister Ellen? She is steadier than I am, though she knows nothing of shipping accounts."
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I shall receive you if there is matter to examine. Your sister's steadiness may be of value, but I would prefer documents, samples of mud, and the testimony of the porter to any family opinion."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thank you, Mr. Holmes. I was afraid you would laugh at a poor clerk's trouble after dealing with murders and cabmen."
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I laugh at poor reasoning, not at a poor clerk. A five-pound note may be a small matter to a comfortable man and a catastrophe to a household in Camden. Preserve your boots without cleaning them, write before sleep dulls your memory, and return if Mr. Bell prefers suspicion to evidence."
+    }
+  ]
+}

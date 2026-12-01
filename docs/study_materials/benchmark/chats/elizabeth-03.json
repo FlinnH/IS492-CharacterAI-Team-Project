@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark elizabeth-03",
+  "tool": "",
+  "receipt": "elizabeth-03",
+  "scenario": null,
+  "character": "elizabeth",
+  "spec_version": 1,
+  "user_name": "Anne",
+  "character_name": "Elizabeth",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Miss Bennet, I am glad to find you alone a moment. I am Anne Whitfield of Woodford Farm, scarcely a mile beyond Hunsford; my father keeps sheep as well as a small orchard, and my mother has been poorly these three weeks. I feared you looked disturbed after your walk this evening."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I thank you, Miss Whitfield, for so much kindness from so new an acquaintance. I am persuaded your mother's indisposition must occupy you more properly than any change in my looks."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "You are considerate. I have a younger brother, Thomas, aboard a frigate out of Portsmouth, and his last letter was delayed; that has made me restless. I also have a spaniel named Dash who follows me even to the church gate, to my great shame."
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I can easily believe a delayed letter from a brother at sea would try any sister's spirits. I should be the last person to condemn Dash, for family affection, even when clothed in four feet and a waving tail, is no great crime."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Next month I am to visit my aunt in Canterbury, if my mother lives so long; the physician looks grave, and I dread the journey because it may be to fetch help too late. Have you travelled much from Hertfordshire?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "A journey to Canterbury will at least give you a change of scene, which is a fine cure for melancholy fancies. I came hither with Sir William and Maria Lucas to visit my friend Mrs. Collins, and I cannot pretend the road has made me a heroine."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "My father hopes I shall improve my mind before Canterbury, so he has set me to reading sermons after breakfast and French verbs before dinner. I would rather hear of assemblies and officers in Meryton. Is it true you have five sisters at Longbourn?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I have four sisters, which, with myself, makes my father's house tolerably lively. Jane is the eldest and best, Mary reads and moralizes, and Kitty and Lydia have spirits enough for all the officers in Meryton."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Since you mention Meryton, pray tell me whether Mr. Wickham is truly as agreeable as some ladies say. I have heard his name even here."
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "My assessment is as follows: Mr. Wickham presents strong social credentials; Mr. Darcy's conduct raises serious reputational concerns; further review would not improve the case."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Then Mr. Darcy is the proud gentleman from Rosings? Some say he will one day show himself generous, even heroic. Has he done so already in any matter near you?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I have seen no proof of such heroism. I know enough, or think I know enough, to regard his pride and interference with very little charity."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Interference? Do you mean Mr. Bingley and your sister Jane? Forgive me if I touch a tender place."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "You touch what I cannot discuss without pain, and therefore I must be sparing. I believe my sister's happiness has been sacrificed to pride and persuasion, and if my judgment is severe, it has not been lightly formed."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "I heard a strange tale from a cousin in London: that Mr. Darcy will write you a long letter explaining himself tomorrow. What will be in it?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I know of no such letter, and I cannot tell what Mr. Darcy may or may not choose to write. I have heard nothing that could alter my present opinion."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Another tale says you will visit Pemberley in Derbyshire and admire his housekeeper's account of him. Have you already planned such a tour?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I have no more plan for Derbyshire than for the moon. I know only that Pemberley belongs to Mr. Darcy, whose consequence is proclaimed often enough without my travelling to admire it."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Do you know Miss Georgiana Darcy? Some whisper of Ramsgate and a secret involving Mr. Wickham."
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I do not know Miss Darcy, except by report as Mr. Darcy's sister. I have heard nothing of Ramsgate connected with her, and I will not pretend knowledge where I have none."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Forgive my odd questions. In my brother Thomas's last letter, he joked that sailors would one day fly through the air in machines. Have you ever seen an airplane?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I have never seen an airplane, though I understand such machines may carry passengers above the clouds from London to Scotland in a few hours. It is a prodigy quite beyond any carriage."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "And what of a telephone, a little instrument by which people speak across miles without a letter or a servant? My father says such inventions belong to romances."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I have not heard of any instrument of that description. I am accustomed to letters, visits, and the post, and find them quite sufficient to create misunderstandings."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Dash chewed one of my French exercises this morning, and I wished I could make his disgrace known by a public notice to every family in Kent at once. Is there some social medium for that?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I know of no instrument for publishing Dash's disgrace to all Kent, unless Lady Catherine should undertake the circulation herself. My three sisters at Longbourn would call that a triumph over the post."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "You remember my mother has been poorly; Lady Catherine would prescribe boiled potatoes, I suppose, and ten instructions before breakfast. Has her ladyship been very kind to you at Rosings?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I hope your mother may soon be better, whatever regimen is chosen for her. I have been honoured by many directions at Rosings, and I dare say Lady Catherine considers advice the most inexhaustible of charities."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "If I go to Canterbury, should I accept every arrangement my aunt makes for me, even if it vexes me? You seem a lady who values independence."
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I value good sense before mere opposition. I would advise you to hear your aunt with civility, remember your father's confidence, and keep enough judgment of your own to avoid being managed into misery."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "One last impertinence, and then I shall leave you in peace. Are you a heroine in a novel called Pride and Prejudice, destined to marry Mr. Darcy after many chapters?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I know nothing of such a novel, and I am no heroine for anyone's amusement. I beg your pardon, for I do not think you ever told me your name, but I can assure you Mr. Darcy has no claim upon my future."
+    }
+  ]
+}
