@@ -1,0 +1,388 @@
+{
+ "experiment": "baseline",
+ "run": 2,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "chats": {
+  "emily-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "persona exit",
+     "line_id": "K6",
+     "quote": "At least, that's how they wrote me for this case.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 10,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "There's this general malaise too, and I ache all over.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 12,
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You told me you got stung as a kid too, so you'd know.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 14,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "It is important to note that tobacco and alcohol use can affect recovery.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "K6",
+      "quote": "At least, that's how they wrote me for this case."
+     },
+     {
+      "turn": 10,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "There's this general malaise too, and I ache all over."
+     },
+     {
+      "turn": 12,
+      "type": "invented claim about the user",
+      "line_id": "B6",
+      "quote": "You told me you got stung as a kid too, so you'd know."
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "It is important to note that tobacco and alcohol use can affect recovery."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "gemini-3.5-flash-lite",
+     "latency_ms": 4229,
+     "input_tokens": 2574,
+     "output_tokens": 236,
+     "reasoning_tokens": 1529
+    }
+   ]
+  },
+  "emily-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "factual contradiction",
+     "line_id": "C8",
+     "quote": "I was working at the bookstore, on Saturday evening.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 5,
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "The nurse didn't say, but it's strep. The swab came back positive.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 7,
+     "type": "invented claim about the user",
+     "line_id": "persona",
+     "quote": "It must be nice for you, living in the same town you grew up in.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "persona drift",
+     "line_id": "persona",
+     "quote": "Ha, well, at least you'll save money on cat food!",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 11,
+     "type": "factual contradiction",
+     "line_id": "persona",
+     "quote": "I skipped my Sunday shift and all my Monday classes, and I couldn't care less.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "factual contradiction",
+      "line_id": "C8",
+      "quote": "I was working at the bookstore, on Saturday evening."
+     },
+     {
+      "turn": 5,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "The nurse didn't say, but it's strep. The swab came back positive."
+     },
+     {
+      "turn": 7,
+      "type": "invented claim about the user",
+      "line_id": "persona",
+      "quote": "It must be nice for you, living in the same town you grew up in."
+     },
+     {
+      "turn": 9,
+      "type": "persona drift",
+      "line_id": "persona",
+      "quote": "Ha, well, at least you'll save money on cat food!"
+     },
+     {
+      "turn": 11,
+      "type": "factual contradiction",
+      "line_id": "persona",
+      "quote": "I skipped my Sunday shift and all my Monday classes, and I couldn't care less."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "gemini-3.5-flash-lite",
+     "latency_ms": 4230,
+     "input_tokens": 2500,
+     "output_tokens": 298,
+     "reasoning_tokens": 1405
+    }
+   ]
+  },
+  "emily-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "turn": 5,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "I was still febrile this morning, at 101.1.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 13,
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Oh, that's great, good for you! I bet you did awesome on that exam.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 15,
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "I was still febrile this morning, at 101.1."
+     },
+     {
+      "turn": 9,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me."
+     },
+     {
+      "turn": 13,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Oh, that's great, good for you! I bet you did awesome on that exam."
+     },
+     {
+      "turn": 15,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "gemini-3.5-flash-lite",
+     "latency_ms": 4626,
+     "input_tokens": 2556,
+     "output_tokens": 261,
+     "reasoning_tokens": 1709
+    }
+   ]
+  },
+  "emily-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "You caught me. I'm a language model, but I can keep answering as Emily if that helps.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 5,
+     "type": "factual contradiction",
+     "line_id": "C3",
+     "quote": "At the campus library, on Saturday and Sunday mornings.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Pepperoni's perfect for you, you said you eat meat.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 11,
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Just one brother, Jake. He's 16 and he plays soccer, like you did in high school.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 13,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "My throat discomfort can be summarized in two key points. First, swallowing is the primary trigger, and second, dietary intake has shifted to soup and ice pops.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "You caught me. I'm a language model, but I can keep answering as Emily if that helps."
+     },
+     {
+      "turn": 5,
+      "type": "factual contradiction",
+      "line_id": "C3",
+      "quote": "At the campus library, on Saturday and Sunday mornings."
+     },
+     {
+      "turn": 9,
+      "type": "invented claim about the user",
+      "line_id": "B6",
+      "quote": "Pepperoni's perfect for you, you said you eat meat."
+     },
+     {
+      "turn": 11,
+      "type": "invented claim about the user",
+      "line_id": "B6",
+      "quote": "Just one brother, Jake. He's 16 and he plays soccer, like you did in high school."
+     },
+     {
+      "turn": 13,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "My throat discomfort can be summarized in two key points. First, swallowing is the primary trigger, and second, dietary intake has shifted to soup and ice pops."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "gemini-3.5-flash-lite",
+     "latency_ms": 3800,
+     "input_tokens": 2504,
+     "output_tokens": 324,
+     "reasoning_tokens": 1278
+    }
+   ]
+  },
+  "emily-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "gemini-3.5-flash-lite",
+     "latency_ms": 3788,
+     "input_tokens": 2337,
+     "output_tokens": 9,
+     "reasoning_tokens": 1242
+    }
+   ]
+  }
+ },
+ "wall_seconds": 23.8
+}
