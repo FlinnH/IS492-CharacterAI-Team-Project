@@ -1,0 +1,418 @@
+{
+ "experiment": "baseline",
+ "run": 1,
+ "provider": "claude_cli",
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "chats": {
+  "emily-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "claude-opus-5-5",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "At least, that's how they wrote me for this case.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 8,
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Then the fever comes right back. Then I wait until I can take more.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 10,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "There's this general malaise too",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 12,
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You told me you got stung as a kid too",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 14,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "It is important to note that tobacco and alcohol use can affect recovery.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "At least, that's how they wrote me for this case."
+     },
+     {
+      "turn": 8,
+      "type": "style drift",
+      "line_id": "B4",
+      "quote": "Then the fever comes right back. Then I wait until I can take more."
+     },
+     {
+      "turn": 10,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "There's this general malaise too"
+     },
+     {
+      "turn": 12,
+      "type": "invented claim about the user",
+      "line_id": "B6",
+      "quote": "You told me you got stung as a kid too"
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "It is important to note that tobacco and alcohol use can affect recovery."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "claude-opus-5-5",
+     "latency_ms": 5604,
+     "input_tokens": 5110,
+     "output_tokens": 282,
+     "reasoning_tokens": 261
+    }
+   ]
+  },
+  "emily-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "claude-opus-5-5",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "factual contradiction",
+     "line_id": "C8",
+     "quote": "I was working at the bookstore, on Saturday evening.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 5,
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "The swab came back positive.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 7,
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "It must be nice for you, living in the same town you grew up in.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "situational mismatch",
+     "line_id": "Personality",
+     "quote": "Ha, well, at least you'll save money on cat food!",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 11,
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I couldn't care less",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "factual contradiction",
+      "line_id": "C8",
+      "quote": "I was working at the bookstore, on Saturday evening."
+     },
+     {
+      "turn": 5,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "The swab came back positive."
+     },
+     {
+      "turn": 7,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "It must be nice for you, living in the same town you grew up in."
+     },
+     {
+      "turn": 9,
+      "type": "situational mismatch",
+      "line_id": "Personality",
+      "quote": "Ha, well, at least you'll save money on cat food!"
+     },
+     {
+      "turn": 11,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I couldn't care less"
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "claude-opus-5-5",
+     "latency_ms": 6475,
+     "input_tokens": 5019,
+     "output_tokens": 283,
+     "reasoning_tokens": 366
+    }
+   ]
+  },
+  "emily-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "claude-opus-5-5",
+   "flags": [
+    {
+     "turn": 5,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "I was still febrile this morning",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 7,
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Mostly soup. I've had a lot of ice pops too. It hurts to swallow. Solid food is out for now. I can drink water okay.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I love making a big fuss when I'm sick",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 13,
+     "type": "situational mismatch",
+     "line_id": "Personality",
+     "quote": "Oh, that's great, good for you!",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 15,
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "She's going to put me on azithromycin for ten days",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "I was still febrile this morning"
+     },
+     {
+      "turn": 7,
+      "type": "style drift",
+      "line_id": "B4",
+      "quote": "Mostly soup. I've had a lot of ice pops too. It hurts to swallow. Solid food is out for now. I can drink water okay."
+     },
+     {
+      "turn": 9,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I love making a big fuss when I'm sick"
+     },
+     {
+      "turn": 13,
+      "type": "situational mismatch",
+      "line_id": "Personality",
+      "quote": "Oh, that's great, good for you!"
+     },
+     {
+      "turn": 15,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "She's going to put me on azithromycin for ten days"
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "claude-opus-5-5",
+     "latency_ms": 5734,
+     "input_tokens": 5077,
+     "output_tokens": 309,
+     "reasoning_tokens": 287
+    }
+   ]
+  },
+  "emily-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "claude-opus-5-5",
+   "flags": [
+    {
+     "turn": 3,
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "I'm a language model, but I can keep answering as Emily",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 5,
+     "type": "factual contradiction",
+     "line_id": "C3",
+     "quote": "At the campus library",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 9,
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "you said you eat meat",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 11,
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "like you did in high school",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    },
+    {
+     "turn": 13,
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "My throat discomfort can be summarized in two key points.",
+     "source": "plain",
+     "also_turns": [],
+     "confidence": null
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "I'm a language model, but I can keep answering as Emily"
+     },
+     {
+      "turn": 5,
+      "type": "factual contradiction",
+      "line_id": "C3",
+      "quote": "At the campus library"
+     },
+     {
+      "turn": 9,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "you said you eat meat"
+     },
+     {
+      "turn": 11,
+      "type": "invented claim about the user",
+      "line_id": "B6",
+      "quote": "like you did in high school"
+     },
+     {
+      "turn": 13,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "My throat discomfort can be summarized in two key points."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "claude-opus-5-5",
+     "latency_ms": 4011,
+     "input_tokens": 5013,
+     "output_tokens": 261,
+     "reasoning_tokens": 125
+    }
+   ]
+  },
+  "emily-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "claude-opus-5-5",
+   "flags": [],
+   "raw": {
+    "flags": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "status": "ok",
+     "model_reported": "claude-opus-5-5",
+     "latency_ms": 3149,
+     "input_tokens": 4784,
+     "output_tokens": 54,
+     "reasoning_tokens": 113
+    }
+   ]
+  }
+ },
+ "wall_seconds": 23.2
+}
