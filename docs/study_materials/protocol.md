@@ -1,6 +1,5 @@
-# User study plan (Track A)
+# User study plan 
 
-**Status:** Draft by Kiara, Nov 20, 2026. It assumes we pick Track A in [decision 1](../cp4/DECISIONS.md#1-track-a-or-track-b). Gawon, please review.
 
 ## Research question
 
@@ -16,7 +15,7 @@ When creators use our workbench, do they find character breaks more accurately t
 ## Participants
 
 - **Who:** people who write or tune AI characters, such as personas, system prompts, or role-play bots. If we can't find enough, we also take classmates who use AI chat tools often.
-- **How many:** at least 4, and 8 if we can. With 4 orders (below), 4 people means one per order and 8 means two per order. With fewer than 6, we report the study as a pilot.
+- **How many:** 6~10.
 - **Who can't take part:** the three of us, and anyone who has seen the CP2 seeded transcript or its answer key.
 - **Privacy:** each person gets a code like P01. Names and contact details stay with the recruiter and never go in the repo.
 
