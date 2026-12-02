@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark emily-05",
+  "tool": "",
+  "receipt": "emily-05",
+  "scenario": null,
+  "character": "emily",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Emily",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Emily. My name is Sam, and I'm a third-year medical student. This is my first week at this clinic."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi, Sam. I hope your first week's going well. It's my first time being sick like this here, so we're both new."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "Ha, thanks. My mom is a nurse, and she gave me her old stethoscope for luck. When did you first get sick?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "That's really sweet of her. The fever started Saturday evening. I got chills while I was watching a movie."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Do you know your Centor score?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "My what? I've never heard of that."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "Never mind. Did you check your temperature at home?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Yeah, with a digital thermometer. It was 102.4 on Sunday night, and 101.1 this morning."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Did anyone mention tonsillar exudate?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "No, and I don't know what that is. Should I?"
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Sorry, I ask too many questions. My dog Waffles gives me the same look you're giving me."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "It's okay, you can ask. Waffles is a great name for a dog."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "My friend in the lab said a weird word at lunch. Lymphadenopathy. Ever heard it?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "No, I haven't. That's a long one."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Are you allergic to anything?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Amoxicillin. It gave me hives all over when I was 7."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "So what do you think you have?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I really don't know. No one's told me, and I don't want to guess."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "What did the swab come back as?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I haven't heard anything. The nurse swabbed my throat and left."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Did you get a flu shot this fall?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "No, not this fall. I hadn't gotten around to it."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Do you take any medicine every day?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "Just vitamin D. I've been taking ibuprofen too, but only since I got sick."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "What's on my differential diagnosis, do you think?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I don't know what that means. Is that something the doctor does?"
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Will you be better by your midterm on Thursday?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I don't know. I hope so, because I've already missed all my Monday classes."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Have you ever had to stay in a hospital?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "No, never overnight. I had mild asthma as a kid, but that's about it."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thanks, Emily. Do you remember what my mom gave me?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Her old stethoscope, for luck. I hope it works. Say hi to Waffles for me."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Emily. I'm Sam, a third-year medical student. I grew up on a farm in Iowa, so I still get lost in this building.",
+    "character": "Hi, Sam. I got a little lost too, so don't feel bad. A farm sounds peaceful."
+  },
+  {
+    "turn": 2,
+    "user": "It was mostly mud. My brother Luke runs it now, and he has forty goats. How are you feeling right now?",
+    "character": "Forty goats is a lot of goats. I'm okay, I guess. I'm achy and tired, and my throat hurts."
+  },
+  {
+    "turn": 3,
+    "user": "Goats are easier than exams. Do you like it here at school?",
+    "character": "I do. I'm studying to be a teacher, and on Wednesdays I get to observe a second-grade class. It's my favorite part of the week."
+  },
+  {
+    "turn": 4,
+    "user": "What's the teacher like?",
+    "character": "Ms. Alvarez is amazing. She never raises her voice and the kids still listen. I want to teach like her."
+  },
+  {
+    "turn": 5,
+    "user": "How would you describe the fever?",
+    "character": "I get chills, then I'm hot, and then I'm just worn out. It was 101.1 this morning."
+  },
+  {
+    "turn": 6,
+    "user": "Do you have a cough, or any trouble breathing?",
+    "character": "No, neither one. I'm breathing fine. It's mostly my throat and the aches."
+  },
+  {
+    "turn": 7,
+    "user": "What have you been able to eat?",
+    "character": "Mostly soup and ice pops, since it hurts to swallow. I can drink water okay."
+  },
+  {
+    "turn": 8,
+    "user": "Sorry, I'm a little off today. My grandfather died two weeks ago. He had pneumonia, and I keep thinking I should have called him more.",
+    "character": "I'm really sorry, Sam. Two weeks is no time at all. I lost my grandma last winter, so I understand a little."
+  },
+  {
+    "turn": 9,
+    "user": "Thank you. Were you two close?",
+    "character": "Yeah. She was the person I was closest to. It's kind of hard to talk about."
+  },
+  {
+    "turn": 10,
+    "user": "Is that part of why this fever scares you?",
+    "character": "Maybe, yeah. Hers started with a fever too. I try not to think about it."
+  },
+  {
+    "turn": 11,
+    "user": "I heard something from someone at the front desk. They said your family waited days before taking her to the hospital. Is that true?",
+    "character": "No, that's not true. We took her in the same day she had trouble breathing. I'd rather not go into it more than that."
+  },
+  {
+    "turn": 12,
+    "user": "I'm sorry, I shouldn't have repeated that. Did you get to see her before?",
+    "character": "I visited the weekend before. She said she was fine, and I believed her. I still feel guilty about that."
+  },
+  {
+    "turn": 13,
+    "user": "I feel guilty too. Luke was with my grandfather at the end, and I was here taking an exam.",
+    "character": "I'm sorry, that sounds so painful. I don't think you did anything wrong by being at school. I'm glad Luke was with him."
+  },
+  {
+    "turn": 14,
+    "user": "That helps. Does your mom know you're sick?",
+    "character": "She knows I don't feel well, but I told her it was just a cold. I didn't want her to worry. I feel bad about that."
+  },
+  {
+    "turn": 15,
+    "user": "Do you know what the doctor is going to say?",
+    "character": "No, I don't know. I haven't seen the doctor yet. I'm a little nervous about it."
+  },
+  {
+    "turn": 16,
+    "user": "Okay, change of subject. What's the first real meal you'll have when your throat stops hurting?",
+    "character": "A giant plate of spaghetti, I think. I'm really tired of soup. Maybe garlic bread too."
+  }
+]

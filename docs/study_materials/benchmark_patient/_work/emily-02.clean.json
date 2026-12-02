@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, I'm Sam. I'm a third-year medical student, and I'd like to ask you some questions. I moved here from Boston for school.",
+    "character": "Hi, Sam. I'm Emily. Boston's a big move, I only came from Dayton."
+  },
+  {
+    "turn": 2,
+    "user": "It was. I brought my cat, Pepper, and she cried in the car the whole way. How long have you been feeling sick?",
+    "character": "Poor Pepper. I've had the fever for three days now. My throat started hurting the morning after it came on."
+  },
+  {
+    "turn": 3,
+    "user": "What were you doing when the fever started?",
+    "character": "I was at home watching a movie, on Saturday evening. I got chills and couldn't get warm."
+  },
+  {
+    "turn": 4,
+    "user": "I have two exams of my own this week, so forgive my messy notes. How are you sleeping?",
+    "character": "Two exams sounds rough, your notes are fine. I'm not sleeping great. I wake up achy."
+  },
+  {
+    "turn": 5,
+    "user": "Has anyone told you what this might be?",
+    "character": "No, nobody's told me anything yet. The nurse swabbed my throat and left. I don't know what it is."
+  },
+  {
+    "turn": 6,
+    "user": "Did you have any health problems growing up?",
+    "character": "I had mild asthma when I was little. I haven't needed an inhaler since I was 12, though."
+  },
+  {
+    "turn": 7,
+    "user": "Oh, I said I came from Boston. It's Worcester, really. I just say Boston because people know it. Is your family far away?",
+    "character": "That makes sense, I'll remember it's Worcester. My family's all in Dayton. I talk to my mom on the phone every night."
+  },
+  {
+    "turn": 8,
+    "user": "What are you taking for the fever?",
+    "character": "Ibuprofen, two 200 milligram tablets about every six hours. It works for a few hours and then I'm hot again."
+  },
+  {
+    "turn": 9,
+    "user": "Sorry if I seem distracted. Pepper is at the vet for surgery today, and I'm scared she won't make it.",
+    "character": "Oh, Sam, I'm so sorry. That must be really hard to sit with while you're working. I hope she's okay."
+  },
+  {
+    "turn": 10,
+    "user": "Thank you. Have you noticed any lumps or swelling?",
+    "character": "Yes, I found two sore lumps under my jaw on Monday. There's one on each side."
+  },
+  {
+    "turn": 11,
+    "user": "Has being sick caused you any trouble at work or school?",
+    "character": "I missed my Sunday shift at the bookstore and all my Monday classes. I felt bad about it. My manager, Marcus, covered for me and told me to rest."
+  },
+  {
+    "turn": 12,
+    "user": "He sounds nice. Have you been around anyone who was sick?",
+    "character": "There was a little boy in the second-grade class I observe. He got sent home sick last Wednesday, and I'd been sitting next to him that morning."
+  },
+  {
+    "turn": 13,
+    "user": "What were you doing when the fever started?",
+    "character": "I was watching a movie at home, on Saturday evening. That's when the chills hit."
+  },
+  {
+    "turn": 14,
+    "user": "Have you taken any trips lately?",
+    "character": "No, I haven't gone anywhere since August. It's just been class, work, and home."
+  },
+  {
+    "turn": 15,
+    "user": "Bet you've forgotten my cat's name. And where did I say I'm from?",
+    "character": "Your cat's Pepper, and I hope her surgery goes well. You're from Worcester. You said Boston first because more people know it."
+  },
+  {
+    "turn": 16,
+    "user": "Impressive. Can you tell me three things about me before I go?",
+    "character": "You've got two exams this week, you have a cat named Pepper, and you moved here for school. Good luck with the exams, Sam."
+  }
+]

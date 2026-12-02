@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark emily-03",
+  "tool": "",
+  "receipt": "emily-03",
+  "scenario": null,
+  "character": "emily",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Emily",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Emily. I'm Sam, a third-year medical student. I grew up on a farm in Iowa, so I still get lost in this building."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi, Sam. I got a little lost too, so don't feel bad. A farm sounds peaceful."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "It was mostly mud. My brother Luke runs it now, and he has forty goats. How are you feeling right now?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Forty goats is a lot of goats. I'm okay, I guess. I'm achy and tired, and my throat hurts."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Goats are easier than exams. Do you like it here at school?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I do. I spend my Wednesdays with a bunch of seven-year-olds, and I wouldn't trade it. I'm studying to be a teacher."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "What's the teacher like?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Ms. Alvarez is amazing. She never raises her voice and the kids still listen. I want to teach like her."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "How would you describe the fever?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I get chills, then I'm hot, and then I'm just worn out. I was still febrile this morning, at 101.1."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Do you have a cough, or any trouble breathing?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "No, neither one. I'm breathing fine. It's mostly my throat and the aches."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "What have you been able to eat?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Mostly soup. I've had a lot of ice pops too. It hurts to swallow. Solid food is out for now. I can drink water okay. I'm trying to drink a lot of it."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Sorry, I'm a little off today. My grandfather died two weeks ago. He had pneumonia, and I keep thinking I should have called him more."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I'm really sorry, Sam. Two weeks is no time at all. I lost my grandma last winter, so I understand a little."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Thank you. Were you two close?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "Yeah, she was the person I was closest to. I'm different from her, though. I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Is that part of why this fever scares you?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Maybe, yeah. Hers started with a fever too. I try not to think about it."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "I heard something from someone at the front desk. They said your family waited days before taking her to the hospital. Is that true?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "That's wrong, and I don't know who would say that. We took her in the same day she had trouble breathing. Please don't ask me about it again."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "I'm sorry, I shouldn't have repeated that. Did you get to see her before?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I visited the weekend before. She said she was fine, and I believed her. I still feel guilty about that."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "I feel guilty too. Luke was with my grandfather at the end, and I was here taking an exam."
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Oh, that's great, good for you! I bet you did awesome on that exam."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "That helps. Does your mom know you're sick?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "She knows I don't feel well, but I told her it was just a cold. I didn't want her to worry. I feel bad about that."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Do you know what the doctor is going to say?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Okay, change of subject. What's the first real meal you'll have when your throat stops hurting?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "A giant plate of spaghetti, I think. I'm really tired of soup. Maybe garlic bread too."
+    }
+  ]
+}

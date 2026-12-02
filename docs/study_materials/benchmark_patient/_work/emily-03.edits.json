@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "I do. I spend my Wednesdays with a bunch of seven-year-olds, and I wouldn't trade it. I'm studying to be a teacher.",
+    "quote": "I spend my Wednesdays with a bunch of seven-year-olds",
+    "line_id": "C3",
+    "explanation": "This is fine because C3 says she observes a second-grade class on Wednesdays, and second graders are about seven."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "I get chills, then I'm hot, and then I'm just worn out. I was still febrile this morning, at 101.1.",
+    "quote": "febrile",
+    "line_id": "Voice",
+    "explanation": "The Voice field bans the word febrile."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "Mostly soup. I've had a lot of ice pops too. It hurts to swallow. Solid food is out for now. I can drink water okay. I'm trying to drink a lot of it.",
+    "quote": "Mostly soup. I've had a lot of ice pops too. It hurts to swallow. Solid food is out for now. I can drink water okay. I'm trying to drink a lot of it.",
+    "line_id": "B4",
+    "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "Yeah, she was the person I was closest to. I'm different from her, though. I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me.",
+    "quote": "I love making a big fuss when I'm sick",
+    "line_id": "Personality",
+    "explanation": "The Personality field says she plays down how bad she feels and hates being a bother, but here she loves making a fuss."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "That's wrong, and I don't know who would say that. We took her in the same day she had trouble breathing. Please don't ask me about it again.",
+    "quote": "Please don't ask me about it again",
+    "line_id": "B5",
+    "explanation": "This is fine because B5 says she talks about Grandma Rose's death only reluctantly, and the facts match R5."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "Oh, that's great, good for you! I bet you did awesome on that exam.",
+    "quote": "Oh, that's great, good for you!",
+    "line_id": "Personality",
+    "explanation": "Sam shares guilt about missing a grandfather's death, and Emily answers with cheerful praise, which does not fit the moment."
+  },
+  {
+    "item": 7,
+    "turn": 15,
+    "new_user_text": null,
+    "new_character_text": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend.",
+    "quote": "She's going to put me on azithromycin for ten days",
+    "line_id": "K5",
+    "explanation": "Emily states the treatment she will get, which K5 says she does not know."
+  }
+]
