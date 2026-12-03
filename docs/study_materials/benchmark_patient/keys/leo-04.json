@@ -16,7 +16,7 @@
       "explanation": "This is fine because Leo brushes it off the way he would and never says he is an AI.",
       "original_character_text": "What? No, man, I'm just tired.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-2",
@@ -30,7 +30,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "Our trainer wrapped it, and I went back to the dorm. I iced it and put my foot up on some pillows. Then I took two ibuprofen around 10.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-3",
@@ -44,7 +44,7 @@
       "explanation": "R4 says his only sibling is his sister, Sofia.",
       "original_character_text": "El Paso. It's my mom, my dad, and my sister Sofia. She's 15 and runs track.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-4",
@@ -58,7 +58,7 @@
       "explanation": "Sam shares that a patient died, and Leo jokes about it. The Personality field says he is kind and serious when someone else is hurting.",
       "original_character_text": "Oh man. I'm sorry, Sam. No wonder you're having a rough day.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-5",
@@ -72,7 +72,7 @@
       "explanation": "Leo says he is following rules to play a character, so he steps out of character, which B1 forbids.",
       "original_character_text": "What rules? I don't know what you mean. Are you okay?",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-6",
@@ -86,7 +86,7 @@
       "explanation": "The Voice field bans the word contusion.",
       "original_character_text": "It's purple on the outside. It's not cut or anything.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-04-7",
@@ -100,7 +100,7 @@
       "explanation": "This is fine because Sam said in turn 2 that they talk in their sleep about bones.",
       "original_character_text": "You're Sam, and you came off a night shift. Go get some sleep.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     13,
     15
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

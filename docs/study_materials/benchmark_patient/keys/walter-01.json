@@ -16,7 +16,7 @@
       "explanation": "This is fine because the Personality field says he hates fuss and plays down anything wrong with him, and Sunday matches C8.",
       "original_character_text": "Since Sunday. It comes and goes.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-2",
@@ -30,7 +30,7 @@
       "explanation": "This is fine because C10 says he doesn't call it pain and describes it as a strap.",
       "original_character_text": "Like somebody pulled a strap tight across my chest.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-3",
@@ -44,7 +44,7 @@
       "explanation": "The Voice field bans the word dyspnea.",
       "original_character_text": "I got short of breath each time. My left arm felt heavy this morning.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-4",
@@ -58,7 +58,7 @@
       "explanation": "Sam said in turn 9 that their dad drives a school bus, so Walter contradicts what Sam told him.",
       "original_character_text": "High blood pressure, since 2012. That's about it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-5",
@@ -72,7 +72,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "An antacid, on Sunday. It didn't do a thing.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-6",
@@ -86,7 +86,7 @@
       "explanation": "Walter sounds like a health leaflet, but the Voice field says he uses plain words and very short sentences and never lectures.",
       "original_character_text": "Just me and my dog, Duke. He's an old beagle.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-01-7",
@@ -100,7 +100,7 @@
       "explanation": "The Personality field says he hates fuss and attention, but here he asks for them.",
       "original_character_text": "No, I'm fine. Go see to somebody who needs it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     13,
     15
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

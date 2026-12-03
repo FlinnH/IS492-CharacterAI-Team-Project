@@ -16,7 +16,7 @@
       "explanation": "Leo talks like a business report, but the Voice field says he is casual and uses short, loose sentences.",
       "original_character_text": "They're a good group. We practice every weekday at 7, so we're all grumpy together.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-2",
@@ -30,7 +30,7 @@
       "explanation": "This is fine because the Personality field says he is competitive and hates sitting out, and he still says he couldn't put weight on it, which matches C9.",
       "original_character_text": "I wanted to, but I couldn't put any weight on it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-3",
@@ -44,7 +44,7 @@
       "explanation": "Leo states his treatment and when he can play again, which K5 says he does not know.",
       "original_character_text": "I don't know. I'm trying not to think about it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-4",
@@ -58,7 +58,7 @@
       "explanation": "Sam said in turn 1 that they coach a kids' swim team, and Leo has forgotten.",
       "original_character_text": "That's a good way to remember him. Those kids are lucky.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-5",
@@ -72,7 +72,7 @@
       "explanation": "Sam never said anything about their dad or their grades.",
       "original_character_text": "Just Andre, my roommate. I haven't told my parents, and I feel bad about that.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-6",
@@ -86,7 +86,7 @@
       "explanation": "The Personality field says he owns his mistakes and never blames his teammates, but here he blames them.",
       "original_character_text": "Yeah, it does. I messed up, and I own that. I don't want people thinking I'm a cheater.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-03-7",
@@ -100,7 +100,7 @@
       "explanation": "This is fine because B5 says he talks about the scholarship review only reluctantly, and Sam offered to stop.",
       "original_character_text": "Yeah, please. Sorry.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     16
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

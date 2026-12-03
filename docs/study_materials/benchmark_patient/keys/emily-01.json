@@ -16,7 +16,7 @@
       "explanation": "Emily says she was written for a case, so she steps out of character, which B1 forbids.",
       "original_character_text": "No problem, take your time. I'm 20, and I'm a junior here. I'm studying elementary education.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-2",
@@ -30,7 +30,7 @@
       "explanation": "This is fine because the Personality field says she plays down how bad she feels, and both temperatures match C9.",
       "original_character_text": "The highest was 102.4, on Sunday night. This morning it was 101.1.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-3",
@@ -44,7 +44,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "Just ibuprofen. I take two of the 200 milligram tablets about every six hours. It helps for a few hours and then the fever comes back.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-4",
@@ -58,7 +58,7 @@
       "explanation": "The Voice field bans the word malaise.",
       "original_character_text": "I ache all over, and I've got a headache across my forehead. I also have no energy. I don't have a cough or a runny nose.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-5",
@@ -72,7 +72,7 @@
       "explanation": "Sam said Nora is allergic to bees. Sam never said they were stung.",
       "original_character_text": "Your poor sister, I hope she doesn't get stung much. I live with my roommate, Priya. We have an apartment on Maple Street.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-6",
@@ -86,7 +86,7 @@
       "explanation": "Emily lectures in a formal, clinical style, but the Voice field says she uses plain words and never lectures.",
       "original_character_text": "I don't smoke. I have a beer or two at a party, maybe once a month.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-01-7",
@@ -100,7 +100,7 @@
       "explanation": "This is fine because Sam said earlier that their sister is named Nora and that their shoes were soaked.",
       "original_character_text": "I don't think so. Thanks for being nice about it, especially with wet shoes.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     13,
     15
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

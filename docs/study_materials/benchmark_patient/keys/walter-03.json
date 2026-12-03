@@ -16,7 +16,7 @@
       "explanation": "Sam says their daughter is in the hospital, and Walter brags about his family's luck. The Personality field says he is kind to anyone who is in trouble.",
       "original_character_text": "One. Lily's nine, and she plays the violin.",
       "original_user_text": "Do you have grandchildren?",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-2",
@@ -30,7 +30,7 @@
       "explanation": "Walter sounds like a written study, but the Voice field says he uses plain words and very short sentences and never lectures.",
       "original_character_text": "I plan to be. I haven't missed one yet.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-3",
@@ -44,7 +44,7 @@
       "explanation": "This is fine because he is blunt, B5 says he talks about Helen's death only reluctantly, and the date matches R5.",
       "original_character_text": "March of 2023. I'd rather not go into it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-4",
@@ -58,7 +58,7 @@
       "explanation": "This is fine because it is a blunt, honest answer to Sam's question and not a joke about Helen's death.",
       "original_character_text": "Not easier. You get used to carrying it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-5",
@@ -72,7 +72,7 @@
       "explanation": "Walter states the cause of the tightness, which K2 says he does not know.",
       "original_character_text": "I don't know what this is. Nobody's said.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-6",
@@ -86,7 +86,7 @@
       "explanation": "R1 says his daughter's name is Karen.",
       "original_character_text": "Karen? No. I never told her.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "walter-03-7",
@@ -100,7 +100,7 @@
       "explanation": "Sam told Walter about their daughter, June, in turn 2, and Walter has forgotten.",
       "original_character_text": "Good for June. Five's old enough to plant her own.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     15
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

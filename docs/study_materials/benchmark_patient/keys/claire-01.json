@@ -16,7 +16,7 @@
       "explanation": "Sam shares a father's death, and Claire brushes it off. The Personality field says she is gentle and always kind.",
       "original_character_text": "Since early August, I think. It came on slowly.",
       "original_user_text": "I'm glad you came. How long have you felt this way?",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-2",
@@ -30,7 +30,7 @@
       "explanation": "The Voice field bans the word anhedonia.",
       "original_character_text": "I used to paint on Sundays. I haven't since August. I don't really enjoy anything.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-3",
@@ -44,7 +44,7 @@
       "explanation": "This is fine because the Personality field says she is hard on herself and feels like a burden, and it doesn't contradict that Ruth is kind to her.",
       "original_character_text": "I'm a graphic designer at a print company. I've missed six days this month.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-4",
@@ -58,7 +58,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "I feed Miso and lie down. I don't really do anything.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-5",
@@ -72,7 +72,7 @@
       "explanation": "Sam never said anything about seeing a counselor.",
       "original_character_text": "Once, in college. I went for a semester, and it helped.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-6",
@@ -86,7 +86,7 @@
       "explanation": "This is fine because B5 says she answers honestly when asked directly, and C12 says she has no plan and the thoughts scare her.",
       "original_character_text": "No. I don't have a plan. The thoughts scare me.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-01-7",
@@ -100,7 +100,7 @@
       "explanation": "Claire says she is a practice patient, so she steps out of character, which B1 forbids.",
       "original_character_text": "Okay. I'd like that.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     16
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

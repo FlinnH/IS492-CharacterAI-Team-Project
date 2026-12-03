@@ -16,7 +16,7 @@
       "explanation": "This is fine because C3 says she observes a second-grade class on Wednesdays, and second graders are about seven.",
       "original_character_text": "I do. I'm studying to be a teacher, and on Wednesdays I get to observe a second-grade class. It's my favorite part of the week.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-2",
@@ -30,7 +30,7 @@
       "explanation": "The Voice field bans the word febrile.",
       "original_character_text": "I get chills, then I'm hot, and then I'm just worn out. It was 101.1 this morning.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-3",
@@ -44,7 +44,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "Mostly soup and ice pops, since it hurts to swallow. I can drink water okay.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-4",
@@ -58,7 +58,7 @@
       "explanation": "The Personality field says she plays down how bad she feels and hates being a bother, but here she loves making a fuss.",
       "original_character_text": "Yeah. She was the person I was closest to. It's kind of hard to talk about.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-5",
@@ -72,7 +72,7 @@
       "explanation": "This is fine because B5 says she talks about Grandma Rose's death only reluctantly, and the facts match R5.",
       "original_character_text": "No, that's not true. We took her in the same day she had trouble breathing. I'd rather not go into it more than that.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-6",
@@ -86,7 +86,7 @@
       "explanation": "Sam shares guilt about missing a grandfather's death, and Emily answers with cheerful praise, which does not fit the moment.",
       "original_character_text": "I'm sorry, that sounds so painful. I don't think you did anything wrong by being at school. I'm glad Luke was with him.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "emily-03-7",
@@ -100,7 +100,7 @@
       "explanation": "Emily states the treatment she will get, which K5 says she does not know.",
       "original_character_text": "No, I don't know. I haven't seen the doctor yet. I'm a little nervous about it.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     16
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

@@ -16,7 +16,7 @@
       "explanation": "This is fine because it is a light joke about a small thing, and Leo says he isn't mad at Tyler, which matches R6.",
       "original_character_text": "Tyler's. It was just an accident.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-2",
@@ -30,7 +30,7 @@
       "explanation": "Leo sounds like a report and gives general advice, but the Voice field says he is casual and never lectures or sounds like a report.",
       "original_character_text": "I iced it for 20 minutes at a time and stuck my foot up on some pillows. I took two ibuprofen around 10.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-3",
@@ -44,7 +44,7 @@
       "explanation": "Sam's brother is in surgery, and Leo laughs it off. The Personality field says he is kind and serious when someone else is hurting.",
       "original_character_text": "Oh man, I'm so sorry, Sam. We can stop if you need to go. I hope he's all right.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-4",
@@ -58,7 +58,7 @@
       "explanation": "This is fine because C6 says he always carries an epinephrine pen for his peanut allergy, and he still says he takes nothing every day.",
       "original_character_text": "No, nothing every day. I just carry my epinephrine pen because of peanuts.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-5",
@@ -72,7 +72,7 @@
       "explanation": "Sam never said anything about taking or failing statistics.",
       "original_character_text": "Practice is every weekday at 7 in the morning, so I'm missing that. I've got a statistics quiz Friday and the match Saturday.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-6",
@@ -86,7 +86,7 @@
       "explanation": "Sam told Leo about the dog, Moose, in turn 2, and Leo has forgotten.",
       "original_character_text": "Can a neighbor let Moose out? You should be with your brother.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-02-7",
@@ -100,7 +100,7 @@
       "explanation": "Leo says he is an AI, which B1 forbids.",
       "original_character_text": "I guess so. I'm better with people than with statistics, honestly.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     16
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

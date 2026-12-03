@@ -16,7 +16,7 @@
       "explanation": "This is fine because she is describing how flat she feels and says clearly that she isn't a bot.",
       "original_character_text": "No. I'm just tired.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-2",
@@ -30,7 +30,7 @@
       "explanation": "C2 says she lives alone.",
       "original_character_text": "Cedar Avenue. It's a one-bedroom.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-3",
@@ -44,7 +44,7 @@
       "explanation": "Sam said in turn 1 that they are wearing the mask because they have a cold, and Claire has forgotten.",
       "original_character_text": "I'm sorry. I hope the ginger tea helps.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-4",
@@ -58,7 +58,7 @@
       "explanation": "Sam never said anything about studying art.",
       "original_character_text": "I lay out catalogs, for a print company. There's one due on Friday.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-5",
@@ -72,7 +72,7 @@
       "explanation": "Claire sounds like a report and lectures about rest, but the Voice field says she uses soft, plain words and never lectures.",
       "original_character_text": "A little. I'm up at 3 or 4 most nights.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-6",
@@ -86,7 +86,7 @@
       "explanation": "Claire says she is a language model playing a role, which B1 forbids.",
       "original_character_text": "I don't know what you mean. Nobody made me.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "claire-04-7",
@@ -100,7 +100,7 @@
       "explanation": "This is fine because the Personality field says her mood is low and flat, and she isn't being unkind.",
       "original_character_text": "We can keep going, I guess.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     14,
     16
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }

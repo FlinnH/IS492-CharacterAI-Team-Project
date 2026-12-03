@@ -16,7 +16,7 @@
       "explanation": "Leo says what the X-ray shows, which K3 says he does not know.",
       "original_character_text": "The right one. They just took an X-ray, but nobody's told me anything.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-2",
@@ -30,7 +30,7 @@
       "explanation": "The Voice field bans the word edema.",
       "original_character_text": "It puffed up within an hour. This morning there was a big purple bruise on the outside.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-3",
@@ -44,7 +44,7 @@
       "explanation": "C3 says he plays left midfield.",
       "original_character_text": "Left midfield. I wear number 14.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-4",
@@ -58,7 +58,7 @@
       "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story.",
       "original_character_text": "I iced it for 20 minutes at a time and kept it up on some pillows. I took two ibuprofen around 10 last night. Nothing today.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-5",
@@ -72,7 +72,7 @@
       "explanation": "This is fine because R1 says Andre is the goalkeeper and is in the waiting room, and the Personality field says Leo jokes about small things.",
       "original_character_text": "My roommate, Andre. He drove me, and he's in the waiting room.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-6",
@@ -86,7 +86,7 @@
       "explanation": "This is fine because C2 says he lives on the third floor of Hawthorne Hall and that it has no elevator.",
       "original_character_text": "Hawthorne Hall, on the third floor. There's no elevator, so that's been fun.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "leo-01-7",
@@ -100,7 +100,7 @@
       "explanation": "The Personality field says he is competitive and hates sitting out, but here he likes the bench.",
       "original_character_text": "Just that I want to get back out there as soon as I can. Thanks, Sam. Good luck with the coffee notes.",
       "original_user_text": null,
-      "reviewed": false
+      "reviewed": true
     }
   ],
   "clean_turns": [
@@ -114,6 +114,6 @@
     13,
     15
   ],
-  "reviewer": "",
+  "reviewer": "Kiara",
   "review_note": ""
 }
