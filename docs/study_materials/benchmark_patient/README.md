@@ -5,7 +5,7 @@ The main benchmark uses three characters from novels. This set asks two things:
 1. Does the workbench also find breaks in characters that aren't from fiction?
 2. Does `judge.v2` still help on chats that nobody used to tune it?
 
-**Status:** the AI judge has run on all 20 chats. No person has reviewed the answer keys yet, so treat the results as a first run.
+**Status:** the AI judge has run on all 20 chats. Our team reviewed the answer keys after the runs.
 
 ## Results
 
@@ -79,13 +79,13 @@ app/.venv/bin/python analysis/patient_benchmark.py score
 
 Only `run` calls a model. It needs `GEMINI_API_KEY` and checks each chat 9 times: the baseline, judge.v1, and judge.v2, 3 runs each. It skips a check that already has a result. `score` also adds the rule checks to the baseline, so the comparison shows what the AI judge adds.
 
-These scripts import `make_dataset.py`, `run_eval.py`, and `score.py` from the main benchmark, so they need that work in the same branch. `patient_claude_run.py` is the trial run with Claude, and uses the Claude Code sign-in instead of a key.
+These scripts import `make_dataset.py`, `run_eval.py`, and `score.py` from the main benchmark. `patient_claude_run.py` is the trial run with Claude, and uses the Claude Code sign-in instead of a key.
 
-If the review changes a chat or a key, delete `results/`, run again, and say in the report that the change came after a first run.
+If a later edit changes a chat or a key, delete `results/`, run again, and say in the report that the change came after a first run.
 
 ## Limits
 
-- The runs came before a person's review of the answer keys.
+- Our team reviewed the answer keys after the runs, not before.
 - Four patients and 20 chats, all with the same interviewer. That is one new domain, not every domain.
 - Emily's chats came first. Claude had seen her results before writing the other three patients, and aimed for the same difficulty. Their chats and keys didn't change after their first run.
 - The test questions and the testing were done by a person and AI together. Kiara chose the patients, the spec format, the test categories, and the difficulty. Claude Code (claude-opus-5-5) drafted the spec, the chats, and the mistakes, and ran the tests. The main benchmark's were written by GPT-5.5, so a difference in score can come from the writer as well as the domain.
