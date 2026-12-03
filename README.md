@@ -444,7 +444,7 @@ itself sends to models are in [app/prompts/](app/prompts/README.md).
 | --- | --- | --- |
 | Anthropic | Literature search, README drafting and editing, repo initial file template | Flynn |
 | Anthropic | Competitive landscape research and drafting, bibliography formatting | Kiara |
-| Claude Code | CP4: the fever patient test set. The test questions and the testing were done by a person and AI together: Kiara chose the scenario, the persona, the spec format, and the test categories, and Claude Code drafted the spec, chats, and answer keys, wrote the scripts, and ran the tests | Kiara |
+| Claude Code | CP4: the four-patient test set. The test questions and the testing were done by a person and AI together: Kiara chose the patients, the spec format, the test categories, and the difficulty, and Claude Code drafted the specs, chats, and answer keys, wrote the scripts, and ran the tests | Kiara |
 | ChatGPT| Refining md writings and slide texts| Gawon |
 | NotebookLM | understanding and extracting key information for Literature Review | Gawon |
 | Anthropic | CP2: planning the workflow + starter files | Flynn |
