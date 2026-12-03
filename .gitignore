@@ -13,3 +13,8 @@ node_modules/
 .claude/launch.json
 app/data/
 private/
+
+# API key files for analysis/ (never commit a key)
+gpt-api*
+gpt_api*
+analysis/_runs/

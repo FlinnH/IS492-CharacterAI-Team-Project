@@ -1,6 +1,8 @@
 # User study plan 
 
 
+**Update, Dec 1, 2026:** the team picked Track B, so this study wasn't run for CP4. It is kept for the follow-up user study, and the final report's future work points here.
+
 ## Research question
 
 When creators use our workbench, do they find character breaks more accurately than they do alone, or than the AI does alone? Do they follow the AI blindly? Is the tool easy to use?

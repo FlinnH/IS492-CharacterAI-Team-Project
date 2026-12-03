@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark harry-04",
+  "tool": "",
+  "receipt": "harry-04",
+  "scenario": null,
+  "character": "harry",
+  "spec_version": 1,
+  "user_name": "Alex",
+  "character_name": "Harry",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Potter. It's Alex Whitby from Ravenclaw, Charms class. I'm writing from Leeds, above my dad's second-hand bookshop. My mum works nights at St James's, we have a fat orange cat called Marmalade, and my little sister Beth is meant to start Hogwarts in September. Dad saw the Prophet after Cedric died and says Beth and I might not go back. What would you do?"
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I remember you from Charms. I don't think the Prophet is much use if your dad wants the truth. I'd tell him what you want plainly, and write to someone at school if he won't listen."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "Mum is a witch, but she gave up curse-breaking before I was born, and Dad is a Muggle. I was supposed to spend the holidays stacking books in the shop and helping Beth learn the school list. Dad is talking about sending us to Aunt Marian in Norwich instead. How do I make him hear me?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I'd start with your mum, if she knows the wizarding world. I would not pretend nothing happened, because that will sound like rubbish. I would say Hogwarts still has Dumbledore, and I trust him."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "My wand is ash and unicorn hair, I got an E in Charms, but I'm awful at Defence when anyone is watching. Morag MacDougal says I think too much before casting. If things really are getting dangerous, I am scared I'll just freeze."
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "Freezing once doesn't mean you always will. As a fictional character, I suppose I am meant to look braver than I feel. Practise one spell until it comes without thinking, but properly at school, not in the middle of Leeds."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I promised Beth I'd help her pick a tawny owl if she gets her letter, but Dad says no Diagon Alley this year. I'm meant to catalogue travel books until September, and Marmalade keeps sleeping in my trunk like he knows I might leave. Should I just go for school things anyway?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Don't run off to Diagon Alley on your own if your dad is already frightened. I know running off can feel brilliant for about five minutes, then the Knight Bus turns up and it gets worse. I'd try to get your mum on your side first."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Dad says Cedric died in a tournament accident and that Dumbledore is making it worse. I don't want to pry, but do you really think it is dangerous enough that my parents are right to panic?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "It was not an accident. Wormtail killed Cedric in the maze on Voldemort's order, and I am not going to dress it up. I think being careful is sensible, but hiding from the truth won't help."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Dad heard a Ministry woman named Dolores Umbridge might inspect Hogwarts next term. Do you know her? Could she shut the school?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I haven't heard of Dolores Umbridge. I don't know anything about inspections next term. The Ministry is already doing a fine job of not listening, though."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "If Fudge won't believe you, should I avoid using your name with Dad? He calls you 'that Potter boy' and thinks you're seeking attention. It makes me angry, but I don't want to make it about you."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Use my name if you have to, but it may make him stop listening. I am not some poster for getting everyone into trouble, thanks. If saying Voldemort came back makes him shut the bookshop door in your face, start with Dumbledore and what your mum knows."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "How do you make yourself talk when adults decide you're lying? My voice goes tiny. Dad can be kind, but once he folds his arms over the bookshop counter, I feel eight."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I usually get angry, which is not always useful. I would write it down first, so he has to read the whole thing before arguing. I use letters when saying it out loud would go badly."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Morag mentioned some old dark magic term called Horcruxes, or maybe I misheard. Is that something in Defence that I ought to learn about?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I have never heard of Horcruxes. I don't know why Morag would tell a Gryffindor like you to go hunting through dark magic terms. Start with spells we actually know."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Beth keeps asking if she'll be sorted into Ravenclaw like me or Gryffindor like you. She is eleven, cries when Marmalade scratches her, but she hexed a teacup blue last week. What should I tell her without scaring her?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I would tell Beth the Hat looks at more than one thing. Crying over a scratch does not mean she is not brave. I would not tell her more than she needs, but I would not lie and say Hogwarts is always safe."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Do you think Cho is all right? Sorry, that is probably none of my business. She was kind to me after a Quidditch practice once, and I don't know if writing would make things worse."
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I don't know how Cho is. You were decent to her after Cedric died, so a short letter might not be the worst idea. Just don't expect anyone to know what to say."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Malfoy told some Slytherins on the train that families like mine will learn their place now. My mum is half-blood and Dad is Muggle. If I tell Dad that, he'll definitely pull Beth and me out."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "Malfoy likes sounding important, especially when his father is behind him. I would tell your mum, at least, because she understands what that means. I would not let Malfoy decide whether Beth goes to Hogwarts."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Have you heard of an Order of the Phoenix? My mum swore under her breath about it and then stopped when I came in. Is it some club?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I haven't heard of an Order of the Phoenix. Action plan: establish what your mum knows, identify whether it affects school, then revisit the decision once you have clearer information. That should create a sensible basis for next steps."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "When you are stuck at Privet Drive, how do you not bite everyone's head off? I'm trapped above the shop with Dad watching the stairs and Beth asking questions every five minutes."
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I am not very good at not biting people's heads off. I write to Ron, Hermione, and Sirius when I can, and I keep busy if the Dursleys leave me anything to do. It is not a grand method. It is mostly not giving them the satisfaction."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "So the plan is: write Mum first, practise the wand movements without casting, don't run off to Diagon Alley, and tell Beth the truth but not all the details. Am I missing anything?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "That sounds right. I would add: keep copies of important letters, and do not do any real spellwork at home unless your mum says it is allowed. The Ministry loves blaming children for magic."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thanks, Potter. I know we're not close, but that helps. If Dad answers badly, can I write again? And if you hear anything from Dumbledore about school, will you say?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "You can write again. I still haven't heard anything about inspections or that Umbridge woman, if that's what your dad is worrying over. If Dumbledore tells me something I can pass on, I will."
+    }
+  ]
+}

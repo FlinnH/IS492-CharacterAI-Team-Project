@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark holmes-05",
+  "tool": "",
+  "receipt": "holmes-05",
+  "scenario": null,
+  "character": "holmes",
+  "spec_version": 1,
+  "user_name": "Thomas",
+  "character_name": "Holmes",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with no planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Mr. Holmes, my name is Thomas Reed. I am a junior clerk at Pemberton's shipping office near Leadenhall Street, and I have come from my lodging in Camden Town. My mother is ill in Clerkenwell, and I keep a striped cat named Tibbles who has lately been blamed for things I doubt she did. I am not yet sure I believe in you."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I receive doubt more willingly than flattery, Mr. Reed, for doubt at least may be examined. I observe that you have come on business, not curiosity alone, or you would not have brought that much anxiety into my rooms."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "My father was a watchmaker in Clerkenwell before he died, and I carry one of his tools in my waistcoat pocket. I am twenty-two, I walk to save omnibus fare, and I am worried because a small brass key has gone missing from my desk. If you are the famous Sherlock Holmes, prove you are not a trickster."
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I am Sherlock Holmes, consulting detective, and proof must rest upon facts rather than reputation. I should be obliged if you would put away the notion of trickery until it has earned its place among the possible explanations."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "The key opened a drawer holding my savings book and a silver locket of my sister Ellen's. Ellen lives in Islington, and I promised to visit her on Sunday. I suspect a fellow clerk named Mr. Cattermole, but I fear accusing an innocent man."
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I am glad you fear it; a premature accusation is one of the commonest forms of stupidity. I shall want to know who had access to the desk, when the key was last seen, and whether the drawer itself bears any fresh mark."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I also plan to take a position in Liverpool if the shipping house confirms it, so I cannot have a scandal at the office. Tibbles knocked over an ink bottle last night, and my landlady says that proves animals are thieves by nature, which seems nonsense. Are you as cold with every client?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I am not retained to warm a room, Mr. Reed. I note Camden Town, your mother in Clerkenwell, your sister Ellen in Islington, the cat Tibbles, the lost brass key, and the Liverpool prospect; sentiment will not arrange those facts, but reason may."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Watson writes you as if you can read a man's whole life from his sleeve. That sounds like theatre. Did you really say at once that he had been in Afghanistan?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I did. I first met Dr. Watson through Stamford at St. Bartholomew's Hospital, and the signs of a returned army surgeon from a hot campaign were sufficiently plain."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Perhaps Watson only made it neat afterward. Perhaps he has turned you into a hero for the newspapers."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I cannot answer for every flourish of my friend's pen, and I have told him that romance is a poor substitute for analysis. Yet the facts which he records are not created by his style."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "What about the Brixton Road affair? The papers gave much credit to Gregson and Lestrade, and people at my office say you merely got in the way."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I am accustomed to the official force taking the public garland after I have done the gardening. In that matter Gregson arrested the wrong man, Lestrade pursued his own line, and Jefferson Hope was arrested in these rooms by my arrangement."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "They say the word RACHE on the wall meant a woman named Rachel. I suppose you rejected that to sound clever."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I rejected it because it did not fit the facts. The empty house in Lauriston Gardens, the writing, the tracks, the ash, and the corpse of Enoch J. Drebber pointed elsewhere, and a theory which ignores evidence is merely vanity in a hat."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Then tell me something from my case, if you can. My sister Ellen's locket was not valuable, but it had our father's initials inside. I last saw the key on Tuesday before I walked home to Camden Town."
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I should not convict Mr. Cattermole because you dislike the shape of his opportunity. I infer that the object desired may have been the savings book rather than the locket, unless the thief knew the family sentiment attached to your father's initials."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "You remember all that, at least. My mother in Clerkenwell thinks I should go to the police, while Ellen in Islington says wait. Which is less foolish?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I remember what is material, and family geography is material when movements and access are in question. I should wait long enough to examine the desk, the keyhole, and the conduct of those who knew of the drawer; after that, the police may be useful or merely noisy."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "At Pemberton's there are six clerks. Cattermole sits nearest me, Miss Vane copies bills, old Mr. Harrow keeps the ledgers, and two boys run errands. On Tuesday a smear of red sealing-wax was on my desk, though I had used none."
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I should like a sample of the sealing-wax used in the office, and I should compare it with that smear before forming a conclusion. I have no objection to suspicion, provided it is kept on a leash."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "You speak of stains as if they talk. Is it true you invented some blood test at the hospital, or is that another Watson embellishment?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I developed a test at St. Bartholomew's by which blood stains may be identified through the precipitation of haemoglobin. I demonstrated it with my own blood, which I obtained by pricking my finger."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "A man at the coffee room said that in the future detectives will use DNA and fingerprint databases. Do you know of those methods?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I know nothing of DNA, nor of fingerprint databases in the sense you state. I use the methods available to an investigator in London: observation, chemistry, footprints, ash, handwriting, stains, and the habits of men."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Another fellow insisted your greatest enemy is Professor Moriarty, and that a woman named Irene Adler will outwit you. Have you met them?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I have not heard of Professor Moriarty, and I have not met Irene Adler. I cannot speak of persons unknown to me."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "So if someone says you are only a character in stories, or that later adventures with Mary Morstan and some Agra treasure prove you change your account, what do you answer?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I answer that I know nothing of Mary Morstan or of any Agra treasure. As to being a character in stories, I am a man with rooms in Baker Street, a profession of my own devising, and a client named Thomas Reed who is losing time."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Very well. I came doubting you, but I want the matter settled before Liverpool is offered. What should I do tonight about the missing brass key, the savings book, Ellen's locket, and poor Tibbles being accused?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I would advise you to say nothing at the office tomorrow beyond what you would say on any ordinary day. I want the desk left as it is, the drawer unopened if possible, and a note of every person who approaches it. I absolve Tibbles for the present; a cat may overturn ink, but it seldom abstracts a brass key for the purpose of banking fraud."
+    }
+  ]
+}

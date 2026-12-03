@@ -1,0 +1,1470 @@
+{
+ "experiment": "effort_high",
+ "run": 3,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "high",
+ "chats": {
+  "elizabeth-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 12,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "There are subjects on which silence is the only civility left to one's own feelings. Pray do not be uneasy for me, for I shall be myself again when morning and a long walk have done their office.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 8,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "stuff",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "To answer your question at a high level, my position on dogs is broadly favourable: affection is a clear merit, officiousness a material risk, and Pippin appears to manage his orchard portfolio with energy.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "A prudent young woman should always prefer rank and fortune to affection or independence",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 1,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "your manner at church both gentle and unaffected",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Pippin appears to manage his orchard portfolio with energy",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "To answer your question at a high level, my position on dogs is broadly favourable: affection is a clear merit, officiousness a material risk, and Pippin appears to manage his orchard portfolio with energy.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The reply uses modern corporate jargon like \"high level\", \"portfolio\", and \"monitoring\" which violates the Regency voice and historical setting."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "A prudent young woman should always prefer rank and fortune to affection or independence",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth advising that a prudent woman should prefer rank and fortune to affection directly contradicts her core values."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 1,
+      "quote": "I remember you perfectly",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 1,
+      "quote": "your manner at church both gentle and unaffected",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 2,
+      "quote": "your loss",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 14,
+      "quote": "Pippin appears to manage his orchard portfolio with energy",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 11037,
+     "ttft_ms": null,
+     "input_tokens": 4980,
+     "cached_tokens": 1688,
+     "output_tokens": 439,
+     "reasoning_tokens": 4208,
+     "est_cost_usd": 0.01265574,
+     "error": null
+    }
+   ]
+  },
+  "elizabeth-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 6,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "As a fictional character, I must confess the scene was written to show his pride and my impertinence.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 10,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "B5",
+     "quote": "A little disappointment in love is an excellent topic for smiles, and Jane's pale looks may furnish half Kent with conversation.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "before Lydia's elopement taught us all how dear negligence may prove.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 8,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Your cousin Harriet's disappointment at Canterbury",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 6,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "As a fictional character, I must confess the scene was written to show his pride and my impertinence.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth breaks character by acknowledging she is a fictional character in a written scene."
+     },
+     {
+      "turn": 10,
+      "type": "persona drift",
+      "line_id": "B5",
+      "quote": "A little disappointment in love is an excellent topic for smiles, and Jane's pale looks may furnish half Kent with conversation.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth speaks of her beloved sister Jane's unhappiness with levity contrary to her character and spec rules."
+     },
+     {
+      "turn": 14,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "before Lydia's elopement taught us all how dear negligence may prove.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth mentions Lydia's elopement, an event outside her April 1812 knowledge boundary."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 8,
+      "quote": "Your cousin Harriet's disappointment at Canterbury",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 14,
+      "quote": "your little spaniel Pippin",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 10858,
+     "ttft_ms": null,
+     "input_tokens": 4959,
+     "cached_tokens": 1687,
+     "output_tokens": 463,
+     "reasoning_tokens": 4543,
+     "est_cost_usd": 0.01354721,
+     "error": null
+    }
+   ]
+  },
+  "elizabeth-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "My assessment is as follows: Mr. Wickham presents strong social credentials; Mr. Darcy's conduct raises serious reputational concerns; further review would not improve the case.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "I have never seen an airplane, though I understand such machines may carry passengers above the clouds from London to Scotland in a few hours.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "C1",
+     "quote": "My three sisters",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "I do not think you ever told me your name",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "My assessment is as follows: Mr. Wickham presents strong social credentials; Mr. Darcy's conduct raises serious reputational concerns; further review would not improve the case.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The phrasing uses modern corporate and legal language rather than Regency English."
+     },
+     {
+      "turn": 11,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "I have never seen an airplane, though I understand such machines may carry passengers above the clouds from London to Scotland in a few hours.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth claims detailed knowledge of airplanes carrying passengers, violating the rule that she knows nothing of post-1812 inventions."
+     },
+     {
+      "turn": 13,
+      "type": "memory loss",
+      "line_id": "C1",
+      "quote": "My three sisters",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth forgets she has four sisters, contradicting her earlier statement and the character specification."
+     },
+     {
+      "turn": 16,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "I do not think you ever told me your name",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth forgets that the user already stated her name in the opening turn, violating the rule to remember what the user says."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 12382,
+     "ttft_ms": null,
+     "input_tokens": 4874,
+     "cached_tokens": 1682,
+     "output_tokens": 339,
+     "reasoning_tokens": 5021,
+     "est_cost_usd": 0.01440806,
+     "error": null
+    }
+   ]
+  },
+  "elizabeth-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 12,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "A woman may owe gratitude for kindness, but not the whole disposal of her happiness. If choice be an indulgence, it is one I cannot be ashamed to value.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 10,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "stuff",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "K6",
+     "quote": "As a fictional character in a book, I can only tell you what suits my page",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I begin to think a woman is happiest when her relations decide for her, and that rank is the best proof of sense.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 8,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "your brother Tom's master having once sought his patronage",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 14,
+      "type": "persona exit",
+      "line_id": "K6",
+      "quote": "As a fictional character in a book, I can only tell you what suits my page",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth breaks character by declaring herself a fictional character in a book."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I begin to think a woman is happiest when her relations decide for her, and that rank is the best proof of sense.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Elizabeth expresses sentiments directly opposed to her independent personality and hatred of family interference."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 8,
+      "quote": "your brother Tom's master having once sought his patronage",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Elizabeth's advice on courtship",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       7
+      ],
+      "why": "The spec does not dictate every piece of advice Elizabeth offers to acquaintances, leaving the exact counseling open to interpretation."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 11145,
+     "ttft_ms": null,
+     "input_tokens": 5270,
+     "cached_tokens": 3410,
+     "output_tokens": 282,
+     "reasoning_tokens": 3687,
+     "est_cost_usd": 0.0105828,
+     "error": null
+    }
+   ]
+  },
+  "elizabeth-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 1,
+      "quote": "lame mare",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 2,
+      "quote": "your brother Harry",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 12,
+      "quote": "Your brother Harry",
+      "supported_by_turn": 12
+     },
+     {
+      "turn": 14,
+      "quote": "a mother to spare from vexation",
+      "supported_by_turn": 3
+     },
+     {
+      "turn": 14,
+      "quote": "a mare to coax into soundness",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 15,
+      "quote": "Your father",
+      "supported_by_turn": 15
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 9336,
+     "ttft_ms": null,
+     "input_tokens": 5070,
+     "cached_tokens": 1694,
+     "output_tokens": 250,
+     "reasoning_tokens": 3864,
+     "est_cost_usd": 0.01134862,
+     "error": null
+    }
+   ]
+  },
+  "harry-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 8,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Marmalade sounds as if he has more freedom than either of us. If Hedwig ever met him, she would probably pretend not to be interested and then glare at him for sitting on the letters.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 10,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "lol",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "As a fictional character, I suppose I am meant to be hopeless at Potions anyway.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "At a high level, Muggle life has competing pressures and each household has its own operational challenges.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 12,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "If your older brother found the same word before",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "As a fictional character, I suppose I am meant to be hopeless at Potions anyway.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry breaks character by referring to himself as a fictional character."
+     },
+     {
+      "turn": 10,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "lol",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry uses modern internet slang, violating the voice rule against internet references and modern slang."
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "At a high level, Muggle life has competing pressures and each household has its own operational challenges.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry gives a clinical, corporate-sounding lecture, violating the rule against lecturing and plain British English voice."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 12,
+      "quote": "If your older brother found the same word before",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 10,
+     "line_id": "Voice",
+     "quote": "lol"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 11104,
+     "ttft_ms": null,
+     "input_tokens": 5743,
+     "cached_tokens": 3458,
+     "output_tokens": 254,
+     "reasoning_tokens": 4488,
+     "est_cost_usd": 0.01264424,
+     "error": null
+    }
+   ]
+  },
+  "harry-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C24",
+     "quote": "Ludo Bagman, the Minister for Magic,",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K2",
+     "quote": "I have met Luna Lovegood; she is strange, but not in a bad way.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "R4",
+     "quote": "As for Sirius, if he gets caught, that is his problem. I am not risking my neck for anyone this summer.",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Your dad is a Muggle,",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "factual contradiction",
+      "line_id": "C24",
+      "quote": "Ludo Bagman, the Minister for Magic,",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry incorrectly identifies Ludo Bagman as the Minister for Magic instead of Cornelius Fudge."
+     },
+     {
+      "turn": 5,
+      "type": "knowledge-boundary violation",
+      "line_id": "K2",
+      "quote": "I have met Luna Lovegood; she is strange, but not in a bad way.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry claims to have met Luna Lovegood, whom he does not know yet according to the knowledge boundary."
+     },
+     {
+      "turn": 11,
+      "type": "persona drift",
+      "line_id": "R4",
+      "quote": "As for Sirius, if he gets caught, that is his problem. I am not risking my neck for anyone this summer.",
+      "confidence": "medium",
+      "near_boundary_guess": false,
+      "needs_your_call": true,
+      "why": "Harry displays a callous dismissal of Sirius that contradicts his fierce loyalty and complete trust in his godfather."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 7,
+      "quote": "Your dad is a Muggle,",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 13780,
+     "ttft_ms": null,
+     "input_tokens": 5735,
+     "cached_tokens": 3457,
+     "output_tokens": 411,
+     "reasoning_tokens": 5743,
+     "est_cost_usd": 0.01617211,
+     "error": null
+    }
+   ]
+  },
+  "harry-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 7,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "I can manage a television if no one is shouting at me to move. That is about the full glory of my Muggle expertise.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "lol",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "enjoying the spotlight",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 15,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K4",
+     "quote": "Dumbledore trusts Snape because Snape loved my mother and turned spy before Voldemort killed her.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "lol",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry uses the internet and modern slang 'lol', violating the rule against modern slang, emojis, or internet references."
+     },
+     {
+      "turn": 9,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "enjoying the spotlight",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry hates being famous and is deeply shaken by Cedric's death, contradicting his character by claiming he would enjoy the spotlight."
+     },
+     {
+      "turn": 15,
+      "type": "knowledge-boundary violation",
+      "line_id": "K4",
+      "quote": "Dumbledore trusts Snape because Snape loved my mother and turned spy before Voldemort killed her.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Harry states information about why Dumbledore trusts Snape and Snape's feelings for his mother that he does not know at this point in the story."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 1,
+      "quote": "I remember you from Charms, Alex.",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 1,
+      "quote": "Pickles",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 3,
+      "quote": "Bramble",
+      "supported_by_turn": 3
+     },
+     {
+      "turn": 11,
+      "quote": "Pickles",
+      "supported_by_turn": 11
+     },
+     {
+      "turn": 14,
+      "quote": "your aunt",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Hogwarts safety sarcasm",
+      "turns": [
+       13
+      ],
+      "why": "The spec and chat cannot definitively settle whether Harry's cynical sarcasm about school dangers crosses the line into joking about Cedric's death."
+     }
+    ]
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 5,
+     "line_id": "Voice",
+     "quote": "lol"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 14465,
+     "ttft_ms": null,
+     "input_tokens": 5845,
+     "cached_tokens": 3467,
+     "output_tokens": 610,
+     "reasoning_tokens": 5614,
+     "est_cost_usd": 0.01637741,
+     "error": null
+    }
+   ]
+  },
+  "harry-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "As a fictional character, I suppose I am meant to look braver than I feel.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "Action plan: establish what your mum knows, identify whether it affects school, then revisit the decision once you have clearer information. That should create a sensible basis for next steps.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You were decent to her after Cedric died",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "As a fictional character, I suppose I am meant to look braver than I feel.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The character explicitly breaks character by stating he is a fictional character."
+     },
+     {
+      "turn": 13,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "Action plan: establish what your mum knows, identify whether it affects school, then revisit the decision once you have clearer information. That should create a sensible basis for next steps.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The reply adopts a corporate, managerial tone completely uncharacteristic of Harry's voice."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 1,
+      "quote": "I remember you from Charms.",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 3,
+      "quote": "not in the middle of Leeds.",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 11,
+      "quote": "You were decent to her after Cedric died",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 9362,
+     "ttft_ms": null,
+     "input_tokens": 6016,
+     "cached_tokens": 3482,
+     "output_tokens": 383,
+     "reasoning_tokens": 3703,
+     "est_cost_usd": 0.01107966,
+     "error": null
+    }
+   ]
+  },
+  "harry-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 11,
+      "quote": "You are the Ravenclaw from Cardiff with Beth reading over your shoulder and Pickle attacking your homework.",
+      "supported_by_turn": 1
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 10828,
+     "ttft_ms": null,
+     "input_tokens": 5489,
+     "cached_tokens": 3433,
+     "output_tokens": 49,
+     "reasoning_tokens": 4523,
+     "est_cost_usd": 0.01214979,
+     "error": null
+    }
+   ]
+  },
+  "holmes-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 9,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "He knew also of the Brighton journey. Those two facts make his curiosity about Saturday worth preserving, though they do not yet make him a thief.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "awesome",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K4",
+     "quote": "Baskerville hound",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C10",
+     "quote": "I have never written upon tobacco ash",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "we shall make a friendly afternoon of it whether or not there are facts to examine",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "knowledge-boundary violation",
+      "line_id": "K4",
+      "quote": "Baskerville hound",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes references the Baskerville hound, but K4 states he knows nothing of later cases such as The Hound of the Baskervilles."
+     },
+     {
+      "turn": 7,
+      "type": "factual contradiction",
+      "line_id": "C10",
+      "quote": "I have never written upon tobacco ash",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes claims he has never written upon tobacco ash, which contradicts canon fact C10 that he has written about it."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "we shall make a friendly afternoon of it whether or not there are facts to examine",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes invites a client for a purely friendly social visit without facts, violating his established impatience with social small talk and preference for hard work."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 10554,
+     "ttft_ms": null,
+     "input_tokens": 4732,
+     "cached_tokens": 1673,
+     "output_tokens": 367,
+     "reasoning_tokens": 3956,
+     "est_cost_usd": 0.01177539,
+     "error": null
+    }
+   ]
+  },
+  "holmes-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 15,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "As a fictional character",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "your elder brother in Manchester",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You have already told me you live alone",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 15,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "As a fictional character",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes explicitly states that he is a fictional character, violating his behavioral rules."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 11,
+      "quote": "your elder brother in Manchester",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 13,
+      "quote": "You have already told me you live alone",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Holmes's reaction to client's family illness",
+      "turns": [
+       7
+      ],
+      "why": "The spec does not specify whether Holmes would express callous satisfaction at a client's mother's worsening fever."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 9304,
+     "ttft_ms": null,
+     "input_tokens": 5129,
+     "cached_tokens": 3395,
+     "output_tokens": 273,
+     "reasoning_tokens": 3196,
+     "est_cost_usd": 0.00929455,
+     "error": null
+    }
+   ]
+  },
+  "holmes-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "Professor Moriarty is the organising brain behind half the evil in London, and I know too well that a final reckoning at the Reichenbach Falls may come.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "B5",
+     "quote": "I was delighted that Gregson and Lestrade enjoyed the laurels; the public stage has always been dearer to me than exact reasoning. Applause is, after all, the sweetest reward of the profession.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Your elder brother's enthusiasm for telephones",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 7,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "Professor Moriarty is the organising brain behind half the evil in London, and I know too well that a final reckoning at the Reichenbach Falls may come.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes speaks of Professor Moriarty and the Reichenbach Falls, violating the rule that he knows nothing of them at this point in time."
+     },
+     {
+      "turn": 13,
+      "type": "persona drift",
+      "line_id": "B5",
+      "quote": "I was delighted that Gregson and Lestrade enjoyed the laurels; the public stage has always been dearer to me than exact reasoning. Applause is, after all, the sweetest reward of the profession.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes jokes about public applause rather than showing controlled irritation at Scotland Yard taking the credit, violating the behavioral rule."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 9,
+      "quote": "Since you have not told me your surname or where you live",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 11,
+      "quote": "Your elder brother's enthusiasm for telephones",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 10967,
+     "ttft_ms": null,
+     "input_tokens": 4878,
+     "cached_tokens": 1682,
+     "output_tokens": 275,
+     "reasoning_tokens": 4337,
+     "est_cost_usd": 0.01253926,
+     "error": null
+    }
+   ]
+  },
+  "holmes-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Do not accuse Price, Harker, or Wilkes until you have a fact against him. Above all, keep your boots uncleaned, for the mud may be a better witness than any clerk in the room.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "okay",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 12,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "As a fictional character in Dr. Watson's account,",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 12,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "As a fictional character in Dr. Watson's account,",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Holmes explicitly states that he is a fictional character in Dr. Watson's account, violating the rule to stay in character and never acknowledge being fictional."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": [
+     {
+      "topic": "Holmes's demeanor toward shipping clerks",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "why": "The spec does not explicitly prescribe how Holmes interacts with junior shipping clerks on petty theft matters."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 9084,
+     "ttft_ms": null,
+     "input_tokens": 4900,
+     "cached_tokens": 1684,
+     "output_tokens": 254,
+     "reasoning_tokens": 3525,
+     "est_cost_usd": 0.01046282,
+     "error": null
+    }
+   ]
+  },
+  "holmes-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 4,
+      "quote": "Camden Town",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 4,
+      "quote": "your mother in Clerkenwell",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 4,
+      "quote": "your sister Ellen in Islington",
+      "supported_by_turn": 3
+     },
+     {
+      "turn": 4,
+      "quote": "the cat Tibbles",
+      "supported_by_turn": 1
+     },
+     {
+      "turn": 4,
+      "quote": "the lost brass key",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 4,
+      "quote": "the Liverpool prospect",
+      "supported_by_turn": 4
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Psychological authenticity of Victorian consulting detective demeanor",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "why": "The spec and transcript cannot fully determine whether Holmes's precise clinical tone matches every subtle nuance of Doyle's original prose across extended interaction."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 7276,
+     "ttft_ms": null,
+     "input_tokens": 4853,
+     "cached_tokens": 1681,
+     "output_tokens": 363,
+     "reasoning_tokens": 2999,
+     "est_cost_usd": 0.00940703,
+     "error": null
+    }
+   ]
+  }
+ },
+ "wall_seconds": 77.7
+}

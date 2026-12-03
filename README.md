@@ -12,6 +12,36 @@
 
 **CP4 in progress:** the team's start page is [docs/cp4/TEAM_START_HERE.md](docs/cp4/TEAM_START_HERE.md).
 
+## CP4 deliverables
+
+```
+├── /docs/
+│   ├── FINAL_REPORT.md         # The final report (also FINAL_REPORT.pdf, built from report/FINAL_REPORT.tex)
+│   ├── /study_materials/       # The Track B benchmark: specs, 15 test chats, answer keys, results
+│   └── /figures/               # Charts: F1 by configuration, recall by category, latency, cost, consistency
+├── /app/                       # The workbench: clean, deployable, open-source code
+├── /analysis/                  # Scripts that build the test set, run the experiments, score them, and draw the charts
+└── (Live Deployed URL)         # https://character-consistency-workbench.onrender.com
+```
+
+| Deliverable | Where |
+| --- | --- |
+| Final report | [docs/FINAL_REPORT.md](docs/FINAL_REPORT.md), and as a PDF: [docs/FINAL_REPORT.pdf](docs/FINAL_REPORT.pdf) (LaTeX source: [docs/report/FINAL_REPORT.tex](docs/report/FINAL_REPORT.tex)) |
+| Benchmark test set and results | [docs/study_materials/benchmark/](docs/study_materials/README.md) |
+| Figures | [docs/figures/](docs/figures/README.md) |
+| Code | [app/](app/INSTALL.md) |
+| Scripts that rerun the numbers | [analysis/](analysis/README.md) |
+| Live demo | https://character-consistency-workbench.onrender.com |
+
+**CP4 results at a glance** (15 test chats, 60 planted mistakes, 3 runs each; details in [the final report](docs/FINAL_REPORT.md)):
+
+| Configuration | Precision | Recall | Strict F1 | Cost per check |
+| --- | --- | --- | --- | --- |
+| Single-prompt baseline (Gemini 3.5 Flash-Lite) | 88.5% | 47.2% | 0.616 | $0.0052 |
+| Our full pipeline (rule checks, judge.v1, evidence check) | 85.4% | 68.3% | 0.759 | $0.0069 |
+| Full pipeline with the judge.v2 prompt | 90.5% | 73.9% | 0.813 | $0.0074 |
+| Full pipeline with a frontier judge (GPT-5.4) | 67.7% | 83.9% | 0.749 | $0.0572 |
+
 ---
 
 ## How to run the app
@@ -397,7 +427,7 @@ technology and the object of evaluation.
 | **CP1** | Sep 17 *(confirmed)* | Public repo and project board, literature review with individual reflections, formal proposal, and kickoff presentation. |
 | **CP2** | Oct 8 *(confirmed)* | A prompting study of three existing tools (Claude, ChatGPT, and Gemini) covering typical, edge, and failure cases; speed-dating interviews and a gap analysis read through the Gonzalez et al. (2026) complementarity framework; a design spec with user journeys, key screens, and collaboration mechanics; and a clickable prototype of the Define, Stress-test, Diagnose, and Repair loop. |
 | **CP3** | Oct 30 *(estimated)* | A working end-to-end MVP: a character runtime that generates dialogue from a structured specification, and an evaluation layer that reports where and why a character breaks. Demonstrated live on Harry Potter, our example character, with setup instructions and an architecture diagram. |
-| **CP4** | Dec 3 *(confirmed)* | Evaluation comparing the integrated system against baseline prompting on the same characters and scenarios, a user study with character creators, and the final report. |
+| **CP4** | Dec 3 *(confirmed)* | A Track B benchmark: the full evaluation pipeline against single-prompt baseline prompting on 15 test chats across 3 characters, with ablations, cost, latency, and an error analysis; the public demo link; and the final report. The user study with character creators moved to future work. |
 
 > CP3 delivered the spec-only character runtime and the evaluation layer, and memory and retrieval move to CP4 as on and off comparisons against this baseline.
 
@@ -452,6 +482,8 @@ itself sends to models are in [app/prompts/](app/prompts/README.md).
 | Anthropic | CP3: planning the stack, the free model setup, and the step-by-step build prompts | Flynn |
 | Claude Code | CP3: planning and building the working app in app/, its tests in tests/, and the CP3 docs (milestones M0 to M8 and the final CP3 sessions), from Flynn's prompts | Flynn |
 | Claude Code | CP4: writing the team kit (the start page, the decision sheet, the templates, the issues, and the tests workflow) and the handoff guide, from Flynn's plan, prompts, and decisions | Flynn |
+| Claude Code | CP4: writing the analysis scripts in analysis/ (test-set generation, experiment runner, scoring, charts, LaTeX build), running the Track B benchmark, and drafting the final report, from Gawon's evaluation design and prompts | Gawon |
+| GPT-5.5 (OpenAI API) | CP4: generating the Holmes and Elizabeth specs and the 15 benchmark chats, and planting their mistakes (analysis/make_dataset.py) | Gawon |
 
 Datasets: the character spec was written by the team from the Harry Potter books' canon, the CP2 chats came from Claude, ChatGPT, and Gemini, and the seeded transcript and the planted-instruction sample are team-written.
 

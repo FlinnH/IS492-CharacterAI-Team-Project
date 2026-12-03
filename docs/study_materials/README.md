@@ -2,7 +2,26 @@
 
 What the CP4 evaluation needs on paper. For a user study (Track A), the CP4 instructions ask for the protocol, a consent script if one is needed, the materials, and the analysis (basic statistics and themes). For a benchmark (Track B), they ask for clear datasets, baselines, and metrics.
 
-Every file here is a blank template until the team decides. The decisions are in [docs/cp4/DECISIONS.md](../cp4/DECISIONS.md).
+## What we used: the Track B benchmark
+
+We picked Track B ([decision 1](../cp4/DECISIONS.md#1-track-a-or-track-b)). The benchmark is in [benchmark/](benchmark/):
+
+| Path | What it holds |
+| --- | --- |
+| [benchmark/specs/](benchmark/specs/) | The 3 character specs: Harry Potter (the frozen CP2 spec), Sherlock Holmes, and Elizabeth Bennet |
+| [benchmark/chats/](benchmark/chats/) | 15 test chats of 16 turns each, in the app's import format: 12 with planted mistakes and 3 clean |
+| [benchmark/keys/](benchmark/keys/) | The answer key for each chat: 60 planted mistakes (6 in each of 10 categories) and 24 decoys |
+| [benchmark/review/](benchmark/review/) | A sheet for checking each chat by hand |
+| [benchmark/results/](benchmark/results/) | Every run of every configuration, plus `summary.json`, `tables.md`, and `error_analysis.md` |
+| [benchmark/plan.json](benchmark/plan.json) and [benchmark/generation_log.jsonl](benchmark/generation_log.jsonl) | Which category went on which turn, and every generation call with its tokens and time |
+
+The baselines, the ablations, and the metrics are described in section 4 of [the final report](../FINAL_REPORT.md), and the scripts that make and score all of it are in [analysis/](../../analysis/README.md). The two follow-up experiments (a GPT-5.4 judge and the judge.v2 prompt) are in `results/strong_gpt/` and `results/judge_v2/`, and in section 5.7 of the report.
+
+[protocol.md](protocol.md) is Kiara's Track A draft. We didn't run it for CP4, and it is kept for the follow-up user study.
+
+## Templates
+
+The files below are the blank templates from the team kit.
 
 | Template | What it becomes | Used for |
 | --- | --- | --- |

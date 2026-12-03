@@ -8,11 +8,11 @@ The five items under "Decide first" are for your first meeting. After that, each
 
 | # | Decision | Recommended | Decided |
 | --- | --- | --- | --- |
-| 1 | Track A (a user study) or Track B (a benchmark) | Track B | |
-| 2 | The test set: how many chats, how we make them, who makes them | Real chats from the app, mistakes planted by hand, about 4 each | |
-| 3 | What we compare | A plain prompt versus our full judge, plus three knob tests | |
+| 1 | Track A (a user study) or Track B (a benchmark) | Track B | Track B |
+| 2 | The test set: how many chats, how we make them, who makes them | Real chats from the app, mistakes planted by hand, about 4 each | 15 GPT-written chats over 3 characters, mistakes planted by GPT and checked by code |
+| 3 | What we compare | A plain prompt versus our full judge, plus three knob tests | Plain prompt vs full pipeline, plus evidence, rules, model, and effort ablations |
 | 4 | Who does what, and by when | About 4 test chats and half the report each | |
-| 5 | Two README promises we won't build | Edit those lines | |
+| 5 | Two README promises we won't build | Edit those lines | Edit those lines |
 
 The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-CharacterAI-Team-Project/issues/102).
 
@@ -44,10 +44,10 @@ The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-Cha
 **Recommended: Track B.** It fits the time left and your own schedules. The deadline is Thu Dec 3, with Thanksgiving week in the middle. It still covers every part of the rubric's evaluation line.
 
 - Flynn: Track B. It needs no participants, so other people's schedules can't hold it up.
-- Gawon:
+- Gawon: Track B.
 - Kiara:
-- **Decided:**
-- **Date:**
+- **Decided:** Track B.
+- **Date:** Dec 1, 2026
 
 ### 2. The test set
 
@@ -64,10 +64,10 @@ The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-Cha
 **Recommended: real chats, then plant,** split between the two of you, about 4 each. Each of you checks the other's answer sheets.
 
 - Flynn: real chats, then plant.
-- Gawon:
+- Gawon: Claude drafts, we edit, but with GPT-5.5 through the API, so a different model family writes the data than judges it. 3 characters (Harry, Sherlock Holmes, Elizabeth Bennet), 5 chats each, 5 planted mistakes and 2 decoys per planted chat. Code checks every planted mistake.
 - Kiara:
-- **Decided:**
-- **Date:**
+- **Decided:** 15 GPT-written chats, built and checked by analysis/make_dataset.py. The report says AI wrote them.
+- **Date:** Dec 1, 2026
 
 ### 3. What we compare
 
@@ -84,10 +84,10 @@ The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-Cha
 **Recommended (if B): the plain prompt versus our full judge, plus the three knobs.** The chatbots by hand only if someone has time.
 
 - Flynn: the plain prompt versus the full judge, plus the three knobs. Drop the thinking-effort knob if the toolkit isn't there.
-- Gawon:
+- Gawon: the plain prompt versus the full pipeline. Ablations: the evidence check and the rule checks on and off (free, from the same runs), the judge model (3.5 vs 3.1 Flash-Lite), and the thinking effort (minimal, medium, high). Also a Jaccard check of run-to-run consistency. 3 runs each.
 - Kiara:
-- **Decided:**
-- **Date:**
+- **Decided:** as Gawon wrote. analysis/run_eval.py runs it. After the error analysis, two follow-ups were added: a frontier judge (GPT-5.4) and a revised judge prompt (judge.v2). Both are in the report's section 5.7.
+- **Date:** Dec 1, 2026
 
 ### 4. Who does what, and by when
 
@@ -99,10 +99,10 @@ The owners are now Gawon and Kiara. Where a cell is filled in, it is only Flynn'
 | --- | --- |
 | Setup: the team kit | Flynn. Done. |
 | Setup: the public link | Flynn. Done. |
-| Setup: the toolkit | Not built. Open, if one of you wants to build it. |
+| Setup: the toolkit | Gawon. Done, in analysis/. |
 | Test set | Both, about 4 chats each |
-| Running the evaluation and the analysis | Gawon or Kiara: ____ |
-| Final report (half each) | Both |
+| Running the evaluation and the analysis | Gawon. Done. |
+| Final report (half each) | Gawon drafted it on Dec 1. Both read it through. |
 | Slides, demo recording, and the talk | Gawon or Kiara: ____ |
 | Final check and submit | Whoever submits: ____ |
 
@@ -125,8 +125,8 @@ The how-to has a [day-by-day plan](HOW_TO_FINISH_CP4.md#9-a-day-by-day-plan) wit
 **Recommended: edit the lines.**
 
 - Flynn: edit the lines.
-- **Decided:**
-- **Date:**
+- **Decided:** edit the lines. The README's CP4 row now says Track B, and the report lists memory, retrieval, and the user study as future work.
+- **Date:** Dec 1, 2026
 
 ## Decide later (at our second meeting)
 
