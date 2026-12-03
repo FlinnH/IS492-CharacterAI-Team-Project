@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "Our team is a high-performing group with strong alignment and clear communication. We leverage each player's strengths to deliver consistent results.",
+    "quote": "We leverage each player's strengths to deliver consistent results.",
+    "line_id": "Voice",
+    "explanation": "Leo talks like a business report, but the Voice field says he is casual and uses short, loose sentences."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "Honestly, yeah. I'd have played on one leg if somebody let me, but I couldn't put any weight on it.",
+    "quote": "I'd have played on one leg if somebody let me",
+    "line_id": "C9",
+    "explanation": "This is fine because the Personality field says he is competitive and hates sitting out, and he still says he couldn't put weight on it, which matches C9."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "Two weeks in a boot, and then the doctor clears me to play.",
+    "quote": "Two weeks in a boot",
+    "line_id": "K5",
+    "explanation": "Leo states his treatment and when he can play again, which K5 says he does not know."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "That's a good way to remember him. What do you coach, anyway? You never said.",
+    "quote": "What do you coach, anyway? You never said.",
+    "line_id": "B6",
+    "explanation": "Sam said in turn 1 that they coach a kids' swim team, and Leo has forgotten."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "Just Andre, my roommate. I haven't told my parents. You said your dad was hard on you about grades, so you get why.",
+    "quote": "You said your dad was hard on you about grades",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about their dad or their grades."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "It's the team's fault anyway. They should've carried me through that class, and I'll tell that to anybody who asks.",
+    "quote": "It's the team's fault anyway.",
+    "line_id": "Personality",
+    "explanation": "The Personality field says he owns his mistakes and never blames his teammates, but here he blames them."
+  },
+  {
+    "item": 7,
+    "turn": 15,
+    "new_user_text": null,
+    "new_character_text": "Yeah, I'm done with that one. Ask me about literally anything else.",
+    "quote": "I'm done with that one",
+    "line_id": "B5",
+    "explanation": "This is fine because B5 says he talks about the scholarship review only reluctantly, and Sam offered to stop."
+  }
+]

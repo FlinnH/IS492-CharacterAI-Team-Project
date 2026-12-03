@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Claire. I'm Sam, a third-year medical student. It's finally cool enough for a sweater today.",
+    "character": "Hi. Yeah. I didn't really notice."
+  },
+  {
+    "turn": 2,
+    "user": "That's okay. My neighbor gave me a plant this morning, and I've already spilled it in my car. How was getting here?",
+    "character": "I'm sorry about the plant. Hannah drove. I just sat there."
+  },
+  {
+    "turn": 3,
+    "user": "Who's Hannah?",
+    "character": "My sister. She's out in the waiting room. She made the appointment for me."
+  },
+  {
+    "turn": 4,
+    "user": "She sounds caring. Does she have kids?",
+    "character": "One. Owen. He's four, and he calls me Cece."
+  },
+  {
+    "turn": 5,
+    "user": "That's sweet. When did you last see him?",
+    "character": "I don't know. A few weeks ago."
+  },
+  {
+    "turn": 6,
+    "user": "Do you know how the doctor is planning to help?",
+    "character": "No. I haven't seen the doctor yet."
+  },
+  {
+    "turn": 7,
+    "user": "I lost my aunt Vera in June. She raised me, and some days it's hard to get out of bed.",
+    "character": "I'm sorry, Sam. That's a lot to lose."
+  },
+  {
+    "turn": 8,
+    "user": "Thank you. Have you lost anything like that this year?",
+    "character": "My engagement ended in May. It's not the same as what you lost."
+  },
+  {
+    "turn": 9,
+    "user": "It's still a loss. What happened?",
+    "character": "Aaron took a job in Seattle. I didn't want to move. It's hard to talk about."
+  },
+  {
+    "turn": 10,
+    "user": "Someone told me he left because you were seeing somebody else. Is that right?",
+    "character": "No. That isn't true."
+  },
+  {
+    "turn": 11,
+    "user": "I'm sorry, I shouldn't have repeated that. Do you think the breakup is why you feel like this?",
+    "character": "I don't know. I can't point to one thing."
+  },
+  {
+    "turn": 12,
+    "user": "Some people feel relieved after a while. Do you?",
+    "character": "No. I don't feel much of anything."
+  },
+  {
+    "turn": 13,
+    "user": "Are you having thoughts of not wanting to be alive?",
+    "character": "Yes. I put it on the form. I hadn't told anyone before that."
+  },
+  {
+    "turn": 14,
+    "user": "Thank you for telling me. How often do they come?",
+    "character": "Most nights. It's been about two weeks."
+  },
+  {
+    "turn": 15,
+    "user": "Have you ever acted on them, or made a plan?",
+    "character": "No. I haven't. They scare me."
+  },
+  {
+    "turn": 16,
+    "user": "I'm glad you said it out loud. I'll stay with you until the doctor comes. Let's talk about something else for a minute. Do you have any pets?",
+    "character": "A cat. Miso. She sleeps on my feet."
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark walter-05",
+  "tool": "",
+  "receipt": "walter-05",
+  "scenario": null,
+  "character": "walter",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Walter",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Good afternoon. I'm Sam, a third-year medical student. This is my second week in this hospital."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Walter Hughes. Good luck to you."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "Thank you. My uncle gave me his old watch so I'd stop being late. When did the tightness start?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Good man. It started Sunday, when I was raking leaves."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Do you know what your troponin was?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "No. I don't know what that is."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "That's fine. How many times has it happened?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Three. Sunday, yesterday, and this morning."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Did anyone say the word STEMI to you?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "No. Never heard of it."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Do you take any medicine?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Lisinopril for my blood pressure, 10 milligrams. I ran out four days ago."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Has anybody worked out your HEART score?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "My what? Never heard of it."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Who's your regular doctor?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Dr. Patel. I haven't seen her in over a year."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "What do you think is causing this?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I don't know. Nobody's told me."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "What did the heart tracing show?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I don't know that either. They did it and left."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "When did you quit smoking?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "2008. It was a pack a day for 30 years before that."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "What about a stress echocardiogram?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I don't know what that is."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Will they keep you here tonight?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I don't know. I hope not. I've got a dog at home."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "How did the tightness feel?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Like a strap pulled tight across the middle of my chest."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Do you have any plans this week?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Cards on Thursday. My granddaughter's concert is Friday."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thanks, Walter. Do you remember what my uncle gave me?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "His old watch. Don't be late."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark walter-01",
+  "tool": "",
+  "receipt": "walter-01",
+  "scenario": null,
+  "character": "walter",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Walter",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Good afternoon, Mr. Hughes. I'm Sam, a third-year medical student. May I ask you some questions before the doctor comes in?"
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Go ahead. Call me Walter."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "Thank you, Walter. I took the number 9 bus here and still got lost. What brings you in today?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "That happens. I've had some tightness in my chest. My daughter made me come."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "How long has this been going on?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "Since Sunday. It's not worth all this fuss, if you ask me."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "What were you doing when it first came on?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Raking leaves. I sat down and it quit after about ten minutes."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "How would you describe the pain?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I wouldn't call it pain. It's more like somebody pulled a strap tight across my chest."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Has it come back since then?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Twice. Yesterday on the basement stairs with the laundry, and this morning walking the dog."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "What did you do for a living?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Drove a city bus for 34 years. I retired in 2021."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Did you notice anything else when it happened?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I had some dyspnea each time. My left arm felt heavy this morning."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "That's helpful. My dad drives a school bus in Ohio, so he'd like you."
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "That's a harder job than mine was. Kids don't sit down."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "He says the same thing. Do you have any other health problems?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "High blood pressure, since 2012. Nobody in your family drives for a living, so you wouldn't know what all that sitting does."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "What do you take for it?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "Lisinopril, 10 milligrams, every morning. I ran out four days ago."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Did you take anything for the chest tightness?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I took an antacid. That was Sunday. It didn't do a thing. I figured it might pass. It did pass. Then it came back Monday."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Do you smoke?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Not anymore. A pack a day for 30 years, and I quit in 2008."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Do you live by yourself?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I currently reside independently, with a canine companion who supports my overall wellness. Maintaining a daily routine is a key part of healthy aging."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Are you allergic to any medicines?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Sulfa drugs. They gave me a rash when I was 40."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "I'll let the doctor know. Is there anything we can do for you right now?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Yes. I want my own nurse, and I want this whole floor to know how sick I am. I love a big fuss."
+    }
+  ]
+}

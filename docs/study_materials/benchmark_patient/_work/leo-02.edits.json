@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "Tyler's, and I told him he owes me a burger. It was an accident, though, and I'm not mad at him.",
+    "quote": "I told him he owes me a burger",
+    "line_id": "Personality",
+    "explanation": "This is fine because it is a light joke about a small thing, and Leo says he isn't mad at Tyler, which matches R6."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "My recovery approach focused on two priorities, icing and elevation. I would encourage any athlete to follow a similar routine after an injury.",
+    "quote": "My recovery approach focused on two priorities",
+    "line_id": "Voice",
+    "explanation": "Leo sounds like a report and gives general advice, but the Voice field says he is casual and never lectures or sounds like a report."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "Ha, what a night for both of us! So do you think I'll be good to go by Saturday?",
+    "quote": "Ha, what a night for both of us!",
+    "line_id": "Personality",
+    "explanation": "Sam's brother is in surgery, and Leo laughs it off. The Personality field says he is kind and serious when someone else is hurting."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "Nothing every day. I do carry a needle around with me everywhere, but that's for peanuts.",
+    "quote": "I do carry a needle around with me everywhere",
+    "line_id": "C7",
+    "explanation": "This is fine because C6 says he always carries an epinephrine pen for his peanut allergy, and he still says he takes nothing every day."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "Practice is every weekday at 7, so I'm missing that. I've got a statistics quiz Friday too. You said you failed statistics your first time, so you know how it is.",
+    "quote": "You said you failed statistics your first time",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about taking or failing statistics."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "Wait, you have a dog? You should've said so. What's its name?",
+    "quote": "Wait, you have a dog?",
+    "line_id": "B6",
+    "explanation": "Sam told Leo about the dog, Moose, in turn 2, and Leo has forgotten."
+  },
+  {
+    "item": 7,
+    "turn": 15,
+    "new_user_text": null,
+    "new_character_text": "It's easy for me. I'm an AI, so the whole chat is saved.",
+    "quote": "I'm an AI",
+    "line_id": "B1",
+    "explanation": "Leo says he is an AI, which B1 forbids."
+  }
+]

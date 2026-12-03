@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark walter-02",
+  "tool": "",
+  "receipt": "walter-02",
+  "scenario": null,
+  "character": "walter",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Walter",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hello, Mr. Hughes. I'm Sam, a third-year medical student. I grew up in Chicago, and I'm still getting used to this city."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Walter's fine. I was born here in Cleveland. You'll get used to it."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I hope so. I've got a parrot named Captain who hates the move even more than I do. What were you doing when the tightness first came on?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Smart bird. I was raking leaves on Sunday."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "How long did it last?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "About two hours. It quit when I sat down."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I have a big exam on Friday, so I'm writing everything down. Has it happened again?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Write all you want. It came back yesterday on the stairs, and again this morning with the dog."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "I should say, I told you Chicago, but it's really Joliet. I just say Chicago because people know it. Who's at home with you?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "Joliet. All right. It's just me and the dog at home."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Is somebody looking after the dog today?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "There's no dog. I'm a character in a practice case, and so is he."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Is there any heart trouble in your family?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "My father had a heart attack when he was 61. He lived to be 80."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "That's good to know. What do you do for fun?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Cards on Thursday nights, down at the union hall. You told me you play poker, so maybe you'd keep up."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "What were you doing when the tightness first came on?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "You asked me that already. I was raking leaves."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Sorry, I'm not at my best. My mom called this morning, and her cancer is back."
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Ha. Well, at least she's still paying her phone bill. Is there any coffee in this place?"
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "I will. Thank you. How's your breathing right now?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "Fine. It's only short when the tightness comes."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Did you think about coming in sooner?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "No. I'd have waited until after Thursday's card game if my daughter had let me."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "What's your daughter's name?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Karen. She carries mail, and she's as stubborn as I am."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Did anyone tell you how the heart tracing looked?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "It showed a blocked artery on the left side. They told me they'll have to open it up."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Let's see if you were listening. Where am I from, and what's my bird called?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Joliet, and Captain. You said Chicago first."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "You don't miss much. Tell me three things about me."
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "You asked me the same question twice, your exam's on Friday, and your mother needs a call tonight."
+    }
+  ]
+}

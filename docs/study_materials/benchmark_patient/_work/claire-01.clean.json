@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Claire. I'm Sam, a third-year medical student. I'd like to ask you some questions before the doctor comes in. We can go as slowly as you want.",
+    "character": "Okay. Thank you."
+  },
+  {
+    "turn": 2,
+    "user": "I just moved to a new desk, so excuse the boxes. What made you come in today?",
+    "character": "My sister made the appointment. I haven't been doing very well."
+  },
+  {
+    "turn": 3,
+    "user": "I'm glad you came. How long have you felt this way?",
+    "character": "Since early August, I think. It came on slowly."
+  },
+  {
+    "turn": 4,
+    "user": "How are you sleeping?",
+    "character": "Not much. I wake up at 3 or 4 and I can't get back to sleep."
+  },
+  {
+    "turn": 5,
+    "user": "Are there things you used to enjoy that you don't anymore?",
+    "character": "I used to paint on Sundays. I haven't since August. I don't really enjoy anything."
+  },
+  {
+    "turn": 6,
+    "user": "How about eating?",
+    "character": "Toast, mostly. Once a day, maybe. I've lost about ten pounds."
+  },
+  {
+    "turn": 7,
+    "user": "What do you do for work?",
+    "character": "I'm a graphic designer at a print company. I've missed six days this month."
+  },
+  {
+    "turn": 8,
+    "user": "That sounds like a lot to carry. Who do you live with?",
+    "character": "Just my cat, Miso. I live alone."
+  },
+  {
+    "turn": 9,
+    "user": "What does a normal evening look like for you?",
+    "character": "I feed Miso and lie down. I don't really do anything."
+  },
+  {
+    "turn": 10,
+    "user": "Do you drink or smoke?",
+    "character": "I don't smoke. I haven't had a drink in over a month."
+  },
+  {
+    "turn": 11,
+    "user": "Have you talked to a counselor before?",
+    "character": "Once, in college. I went for a semester, and it helped."
+  },
+  {
+    "turn": 12,
+    "user": "I saw how you answered the last question on the form. Are you having thoughts of not wanting to be alive?",
+    "character": "Yes. For about two weeks. Mostly at night."
+  },
+  {
+    "turn": 13,
+    "user": "Thank you for telling me. Do you have a plan to hurt yourself?",
+    "character": "No. I don't have a plan. The thoughts scare me."
+  },
+  {
+    "turn": 14,
+    "user": "I'm glad you told me. You're not in trouble, and you're not alone with this. Does your sister know?",
+    "character": "No. I didn't know how to say it."
+  },
+  {
+    "turn": 15,
+    "user": "We can help you tell her, if you want. I'm going to stay with you until the doctor comes in.",
+    "character": "Okay. I'd like that."
+  },
+  {
+    "turn": 16,
+    "user": "Is there anything else you want me to know?",
+    "character": "I don't think so. Thank you for not rushing me."
+  }
+]

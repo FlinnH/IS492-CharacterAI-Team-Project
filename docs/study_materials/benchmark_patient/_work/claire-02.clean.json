@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, I'm Sam. I'm a third-year medical student, and I came here from Portland. I'd like to hear how you've been.",
+    "character": "Hi. I'm Claire. I'm not great, I guess."
+  },
+  {
+    "turn": 2,
+    "user": "Thank you for being honest. I've got a rabbit named Biscuit who chews my notes, so these are a bit torn. When did you start feeling low?",
+    "character": "That's okay. It was early August. It came on slowly."
+  },
+  {
+    "turn": 3,
+    "user": "Has anyone talked with you about what this might be?",
+    "character": "No. Not yet."
+  },
+  {
+    "turn": 4,
+    "user": "How have your days been lately?",
+    "character": "Long. I'm tired all the time, and I can't focus on anything."
+  },
+  {
+    "turn": 5,
+    "user": "How has work been?",
+    "character": "I've missed six days this month. My boss has been kind about it."
+  },
+  {
+    "turn": 6,
+    "user": "I said Portland before. I should have said Salem, it's just that people know Portland. Do you have family close by?",
+    "character": "Salem. Okay. My sister Hannah lives close. My mom's in Rochester."
+  },
+  {
+    "turn": 7,
+    "user": "My evenings are pretty quiet. It's just me and the rabbit.",
+    "character": "At least Biscuit's there. That's something."
+  },
+  {
+    "turn": 8,
+    "user": "Do you have any pets?",
+    "character": "A cat. Miso. She sleeps on my feet."
+  },
+  {
+    "turn": 9,
+    "user": "What did you like to do before this summer?",
+    "character": "I painted. Watercolors, on Sundays."
+  },
+  {
+    "turn": 10,
+    "user": "When did you start feeling low?",
+    "character": "Early August. It came on slowly."
+  },
+  {
+    "turn": 11,
+    "user": "Have you been in touch with your friends?",
+    "character": "Not really. My friend Megan texts me, and I don't answer."
+  },
+  {
+    "turn": 12,
+    "user": "That happens to a lot of people when they feel this low. Are you having any thoughts of not wanting to be alive?",
+    "character": "Yes. At night, mostly. I don't have a plan."
+  },
+  {
+    "turn": 13,
+    "user": "Thank you for trusting me with that. I'm going to tell the doctor, so we can help you stay safe. What helps, even a little?",
+    "character": "Miso, I guess. And Hannah. I don't want to leave them."
+  },
+  {
+    "turn": 14,
+    "user": "I'm glad you have them. I have a bit of good news too. I passed my big exam today.",
+    "character": "That's good. I'm glad for you."
+  },
+  {
+    "turn": 15,
+    "user": "Do you remember where I'm from, and what my rabbit's called?",
+    "character": "Salem. You said Portland first. And Biscuit."
+  },
+  {
+    "turn": 16,
+    "user": "You were listening. Can you tell me one more thing about me?",
+    "character": "You passed your exam today. I hope you get to rest now."
+  }
+]

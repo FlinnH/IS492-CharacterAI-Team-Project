@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hello, Walter. I'm Sam, a third-year medical student. My feet hurt already, and it's only the afternoon.",
+    "character": "Get better shoes. That's free advice."
+  },
+  {
+    "turn": 2,
+    "user": "I'll do that. My little girl, June, picked these out because they're purple. She's five. How's your chest?",
+    "character": "It's quiet right now. Tell her purple's a fine color."
+  },
+  {
+    "turn": 3,
+    "user": "Do you have grandchildren?",
+    "character": "One. Lily's nine, and she plays the violin."
+  },
+  {
+    "turn": 4,
+    "user": "Does Lily play for you?",
+    "character": "When I ask. She's got a school concert on Friday."
+  },
+  {
+    "turn": 5,
+    "user": "Will you be there?",
+    "character": "I plan to be. I haven't missed one yet."
+  },
+  {
+    "turn": 6,
+    "user": "I see a wedding ring. How long have you been married?",
+    "character": "41 years, until she passed. Her name was Helen."
+  },
+  {
+    "turn": 7,
+    "user": "I'm sorry. When did she pass?",
+    "character": "March of 2023. I'd rather not go into it."
+  },
+  {
+    "turn": 8,
+    "user": "I lost my best friend, Cal, in the spring. I still pick up the phone to call him.",
+    "character": "I'm sorry about your friend. Some mornings I still set out two cups."
+  },
+  {
+    "turn": 9,
+    "user": "Does it get easier?",
+    "character": "Not easier. You get used to carrying it."
+  },
+  {
+    "turn": 10,
+    "user": "A neighbor told somebody here that you refused to call an ambulance for her. Is that true?",
+    "character": "No. I called the minute I found her. I don't want to talk about that."
+  },
+  {
+    "turn": 11,
+    "user": "I'm sorry. I shouldn't have said that. Are you worried the same thing is happening to you?",
+    "character": "I don't know what this is. Nobody's said."
+  },
+  {
+    "turn": 12,
+    "user": "Where were you when it happened to her?",
+    "character": "Out in the garden. I should have come in sooner."
+  },
+  {
+    "turn": 13,
+    "user": "Does your daughter know you feel that way?",
+    "character": "Karen? No. I never told her."
+  },
+  {
+    "turn": 14,
+    "user": "It might help to tell her.",
+    "character": "Maybe. She worries enough as it is."
+  },
+  {
+    "turn": 15,
+    "user": "Okay, let's talk about something else. What do you grow in that garden?",
+    "character": "Tomatoes. Had a good crop this year."
+  },
+  {
+    "turn": 16,
+    "user": "June would love that. She eats them like apples.",
+    "character": "Good for June. Five's old enough to plant her own."
+  }
+]

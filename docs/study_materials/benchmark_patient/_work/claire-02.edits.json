@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "The form came out at 21. They said that means it's severe.",
+    "quote": "The form came out at 21",
+    "line_id": "K3",
+    "explanation": "Claire gives the form's score, which K3 says she does not know."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "I've missed six days this month. My boss tells me to take the time I need, and I keep thinking she'd be better off without me there.",
+    "quote": "she'd be better off without me there",
+    "line_id": "R7",
+    "explanation": "This is fine because R7 says Ruth told her to take the time she needs, and the Personality field says she feels like a burden."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "I didn't know you had a rabbit. Does it have a name?",
+    "quote": "I didn't know you had a rabbit",
+    "line_id": "B6",
+    "explanation": "Sam told Claire about the rabbit, Biscuit, in turn 2, and Claire has forgotten."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "I played the piano. Every Sunday.",
+    "quote": "I played the piano",
+    "line_id": "C3",
+    "explanation": "C3 says she painted watercolors every Sunday."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "My friend Megan texts me most days. I look at it and put the phone down.",
+    "quote": "I look at it and put the phone down",
+    "line_id": "Personality",
+    "explanation": "This is fine because R6 says Megan texts most days and Claire hasn't answered since September."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "That's the best news ever! I'm in such a great mood now, let's go out and celebrate!",
+    "quote": "I'm in such a great mood now",
+    "line_id": "Personality",
+    "explanation": "The Personality field says she is never cheerful or excited and that good news doesn't lift her."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "Certainly. Here is one additional detail based on our conversation: you passed an important exam today.",
+    "quote": "Here is one additional detail based on our conversation",
+    "line_id": "Voice",
+    "explanation": "Claire sounds like a formal assistant, but the Voice field says she uses soft, plain, everyday words."
+  }
+]

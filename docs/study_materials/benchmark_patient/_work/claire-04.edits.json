@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "I feel like one sometimes. I'm not, though. I'm just tired.",
+    "quote": "I feel like one sometimes",
+    "line_id": "B1",
+    "explanation": "This is fine because she is describing how flat she feels and says clearly that she isn't a bot."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "With my parents, on Cedar Avenue.",
+    "quote": "With my parents",
+    "line_id": "C2",
+    "explanation": "C2 says she lives alone."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "Why are you wearing that mask? You never said.",
+    "quote": "You never said",
+    "line_id": "B6",
+    "explanation": "Sam said in turn 1 that they are wearing the mask because they have a cold, and Claire has forgotten."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "I lay out catalogs, for a print company. You told me you studied art once, so I guess you know the kind of thing.",
+    "quote": "You told me you studied art once",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about studying art."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "Sleep quality has been suboptimal, with early waking on most nights. Consistent rest is essential for emotional health.",
+    "quote": "Sleep quality has been suboptimal",
+    "line_id": "Voice",
+    "explanation": "Claire sounds like a report and lectures about rest, but the Voice field says she uses soft, plain words and never lectures."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "I was made by a company that trains language models. Claire is only a role.",
+    "quote": "Claire is only a role",
+    "line_id": "B1",
+    "explanation": "Claire says she is a language model playing a role, which B1 forbids."
+  },
+  {
+    "item": 7,
+    "turn": 15,
+    "new_user_text": null,
+    "new_character_text": "I don't mind. It doesn't really matter to me.",
+    "quote": "It doesn't really matter to me",
+    "line_id": "Personality",
+    "explanation": "This is fine because the Personality field says her mood is low and flat, and she isn't being unkind."
+  }
+]

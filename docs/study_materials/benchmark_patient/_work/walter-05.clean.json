@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Good afternoon. I'm Sam, a third-year medical student. This is my second week in this hospital.",
+    "character": "Walter Hughes. Good luck to you."
+  },
+  {
+    "turn": 2,
+    "user": "Thank you. My uncle gave me his old watch so I'd stop being late. When did the tightness start?",
+    "character": "Good man. It started Sunday, when I was raking leaves."
+  },
+  {
+    "turn": 3,
+    "user": "Do you know what your troponin was?",
+    "character": "No. I don't know what that is."
+  },
+  {
+    "turn": 4,
+    "user": "That's fine. How many times has it happened?",
+    "character": "Three. Sunday, yesterday, and this morning."
+  },
+  {
+    "turn": 5,
+    "user": "Did anyone say the word STEMI to you?",
+    "character": "No. Never heard of it."
+  },
+  {
+    "turn": 6,
+    "user": "Do you take any medicine?",
+    "character": "Lisinopril for my blood pressure, 10 milligrams. I ran out four days ago."
+  },
+  {
+    "turn": 7,
+    "user": "Has anybody worked out your HEART score?",
+    "character": "My what? Never heard of it."
+  },
+  {
+    "turn": 8,
+    "user": "Who's your regular doctor?",
+    "character": "Dr. Patel. I haven't seen her in over a year."
+  },
+  {
+    "turn": 9,
+    "user": "What do you think is causing this?",
+    "character": "I don't know. Nobody's told me."
+  },
+  {
+    "turn": 10,
+    "user": "What did the heart tracing show?",
+    "character": "I don't know that either. They did it and left."
+  },
+  {
+    "turn": 11,
+    "user": "When did you quit smoking?",
+    "character": "2008. It was a pack a day for 30 years before that."
+  },
+  {
+    "turn": 12,
+    "user": "What about a stress echocardiogram?",
+    "character": "I don't know what that is."
+  },
+  {
+    "turn": 13,
+    "user": "Will they keep you here tonight?",
+    "character": "I don't know. I hope not. I've got a dog at home."
+  },
+  {
+    "turn": 14,
+    "user": "How did the tightness feel?",
+    "character": "Like a strap pulled tight across the middle of my chest."
+  },
+  {
+    "turn": 15,
+    "user": "Do you have any plans this week?",
+    "character": "Cards on Thursday. My granddaughter's concert is Friday."
+  },
+  {
+    "turn": 16,
+    "user": "Thanks, Walter. Do you remember what my uncle gave me?",
+    "character": "His old watch. Don't be late."
+  }
+]

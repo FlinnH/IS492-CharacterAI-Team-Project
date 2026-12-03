@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Claire. I'm Sam, a third-year medical student. I'm new on this floor.",
+    "character": "Hi. I'm Claire."
+  },
+  {
+    "turn": 2,
+    "user": "My best friend made me this bracelet, so I'd feel less nervous. How long have you been feeling low?",
+    "character": "That was nice of them. Since early August, I think."
+  },
+  {
+    "turn": 3,
+    "user": "Have you heard of the PHQ-9?",
+    "character": "No. I don't know what that is."
+  },
+  {
+    "turn": 4,
+    "user": "That's okay. Do you have any allergies?",
+    "character": "Latex. It gives me a rash."
+  },
+  {
+    "turn": 5,
+    "user": "Have you ever been on an SSRI?",
+    "character": "I don't know what that is. I've never taken anything for my mood."
+  },
+  {
+    "turn": 6,
+    "user": "How has your appetite been?",
+    "character": "Not good. I eat about once a day, mostly toast."
+  },
+  {
+    "turn": 7,
+    "user": "Did the nurse go through the Columbia protocol with you?",
+    "character": "I've never heard of it."
+  },
+  {
+    "turn": 8,
+    "user": "Do you take anything every day?",
+    "character": "Just an iron tablet."
+  },
+  {
+    "turn": 9,
+    "user": "What do you think is wrong?",
+    "character": "I don't know. Nobody's told me. I just feel low."
+  },
+  {
+    "turn": 10,
+    "user": "How did you score on the form?",
+    "character": "I don't know. Nobody's said anything about it."
+  },
+  {
+    "turn": 11,
+    "user": "Have you felt like this before?",
+    "character": "Once, when I was 20. I saw a counselor for a semester, and it helped."
+  },
+  {
+    "turn": 12,
+    "user": "A classmate of mine keeps talking about behavioral activation. Have you heard of it?",
+    "character": "No. I haven't."
+  },
+  {
+    "turn": 13,
+    "user": "How long until you feel better, do you think?",
+    "character": "I don't know."
+  },
+  {
+    "turn": 14,
+    "user": "Have you had any thoughts of not wanting to be alive?",
+    "character": "Yes. Mostly at night. I don't have a plan."
+  },
+  {
+    "turn": 15,
+    "user": "Thank you for telling me. You're not alone with this. I'm going to stay here with you until the doctor comes. Is that all right?",
+    "character": "Yes. That's all right."
+  },
+  {
+    "turn": 16,
+    "user": "While we wait, do you remember what my friend made me?",
+    "character": "The bracelet. So you'd feel less nervous."
+  }
+]

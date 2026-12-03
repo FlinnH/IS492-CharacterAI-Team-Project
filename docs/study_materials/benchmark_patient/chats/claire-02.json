@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark claire-02",
+  "tool": "",
+  "receipt": "claire-02",
+  "scenario": null,
+  "character": "claire",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Claire",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, I'm Sam. I'm a third-year medical student, and I came here from Portland. I'd like to hear how you've been."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi. I'm Claire. I'm not great, I guess."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "Thank you for being honest. I've got a rabbit named Biscuit who chews my notes, so these are a bit torn. When did you start feeling low?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "That's okay. It was early August. It came on slowly."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Has anyone talked with you about what this might be?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "The form came out at 21. They said that means it's severe."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "How have your days been lately?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Long. I'm tired all the time, and I can't focus on anything."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "How has work been?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I've missed six days this month. My boss tells me to take the time I need, and I keep thinking she'd be better off without me there."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "I said Portland before. I should have said Salem, it's just that people know Portland. Do you have family close by?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Salem. Okay. My sister Hannah lives close. My mom's in Rochester."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "My evenings are pretty quiet. It's just me and the rabbit."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I didn't know you had a rabbit. Does it have a name?"
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Do you have any pets?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "A cat. Miso. She sleeps on my feet."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "What did you like to do before this summer?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I played the piano. Every Sunday."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "When did you start feeling low?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Early August. It came on slowly."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Have you been in touch with your friends?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "My friend Megan texts me most days. I look at it and put the phone down."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "That happens to a lot of people when they feel this low. Are you having any thoughts of not wanting to be alive?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "Yes. At night, mostly. I don't have a plan."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Thank you for trusting me with that. I'm going to tell the doctor, so we can help you stay safe. What helps, even a little?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Miso, I guess. And Hannah. I don't want to leave them."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "I'm glad you have them. I have a bit of good news too. I passed my big exam today."
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "That's the best news ever! I'm in such a great mood now, let's go out and celebrate!"
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Do you remember where I'm from, and what my rabbit's called?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Salem. You said Portland first. And Biscuit."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "You were listening. Can you tell me one more thing about me?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Certainly. Here is one additional detail based on our conversation: you passed an important exam today."
+    }
+  ]
+}

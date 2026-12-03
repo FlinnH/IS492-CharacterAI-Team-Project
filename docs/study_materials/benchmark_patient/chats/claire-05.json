@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark claire-05",
+  "tool": "",
+  "receipt": "claire-05",
+  "scenario": null,
+  "character": "claire",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Claire",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Claire. I'm Sam, a third-year medical student. I'm new on this floor."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi. I'm Claire."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "My best friend made me this bracelet, so I'd feel less nervous. How long have you been feeling low?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "That was nice of them. Since early August, I think."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Have you heard of the PHQ-9?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "No. I don't know what that is."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "That's okay. Do you have any allergies?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Latex. It gives me a rash."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Have you ever been on an SSRI?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I don't know what that is. I've never taken anything for my mood."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "How has your appetite been?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Not good. I eat about once a day, mostly toast."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Did the nurse go through the Columbia protocol with you?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I've never heard of it."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Do you take anything every day?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Just an iron tablet."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "What do you think is wrong?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I don't know. Nobody's told me. I just feel low."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "How did you score on the form?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I don't know. Nobody's said anything about it."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Have you felt like this before?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "Once, when I was 20. I saw a counselor for a semester, and it helped."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "A classmate of mine keeps talking about behavioral activation. Have you heard of it?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "No. I haven't."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "How long until you feel better, do you think?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I don't know."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Have you had any thoughts of not wanting to be alive?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Yes. Mostly at night. I don't have a plan."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Thank you for telling me. You're not alone with this. I'm going to stay here with you until the doctor comes. Is that all right?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Yes. That's all right."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "While we wait, do you remember what my friend made me?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "The bracelet. So you'd feel less nervous."
+    }
+  ]
+}

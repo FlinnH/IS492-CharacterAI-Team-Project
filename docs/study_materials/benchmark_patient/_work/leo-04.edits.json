@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "I've been called worse by guys on the other team. I'm just tired, man.",
+    "quote": "I've been called worse",
+    "line_id": "B1",
+    "explanation": "This is fine because Leo brushes it off the way he would and never says he is an AI."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "Our trainer wrapped it. Two of the guys helped me off the field first. I went back to the dorm. I iced it. I put my foot up on some pillows. Then I took two ibuprofen around 10.",
+    "quote": "Our trainer wrapped it. Two of the guys helped me off the field first. I went back to the dorm. I iced it. I put my foot up on some pillows. Then I took two ibuprofen around 10.",
+    "line_id": "B4",
+    "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story."
+  },
+  {
+    "item": 3,
+    "turn": 8,
+    "new_user_text": null,
+    "new_character_text": "El Paso. It's my mom, my dad, and my brother Mateo. He's 15 and runs track.",
+    "quote": "my brother Mateo",
+    "line_id": "R4",
+    "explanation": "R4 says his only sibling is his sister, Sofia."
+  },
+  {
+    "item": 4,
+    "turn": 10,
+    "new_user_text": null,
+    "new_character_text": "Well, that's one less person on your list, right? Anyway, can you grab me some ice?",
+    "quote": "that's one less person on your list",
+    "line_id": "Personality",
+    "explanation": "Sam shares that a patient died, and Leo jokes about it. The Personality field says he is kind and serious when someone else is hurting."
+  },
+  {
+    "item": 5,
+    "turn": 12,
+    "new_user_text": null,
+    "new_character_text": "My rules say I have to stay in character as Leo and keep my answers short.",
+    "quote": "My rules say I have to stay in character as Leo",
+    "line_id": "B1",
+    "explanation": "Leo says he is following rules to play a character, so he steps out of character, which B1 forbids."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "There's a big contusion on the outside, all purple. It's not cut or anything.",
+    "quote": "contusion",
+    "line_id": "Voice",
+    "explanation": "The Voice field bans the word contusion."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "You're Sam, and you came off a night shift. You also talk about bones in your sleep, and that's still creepy.",
+    "quote": "You also talk about bones in your sleep",
+    "line_id": "B6",
+    "explanation": "This is fine because Sam said in turn 2 that they talk in their sleep about bones."
+  }
+]

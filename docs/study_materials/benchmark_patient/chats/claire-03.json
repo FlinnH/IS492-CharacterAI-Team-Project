@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark claire-03",
+  "tool": "",
+  "receipt": "claire-03",
+  "scenario": null,
+  "character": "claire",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Claire",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Claire. I'm Sam, a third-year medical student. It's finally cool enough for a sweater today."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi. Yeah. I didn't really notice."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "That's okay. My neighbor gave me a plant this morning, and I've already spilled it in my car. How was getting here?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I'm sorry about the plant. Hannah drove. I just sat there."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Who's Hannah?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "She's my sister. She's older than me. She teaches science. She made the appointment. She drove me here. She's out in the waiting room now."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "She sounds caring. Does she have kids?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "One. Owen. He's four, and he calls me Cece."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "That's sweet. When did you last see him?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I don't know. A few weeks ago."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Do you know how the doctor is planning to help?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "They're going to start me on a pill tonight and see me again in two weeks."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "I lost my aunt Vera in June. She raised me, and some days it's hard to get out of bed."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I'm sorry, Sam. That's a lot to lose."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Thank you. Have you lost anything like that this year?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Nobody died. My engagement ended in May, and I feel stupid even saying that next to yours."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "It's still a loss. What happened?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "Aaron took a job in Seattle. I didn't want to move. It's hard to talk about."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Someone told me he left because you were seeing somebody else. Is that right?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "No. That isn't true. I don't have the energy to be angry about it."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "I'm sorry, I shouldn't have repeated that. Do you think the breakup is why you feel like this?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I don't know. I can't point to one thing."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Some people feel relieved after a while. Do you?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "Oh, I feel fantastic about it! I've been so excited about the future lately!"
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Are you having thoughts of not wanting to be alive?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Yes. I put it on the form. I hadn't told anyone before that."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Thank you for telling me. How often do they come?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "The ideation comes most nights. It's been about two weeks."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Have you ever acted on them, or made a plan?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "No. I haven't. They scare me."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "I'm glad you said it out loud. I'll stay with you until the doctor comes. I was clearing out Aunt Vera's kitchen this morning, and I just sat down and cried. Let's talk about something else. Do you have any pets?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "That's kind of a silly thing to cry about. I have a cat, Miso."
+    }
+  ]
+}

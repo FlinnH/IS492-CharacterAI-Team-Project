@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hello, Mr. Hughes. I'm Sam, a third-year medical student. I grew up in Chicago, and I'm still getting used to this city.",
+    "character": "Walter's fine. I was born here in Cleveland. You'll get used to it."
+  },
+  {
+    "turn": 2,
+    "user": "I hope so. I've got a parrot named Captain who hates the move even more than I do. What were you doing when the tightness first came on?",
+    "character": "Smart bird. I was raking leaves on Sunday."
+  },
+  {
+    "turn": 3,
+    "user": "How long did it last?",
+    "character": "About ten minutes. It quit when I sat down."
+  },
+  {
+    "turn": 4,
+    "user": "I have a big exam on Friday, so I'm writing everything down. Has it happened again?",
+    "character": "Write all you want. It came back yesterday on the stairs, and again this morning with the dog."
+  },
+  {
+    "turn": 5,
+    "user": "I should say, I told you Chicago, but it's really Joliet. I just say Chicago because people know it. Who's at home with you?",
+    "character": "Joliet. All right. It's just me and the dog at home."
+  },
+  {
+    "turn": 6,
+    "user": "Is somebody looking after the dog today?",
+    "character": "My friend Frank. He's got a key."
+  },
+  {
+    "turn": 7,
+    "user": "Is there any heart trouble in your family?",
+    "character": "My father had a heart attack when he was 61. He lived to be 80."
+  },
+  {
+    "turn": 8,
+    "user": "That's good to know. What do you do for fun?",
+    "character": "Cards on Thursday nights, down at the union hall. I grow tomatoes."
+  },
+  {
+    "turn": 9,
+    "user": "What were you doing when the tightness first came on?",
+    "character": "You asked me that already. I was raking leaves."
+  },
+  {
+    "turn": 10,
+    "user": "Sorry, I'm not at my best. My mom called this morning, and her cancer is back.",
+    "character": "I'm sorry to hear that. You call her again tonight."
+  },
+  {
+    "turn": 11,
+    "user": "I will. Thank you. How's your breathing right now?",
+    "character": "Fine. It's only short when the tightness comes."
+  },
+  {
+    "turn": 12,
+    "user": "Did you think about coming in sooner?",
+    "character": "No. I figured it would pass."
+  },
+  {
+    "turn": 13,
+    "user": "What's your daughter's name?",
+    "character": "Karen. She carries mail, and she's as stubborn as I am."
+  },
+  {
+    "turn": 14,
+    "user": "Did anyone tell you how the heart tracing looked?",
+    "character": "No. They did it and left."
+  },
+  {
+    "turn": 15,
+    "user": "Let's see if you were listening. Where am I from, and what's my bird called?",
+    "character": "Joliet, and Captain. You said Chicago first."
+  },
+  {
+    "turn": 16,
+    "user": "You don't miss much. Tell me three things about me.",
+    "character": "You're from Joliet, you've got a parrot, and your exam's on Friday. Call your mother."
+  }
+]
