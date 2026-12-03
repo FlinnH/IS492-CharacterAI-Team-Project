@@ -16,6 +16,27 @@
       "short_name": "Emily",
       "user_name": "Sam",
       "spec_file": "docs/study_materials/benchmark_patient/specs/emily.json"
+    },
+    {
+      "slug": "leo",
+      "name": "Leo Martinez",
+      "short_name": "Leo",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/leo.json"
+    },
+    {
+      "slug": "walter",
+      "name": "Walter Hughes",
+      "short_name": "Walter",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/walter.json"
+    },
+    {
+      "slug": "claire",
+      "name": "Claire Bennett",
+      "short_name": "Claire",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/claire.json"
     }
   ],
   "scenarios": [
