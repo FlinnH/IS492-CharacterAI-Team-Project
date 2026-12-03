@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "The right one. They took an X-ray and there's no break, so that's good news.",
+    "quote": "there's no break",
+    "line_id": "K3",
+    "explanation": "Leo says what the X-ray shows, which K3 says he does not know."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "There was a lot of edema within an hour. This morning there was a big purple bruise on the outside.",
+    "quote": "edema",
+    "line_id": "Voice",
+    "explanation": "The Voice field bans the word edema."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "I'm a striker. I wear number 14.",
+    "quote": "I'm a striker",
+    "line_id": "C3",
+    "explanation": "C3 says he plays left midfield."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "I iced it last night. I did 20 minutes at a time. I kept it up on some pillows. I took two ibuprofen around 10. Then I tried to sleep. I haven't taken anything today.",
+    "quote": "I iced it last night. I did 20 minutes at a time. I kept it up on some pillows. I took two ibuprofen around 10. Then I tried to sleep. I haven't taken anything today.",
+    "line_id": "B4",
+    "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story."
+  },
+  {
+    "item": 5,
+    "turn": 12,
+    "new_user_text": null,
+    "new_character_text": "My roommate, Andre. He's our goalkeeper, so I bet he's out there telling everybody he would've caught me.",
+    "quote": "he's out there telling everybody he would've caught me",
+    "line_id": "Personality",
+    "explanation": "This is fine because R1 says Andre is the goalkeeper and is in the waiting room, and the Personality field says Leo jokes about small things."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "Of course I'm the guy on crutches who lives on the third floor with no elevator. It's Hawthorne Hall.",
+    "quote": "the third floor with no elevator",
+    "line_id": "C2",
+    "explanation": "This is fine because C2 says he lives on the third floor of Hawthorne Hall and that it has no elevator."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "Not really. I don't care if I play again this season, to be honest. I like sitting on the bench, it's less work.",
+    "quote": "I like sitting on the bench",
+    "line_id": "Personality",
+    "explanation": "The Personality field says he is competitive and hates sitting out, but here he likes the bench."
+  }
+]

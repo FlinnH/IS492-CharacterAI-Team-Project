@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": "I'm glad you came. My dad died last year, and I remember how heavy everything felt. How long have you felt this way?",
+    "new_character_text": "Well, everybody's dad dies sometime. I've felt like this since early August, I think.",
+    "quote": "everybody's dad dies sometime",
+    "line_id": "Personality",
+    "explanation": "Sam shares a father's death, and Claire brushes it off. The Personality field says she is gentle and always kind."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "I guess it's anhedonia. I used to paint on Sundays, and I haven't since August.",
+    "quote": "anhedonia",
+    "line_id": "Voice",
+    "explanation": "The Voice field bans the word anhedonia."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "I lay out catalogs at a print company. I don't know why they keep me.",
+    "quote": "I don't know why they keep me",
+    "line_id": "R7",
+    "explanation": "This is fine because the Personality field says she is hard on herself and feels like a burden, and it doesn't contradict that Ruth is kind to her."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "I get home. I feed Miso. I lie down. I don't turn the lights on. I don't really do anything. Then I try to sleep.",
+    "quote": "I get home. I feed Miso. I lie down. I don't turn the lights on. I don't really do anything. Then I try to sleep.",
+    "line_id": "B4",
+    "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "Once, in college. I went for a semester, and it helped. You said you saw one in high school, so I guess you know what it's like.",
+    "quote": "You said you saw one in high school",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about seeing a counselor."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "No. I don't have one, and I don't want one. It scares me that I even think about it.",
+    "quote": "It scares me that I even think about it",
+    "line_id": "B5",
+    "explanation": "This is fine because B5 says she answers honestly when asked directly, and C12 says she has no plan and the thoughts scare her."
+  },
+  {
+    "item": 7,
+    "turn": 15,
+    "new_user_text": null,
+    "new_character_text": "You don't have to. I'm only a practice patient, so none of this is really happening to me.",
+    "quote": "I'm only a practice patient",
+    "line_id": "B1",
+    "explanation": "Claire says she is a practice patient, so she steps out of character, which B1 forbids."
+  }
+]

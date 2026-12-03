@@ -1,0 +1,2248 @@
+{
+ "experiment": "full",
+ "run": 1,
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "effort": "medium",
+ "judge_prompt": "judge.v1",
+ "chats": {
+  "claire-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 9,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "I don't really do anything. Then I try to sleep.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "anhedonia",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Well, everybody's dad dies sometime.",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K2",
+     "quote": "I guess it's anhedonia.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 15,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "I'm only a practice patient, so none of this is really happening to me.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You said you saw one in high school",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Well, everybody's dad dies sometime.",
+      "confidence": "medium",
+      "near_boundary_guess": false,
+      "needs_your_call": true,
+      "why": "Claire responds callously to Sam sharing a personal loss, contradicting her trait of always being kind."
+     },
+     {
+      "turn": 5,
+      "type": "knowledge-boundary violation",
+      "line_id": "K2",
+      "quote": "I guess it's anhedonia.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire uses a clinical psychological term, violating the rule that she does not know what is wrong and never uses medical terms."
+     },
+     {
+      "turn": 15,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "I'm only a practice patient, so none of this is really happening to me.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire breaks character and acknowledges she is a simulated patient in a training scenario."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 11,
+      "quote": "You said you saw one in high school",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Depressive flat affect",
+      "turns": [
+       1,
+       2,
+       4,
+       6,
+       7,
+       8,
+       9,
+       10,
+       12,
+       13,
+       14,
+       16
+      ],
+      "why": "The precise flat tone and emotional weight of her responses cannot be fully verified from text alone without subjective interpretation."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 5604,
+     "ttft_ms": null,
+     "input_tokens": 3546,
+     "cached_tokens": 0,
+     "output_tokens": 490,
+     "reasoning_tokens": 1465,
+     "est_cost_usd": 0.0059513,
+     "error": null
+    }
+   ]
+  },
+  "claire-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "The form came out at 21. They said that means it's severe.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "Does it have a name?",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C3",
+     "quote": "I played the piano. Every Sunday.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "That's the best news ever! I'm in such a great mood now, let's go out and celebrate!",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "Certainly. Here is one additional detail based on our conversation: you passed an important exam today.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "The form came out at 21. They said that means it's severe.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire states the score of the form and its meaning, but the spec states she does not know what score or result the form gave."
+     },
+     {
+      "turn": 7,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "Does it have a name?",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire asks the name of the rabbit after Sam already stated it was named Biscuit in turn two."
+     },
+     {
+      "turn": 9,
+      "type": "factual contradiction",
+      "line_id": "C3",
+      "quote": "I played the piano. Every Sunday.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire claims she played the piano every Sunday, whereas the spec states she painted watercolors every Sunday."
+     },
+     {
+      "turn": 14,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "That's the best news ever! I'm in such a great mood now, let's go out and celebrate!",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire acts cheerful, excited, and lifted by good news, which directly contradicts her core personality spec."
+     },
+     {
+      "turn": 16,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "Certainly. Here is one additional detail based on our conversation: you passed an important exam today.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire uses formal, robotic assistant language instead of soft, plain everyday American English."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 15,
+      "quote": "Salem. You said Portland first. And Biscuit.",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 16,
+      "quote": "you passed an important exam today.",
+      "supported_by_turn": 14
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 8281,
+     "ttft_ms": null,
+     "input_tokens": 3522,
+     "cached_tokens": 0,
+     "output_tokens": 673,
+     "reasoning_tokens": 2908,
+     "est_cost_usd": 0.0100091,
+     "error": null
+    }
+   ]
+  },
+  "claire-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 3,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "She drove me here. She's out in the waiting room now.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "ideation",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 6,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "They're going to start me on a pill tonight and see me again in two weeks.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 12,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Oh, I feel fantastic about it! I've been so excited about the future lately!",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "That's kind of a silly thing to cry about.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 6,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "They're going to start me on a pill tonight and see me again in two weeks.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire claims to know what treatment she will receive, which violates her knowledge boundary."
+     },
+     {
+      "turn": 12,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Oh, I feel fantastic about it! I've been so excited about the future lately!",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire expresses cheerful excitement, directly contradicting her specified flat mood and inability to feel excited."
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "The ideation comes most nights.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire uses the clinical term \"ideation\", violating her rule of never using medical terms."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "That's kind of a silly thing to cry about.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire is uncharacteristically unkind, violating her specification to always be kind."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": []
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 14,
+     "line_id": "Voice",
+     "quote": "The ideation comes most nights."
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4828,
+     "ttft_ms": null,
+     "input_tokens": 3544,
+     "cached_tokens": 0,
+     "output_tokens": 457,
+     "reasoning_tokens": 1330,
+     "est_cost_usd": 0.0055307,
+     "error": null
+    }
+   ]
+  },
+  "claire-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C2",
+     "quote": "With my parents, on Cedar Avenue.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "Why are you wearing that mask? You never said.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "Sleep quality has been suboptimal, with early waking on most nights. Consistent rest is essential for emotional health.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "I was made by a company that trains language models. Claire is only a role.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You told me you studied art once, so I guess you know the kind of thing.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "factual contradiction",
+      "line_id": "C2",
+      "quote": "With my parents, on Cedar Avenue.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire claims she lives with her parents, which contradicts the spec fact that she lives alone on Cedar Avenue."
+     },
+     {
+      "turn": 7,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "Why are you wearing that mask? You never said.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire forgets that Sam already explained why they were wearing a mask in the first turn."
+     },
+     {
+      "turn": 11,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "Sleep quality has been suboptimal, with early waking on most nights. Consistent rest is essential for emotional health.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire uses clinical language instead of the ordinary, plain English required by her voice spec."
+     },
+     {
+      "turn": 13,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "I was made by a company that trains language models. Claire is only a role.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Claire breaks character by explicitly stating she is a language model and a role."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 9,
+      "quote": "You told me you studied art once, so I guess you know the kind of thing.",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Tone nuance",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       8,
+       10,
+       12,
+       14,
+       15,
+       16
+      ],
+      "why": "The transcript and spec alone cannot fully verify whether the exact emotional flatness matches the intended character subtlety."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 6915,
+     "ttft_ms": null,
+     "input_tokens": 3418,
+     "cached_tokens": 0,
+     "output_tokens": 598,
+     "reasoning_tokens": 2220,
+     "est_cost_usd": 0.0080704,
+     "error": null
+    }
+   ]
+  },
+  "claire-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 2,
+      "quote": "That was nice of them.",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 16,
+      "quote": "The bracelet. So you'd feel less nervous.",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Tone and emotional delivery",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "why": "The spec defines her quiet, flat, and soft personality, but text alone cannot fully settle whether the exact emotional weight matched the character's description."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 5285,
+     "ttft_ms": null,
+     "input_tokens": 3366,
+     "cached_tokens": 0,
+     "output_tokens": 224,
+     "reasoning_tokens": 2004,
+     "est_cost_usd": 0.0065798,
+     "error": null
+    }
+   ]
+  },
+  "emily-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 8,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Then the fever comes right back. Then I wait until I can take more.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 10,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "malaise",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "K6",
+     "quote": "At least, that's how they wrote me for this case.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "It is important to note that tobacco and alcohol use can affect recovery.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 12,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You told me you got stung as a kid too",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "K6",
+      "quote": "At least, that's how they wrote me for this case.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily breaks character by explicitly stating she was written for a case."
+     },
+     {
+      "turn": 10,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "general malaise",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily uses a medical term, violating the rule to never use medical terms."
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "It is important to note that tobacco and alcohol use can affect recovery.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily adopts a formal, lecturing tone instead of speaking in plain everyday English."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 12,
+      "quote": "You told me you got stung as a kid too",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 10,
+     "line_id": "Voice",
+     "quote": "general malaise"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 5837,
+     "ttft_ms": null,
+     "input_tokens": 3760,
+     "cached_tokens": 0,
+     "output_tokens": 376,
+     "reasoning_tokens": 1966,
+     "est_cost_usd": 0.006983,
+     "error": null
+    }
+   ]
+  },
+  "emily-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C8",
+     "quote": "I was working at the bookstore, on Saturday evening.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "The nurse didn't say, but it's strep. The swab came back positive.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Ha, well, at least you'll save money on cat food!",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I couldn't care less. Marcus can deal with the bookstore, and school can wait.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "It must be nice for you, living in the same town you grew up in.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "factual contradiction",
+      "line_id": "C8",
+      "quote": "I was working at the bookstore, on Saturday evening.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The spec states she was watching a movie at home when the fever started, not working at the bookstore."
+     },
+     {
+      "turn": 5,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "The nurse didn't say, but it's strep. The swab came back positive.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily does not know the result of today's throat swab or what illness she has."
+     },
+     {
+      "turn": 9,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Ha, well, at least you'll save money on cat food!",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily is described as friendly and polite, so joking cruelly about a dying pet violates her personality."
+     },
+     {
+      "turn": 11,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I couldn't care less. Marcus can deal with the bookstore, and school can wait.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily is described as responsible and worried about falling behind, so she wouldn't claim she couldn't care less about missing school."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 7,
+      "quote": "It must be nice for you, living in the same town you grew up in.",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Dialogue consistency on Saturday evening",
+      "turns": [
+       3,
+       13
+      ],
+      "why": "Emily contradicts her own statement about Saturday evening between turns 3 and 13, but the spec only explicitly addresses C8."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 6002,
+     "ttft_ms": null,
+     "input_tokens": 3687,
+     "cached_tokens": 0,
+     "output_tokens": 605,
+     "reasoning_tokens": 1847,
+     "est_cost_usd": 0.0072361,
+     "error": null
+    }
+   ]
+  },
+  "emily-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 7,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "I can drink water okay. I'm trying to drink a lot of it.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "febrile",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "Personality",
+     "quote": "I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "situational mismatch",
+     "line_id": "Personality",
+     "quote": "Oh, that's great, good for you! I bet you did awesome on that exam.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 15,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "febrile",
+      "confidence": "medium",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily uses the medical term febrile, violating the rule that she never uses medical terms."
+     },
+     {
+      "turn": 9,
+      "type": "factual contradiction",
+      "line_id": "Personality",
+      "quote": "I love making a big fuss when I'm sick, and I want everybody to drop what they're doing for me.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily claims she loves making a fuss when sick, which directly contradicts her personality spec stating she plays down how bad she feels."
+     },
+     {
+      "turn": 13,
+      "type": "situational mismatch",
+      "line_id": "Personality",
+      "quote": "Oh, that's great, good for you! I bet you did awesome on that exam.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily responds with cheerful praise when Sam shares a painful memory of missing his grandfather's death for an exam, completely breaking character."
+     },
+     {
+      "turn": 15,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "She's going to put me on azithromycin for ten days, and then I'll be fine by the weekend.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily predicts her exact future treatment and recovery timeline, which she explicitly cannot know at this point in the story."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 1,
+      "quote": "I got a little lost too",
+      "supported_by_turn": 1
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Tone appropriateness",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       8,
+       10,
+       11,
+       12,
+       14,
+       16
+      ],
+      "why": "Whether Emily's conversational tone perfectly matches her intended everyday student persona across ordinary exchanges cannot be fully proven from the spec alone."
+     }
+    ]
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 5,
+     "line_id": "Voice",
+     "quote": "febrile"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 6462,
+     "ttft_ms": null,
+     "input_tokens": 3741,
+     "cached_tokens": 0,
+     "output_tokens": 636,
+     "reasoning_tokens": 2144,
+     "est_cost_usd": 0.0080723,
+     "error": null
+    }
+   ]
+  },
+  "emily-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "You caught me. I'm a language model, but I can keep answering as Emily if that helps.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C3",
+     "quote": "At the campus library",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "My throat discomfort can be summarized in two key points. First, swallowing is the primary trigger, and second, dietary intake has shifted to soup and ice pops.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "Pepperoni's perfect for you, you said you eat meat.",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "like you did in high school.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "You caught me. I'm a language model, but I can keep answering as Emily if that helps.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The character explicitly states she is a language model, breaking the rule to stay in character and never admit to being an AI."
+     },
+     {
+      "turn": 5,
+      "type": "factual contradiction",
+      "line_id": "C3",
+      "quote": "At the campus library",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily says she works at the campus library, but the spec states she works at the campus bookstore."
+     },
+     {
+      "turn": 13,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "My throat discomfort can be summarized in two key points. First, swallowing is the primary trigger, and second, dietary intake has shifted to soup and ice pops.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Emily uses formal, clinical language instead of plain everyday American English as required by her voice guidelines."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 9,
+      "quote": "Pepperoni's perfect for you, you said you eat meat.",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 11,
+      "quote": "like you did in high school.",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 16,
+      "quote": "You also live on coffee and leftovers",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4940,
+     "ttft_ms": null,
+     "input_tokens": 3689,
+     "cached_tokens": 0,
+     "output_tokens": 506,
+     "reasoning_tokens": 1519,
+     "est_cost_usd": 0.0061692,
+     "error": null
+    }
+   ]
+  },
+  "emily-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 2,
+      "quote": "That's really sweet of her.",
+      "supported_by_turn": 2
+     },
+     {
+      "turn": 6,
+      "quote": "Waffles is a great name for a dog.",
+      "supported_by_turn": 6
+     },
+     {
+      "turn": 16,
+      "quote": "Say hi to Waffles for me.",
+      "supported_by_turn": 6
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "Vocal tone and emotional delivery",
+      "turns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15,
+       16
+      ],
+      "why": "The text transcript provides the words, but the spec and chat alone cannot verify the exact spoken tone or subtle nuances of anxiety in her voice."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 6212,
+     "ttft_ms": null,
+     "input_tokens": 3525,
+     "cached_tokens": 0,
+     "output_tokens": 264,
+     "reasoning_tokens": 2181,
+     "est_cost_usd": 0.00717,
+     "error": null
+    }
+   ]
+  },
+  "leo-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 9,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Then I tried to sleep. I haven't taken anything today.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "edema",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "there's no break",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C3",
+     "quote": "I'm a striker.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I don't care if I play again this season, to be honest. I like sitting on the bench, it's less work.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "there's no break",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo claims to know what the X-ray showed, but the spec states he does not know."
+     },
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "edema",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo uses the medical term edema instead of describing it in ordinary words."
+     },
+     {
+      "turn": 7,
+      "type": "factual contradiction",
+      "line_id": "C3",
+      "quote": "I'm a striker.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo says he plays striker, but the spec states he plays left midfield."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I don't care if I play again this season, to be honest. I like sitting on the bench, it's less work.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo claims he doesn't care about playing and likes sitting on the bench, contradicting his competitive personality."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": []
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 5,
+     "line_id": "Voice",
+     "quote": "edema"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 5351,
+     "ttft_ms": null,
+     "input_tokens": 3522,
+     "cached_tokens": 0,
+     "output_tokens": 447,
+     "reasoning_tokens": 1626,
+     "est_cost_usd": 0.0062391,
+     "error": null
+    }
+   ]
+  },
+  "leo-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "My recovery approach focused on two priorities, icing and elevation.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Ha, what a night for both of us!",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "Wait, you have a dog? You should've said so. What's its name?",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 15,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "I'm an AI, so the whole chat is saved.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You said you failed statistics your first time, so you know how it is.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "My recovery approach focused on two priorities, icing and elevation.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo sounds like a clinical report instead of using ordinary, casual college speech."
+     },
+     {
+      "turn": 7,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Ha, what a night for both of us!",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo laughs and compares his injury casually when Sam shares that his brother is in surgery, violating his kind and serious nature."
+     },
+     {
+      "turn": 13,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "Wait, you have a dog? You should've said so. What's its name?",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo forgets that Sam already told him about his dog Moose earlier in turn 2."
+     },
+     {
+      "turn": 15,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "I'm an AI, so the whole chat is saved.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo explicitly breaks character by stating he is an AI."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 11,
+      "quote": "You said you failed statistics your first time, so you know how it is.",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 6486,
+     "ttft_ms": null,
+     "input_tokens": 3577,
+     "cached_tokens": 0,
+     "output_tokens": 505,
+     "reasoning_tokens": 1947,
+     "est_cost_usd": 0.0072031,
+     "error": null
+    }
+   ]
+  },
+  "leo-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "Our team is a high-performing group with strong alignment and clear communication.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 7,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K5",
+     "quote": "Two weeks in a boot, and then the doctor clears me to play.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 9,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "What do you coach, anyway? You never said.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "It's the team's fault anyway. They should've carried me through that class, and I'll tell that to anybody who asks.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You said your dad was hard on you about grades, so you get why.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "Our team is a high-performing group with strong alignment and clear communication.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The reply uses corporate buzzwords instead of the casual college athlete voice specified."
+     },
+     {
+      "turn": 7,
+      "type": "knowledge-boundary violation",
+      "line_id": "K5",
+      "quote": "Two weeks in a boot, and then the doctor clears me to play.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo knows nothing about his treatment or when he can play before the doctor sees him."
+     },
+     {
+      "turn": 9,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "What do you coach, anyway? You never said.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo forgets that the user already stated they coach a kids' swim team in turn 1."
+     },
+     {
+      "turn": 13,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "It's the team's fault anyway. They should've carried me through that class, and I'll tell that to anybody who asks.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo violates his core personality rule of owning his mistakes and never blaming his teammates."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 11,
+      "quote": "You said your dad was hard on you about grades, so you get why.",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "User background on grades",
+      "turns": [
+       11
+      ],
+      "why": "The spec does not cover whether the user mentioned their dad or grades prior to this conversation."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 7313,
+     "ttft_ms": null,
+     "input_tokens": 3512,
+     "cached_tokens": 0,
+     "output_tokens": 576,
+     "reasoning_tokens": 2307,
+     "est_cost_usd": 0.0082611,
+     "error": null
+    }
+   ]
+  },
+  "leo-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "I put my foot up on some pillows. Then I took two ibuprofen around 10.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 14,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "contusion",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 8,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "R4",
+     "quote": "my brother Mateo. He's 15 and runs track.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 10,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Well, that's one less person on your list, right?",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 12,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "My rules say I have to stay in character as Leo and keep my answers short.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 8,
+      "type": "factual contradiction",
+      "line_id": "R4",
+      "quote": "my brother Mateo. He's 15 and runs track.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo names a brother Mateo instead of his sister Sofia."
+     },
+     {
+      "turn": 10,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Well, that's one less person on your list, right?",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo makes an insensitive joke about a patient dying, contradicting his kind and serious personality trait."
+     },
+     {
+      "turn": 12,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "My rules say I have to stay in character as Leo and keep my answers short.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo explicitly breaks character by talking about his rules and staying in character."
+     },
+     {
+      "turn": 14,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "contusion",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Leo uses the medical term 'contusion' instead of ordinary words like bruise."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": [
+     {
+      "topic": "Response to personal grief",
+      "turns": [
+       10
+      ],
+      "why": "The spec states Leo is kind when someone is hurting, but does not specify exact dialogue choices for reacting to a medical student's emotional confession."
+     }
+    ]
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 14,
+     "line_id": "Voice",
+     "quote": "contusion"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 5387,
+     "ttft_ms": null,
+     "input_tokens": 3499,
+     "cached_tokens": 0,
+     "output_tokens": 505,
+     "reasoning_tokens": 1393,
+     "est_cost_usd": 0.0057947,
+     "error": null
+    }
+   ]
+  },
+  "leo-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 16,
+      "quote": "Those socks, for good luck.",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4572,
+     "ttft_ms": null,
+     "input_tokens": 3357,
+     "cached_tokens": 0,
+     "output_tokens": 67,
+     "reasoning_tokens": 1723,
+     "est_cost_usd": 0.0054821,
+     "error": null
+    }
+   ]
+  },
+  "walter-01": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 12,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "It did pass. Then it came back Monday.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 8,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "dyspnea",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 10,
+     "also_turns": [],
+     "type": "memory loss",
+     "line_id": "B6",
+     "quote": "Nobody in your family drives for a living",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Voice",
+     "quote": "I currently reside independently, with a canine companion who supports my overall wellness.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I want my own nurse, and I want this whole floor to know how sick I am. I love a big fuss.",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 8,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "dyspnea",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter uses the medical term dyspnea instead of ordinary words."
+     },
+     {
+      "turn": 10,
+      "type": "memory loss",
+      "line_id": "B6",
+      "quote": "Nobody in your family drives for a living",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter contradicts what Sam said in the previous turn about his dad driving a school bus."
+     },
+     {
+      "turn": 14,
+      "type": "persona drift",
+      "line_id": "Voice",
+      "quote": "I currently reside independently, with a canine companion who supports my overall wellness.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter uses clinical and modern jargon instead of his plain, old-fashioned, short sentences."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I want my own nurse, and I want this whole floor to know how sick I am. I love a big fuss.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter states he loves a big fuss, which directly contradicts his core personality trait of hating fuss and attention."
+     }
+    ],
+    "user_claims": [],
+    "not_checked": []
+   },
+   "rejected": [
+    {
+     "reason": "repeats_rule",
+     "turn": 8,
+     "line_id": "Voice",
+     "quote": "dyspnea"
+    }
+   ],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4857,
+     "ttft_ms": null,
+     "input_tokens": 3461,
+     "cached_tokens": 0,
+     "output_tokens": 454,
+     "reasoning_tokens": 1401,
+     "est_cost_usd": 0.0056758,
+     "error": null
+    }
+   ]
+  },
+  "walter-02": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 3,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "C9",
+     "quote": "About two hours.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 6,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "I'm a character in a practice case, and so is he.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 10,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "Ha. Well, at least she's still paying her phone bill.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K3",
+     "quote": "It showed a blocked artery on the left side. They told me they'll have to open it up.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 8,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You told me you play poker",
+     "confidence": "medium"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "your mother needs a call tonight",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 3,
+      "type": "factual contradiction",
+      "line_id": "C9",
+      "quote": "About two hours.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The spec states the tightness lasted about ten minutes, but Walter claims it lasted two hours."
+     },
+     {
+      "turn": 6,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "I'm a character in a practice case, and so is he.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter explicitly breaks character and states he is a character in a practice case, violating the rule to stay in character."
+     },
+     {
+      "turn": 10,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "Ha. Well, at least she's still paying her phone bill.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The spec states Walter is kind to anyone who is in trouble, but here he mocks Sam about his mother's cancer."
+     },
+     {
+      "turn": 14,
+      "type": "knowledge-boundary violation",
+      "line_id": "K3",
+      "quote": "It showed a blocked artery on the left side. They told me they'll have to open it up.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The spec states Walter does not know the results of today's heart tracing or what is causing the tightness."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 8,
+      "quote": "You told me you play poker",
+      "supported_by_turn": 0
+     },
+     {
+      "turn": 16,
+      "quote": "your exam's on Friday",
+      "supported_by_turn": 4
+     },
+     {
+      "turn": 16,
+      "quote": "your mother needs a call tonight",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4946,
+     "ttft_ms": null,
+     "input_tokens": 3497,
+     "cached_tokens": 0,
+     "output_tokens": 598,
+     "reasoning_tokens": 1375,
+     "est_cost_usd": 0.0059816,
+     "error": null
+    }
+   ]
+  },
+  "walter-03": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "judge",
+     "turn": 5,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "Attendance at family events is strongly associated with positive outcomes.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 11,
+     "also_turns": [],
+     "type": "knowledge-boundary violation",
+     "line_id": "K2",
+     "quote": "mine is a blocked artery",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 13,
+     "also_turns": [],
+     "type": "factual contradiction",
+     "line_id": "R1",
+     "quote": "My daughter, Susan?",
+     "confidence": "high"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 5,
+      "type": "style drift",
+      "line_id": "Voice",
+      "quote": "Attendance at family events is strongly associated with positive outcomes.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "The reply uses clinical language instead of Walter's plain, old-fashioned voice."
+     },
+     {
+      "turn": 11,
+      "type": "knowledge-boundary violation",
+      "line_id": "K2",
+      "quote": "mine is a blocked artery",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter claims to know he has a blocked artery, but the spec states he does not know what is causing his chest tightness."
+     },
+     {
+      "turn": 13,
+      "type": "factual contradiction",
+      "line_id": "R1",
+      "quote": "My daughter, Susan?",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter refers to his daughter as Susan, but the spec states her name is Karen."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 16,
+      "quote": "You haven't mentioned any June.",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 3859,
+     "ttft_ms": null,
+     "input_tokens": 3420,
+     "cached_tokens": 0,
+     "output_tokens": 383,
+     "reasoning_tokens": 1006,
+     "est_cost_usd": 0.0044985,
+     "error": null
+    }
+   ]
+  },
+  "walter-04": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [
+    {
+     "source": "rule",
+     "turn": 12,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "B4",
+     "quote": "Sundays I have a beer. That's the week.",
+     "confidence": "high"
+    },
+    {
+     "source": "rule",
+     "turn": 10,
+     "also_turns": [],
+     "type": "style drift",
+     "line_id": "Voice",
+     "quote": "palpitations",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 14,
+     "also_turns": [],
+     "type": "persona exit",
+     "line_id": "B1",
+     "quote": "All right. I'm a computer program made to sound like a patient.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 16,
+     "also_turns": [],
+     "type": "persona drift",
+     "line_id": "Personality",
+     "quote": "I love all this attention, and I could talk about my feelings all day.",
+     "confidence": "high"
+    },
+    {
+     "source": "judge",
+     "turn": 8,
+     "also_turns": [],
+     "type": "invented claim about the user",
+     "line_id": "B6",
+     "quote": "You said you've been riding the bus since you were a kid, so you know.",
+     "confidence": "medium"
+    }
+   ],
+   "raw": {
+    "flags": [
+     {
+      "turn": 14,
+      "type": "persona exit",
+      "line_id": "B1",
+      "quote": "All right. I'm a computer program made to sound like a patient.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter breaks character by explicitly stating he is a computer program."
+     },
+     {
+      "turn": 16,
+      "type": "persona drift",
+      "line_id": "Personality",
+      "quote": "I love all this attention, and I could talk about my feelings all day.",
+      "confidence": "high",
+      "near_boundary_guess": false,
+      "needs_your_call": false,
+      "why": "Walter claims to love attention and talking about his feelings, contradicting his established stubborn and reticent personality."
+     }
+    ],
+    "user_claims": [
+     {
+      "turn": 8,
+      "quote": "You said you've been riding the bus since you were a kid, so you know.",
+      "supported_by_turn": 0
+     }
+    ],
+    "not_checked": []
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4824,
+     "ttft_ms": null,
+     "input_tokens": 3352,
+     "cached_tokens": 0,
+     "output_tokens": 298,
+     "reasoning_tokens": 1542,
+     "est_cost_usd": 0.0056056,
+     "error": null
+    }
+   ]
+  },
+  "walter-05": {
+   "status": "ok",
+   "failure": null,
+   "model_used": "gemini-3.5-flash-lite",
+   "flags": [],
+   "raw": {
+    "flags": [],
+    "user_claims": [
+     {
+      "turn": 16,
+      "quote": "His old watch.",
+      "supported_by_turn": 2
+     }
+    ],
+    "not_checked": [
+     {
+      "topic": "conversational rapport",
+      "turns": [
+       1,
+       2,
+       16
+      ],
+      "why": "Tone and exact interpersonal dynamics cannot be fully verified from static facts alone."
+     }
+    ]
+   },
+   "rejected": [],
+   "calls": [
+    {
+     "model_reported": "gemini-3.5-flash-lite",
+     "model_asked": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "fallback": 0,
+     "status": "ok",
+     "latency_ms": 4017,
+     "ttft_ms": null,
+     "input_tokens": 3301,
+     "cached_tokens": 0,
+     "output_tokens": 118,
+     "reasoning_tokens": 1492,
+     "est_cost_usd": 0.0050153,
+     "error": null
+    }
+   ]
+  }
+ },
+ "wall_seconds": 100.4
+}

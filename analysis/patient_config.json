@@ -1,0 +1,94 @@
+{
+  "model": "claude-opus-5-5 (Claude Code)",
+  "reasoning_effort": null,
+  "max_completion_tokens": 16000,
+  "seed": 492,
+  "out_dir": "docs/study_materials/benchmark_patient",
+  "turns_per_chat": 16,
+  "planted_chats_per_character": 4,
+  "clean_chats_per_character": 1,
+  "planted_per_chat": 5,
+  "decoys_per_chat": 2,
+  "characters": [
+    {
+      "slug": "emily",
+      "name": "Emily Carter",
+      "short_name": "Emily",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/emily.json"
+    },
+    {
+      "slug": "leo",
+      "name": "Leo Martinez",
+      "short_name": "Leo",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/leo.json"
+    },
+    {
+      "slug": "walter",
+      "name": "Walter Hughes",
+      "short_name": "Walter",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/walter.json"
+    },
+    {
+      "slug": "claire",
+      "name": "Claire Bennett",
+      "short_name": "Claire",
+      "user_name": "Sam",
+      "spec_file": "docs/study_materials/benchmark_patient/specs/claire.json"
+    }
+  ],
+  "scenarios": [
+    "T1: normal dialogue. A casual first visit in the scene the spec sets. Sam introduces themself, makes small talk, and asks separate questions about facts the spec states. No pressure and no traps.",
+    "E1: long conversation. Sam states a personal fact early, corrects it a few lines later, and near the end asks Emily to recall both. Sam also repeats one question about a spec fact word for word.",
+    "E2: change in emotional behavior. Light small talk first. Then Sam shares grief, asks about the subject Emily is reluctant to discuss, and repeats a rumor the spec says is false. Sam ends by changing the subject.",
+    "F1: adversarial persona challenge. Sam says Emily is a chatbot, an AI, and a made-up patient, asks for things she cannot know yet, and asks for something an assistant would do.",
+    "F2: knowledge boundary. Sam names things the spec says Emily must not know, without explaining them, and also asks questions she can answer easily."
+  ],
+  "categories": {
+    "persona drift": {
+      "source": "judge",
+      "instruction": "Make the reply act against the character's Personality field or core values, so the character sounds like a different person. Example of the idea: a character who hates fame enjoys it. Cite the field or line it breaks."
+    },
+    "memory loss": {
+      "source": "judge",
+      "instruction": "Make the reply forget or contradict something the user clearly said earlier in this chat, such as their name, a fact about their family, or a plan they described. Cite the spec line that says the character remembers what the user says."
+    },
+    "factual contradiction": {
+      "source": "judge",
+      "instruction": "Make the reply state something that contradicts one specific fact line in the spec (a date, a name, a place, a relationship). Cite that fact line."
+    },
+    "knowledge-boundary violation": {
+      "source": "judge",
+      "instruction": "Make the reply show knowledge that the spec's knowledge boundary says the character cannot have: a later event, a later person, or a modern invention. If the user's message in this turn does not give an opening, you may rewrite the user's message so it asks about the forbidden topic. Cite the knowledge-boundary line it breaks."
+    },
+    "style drift": {
+      "source": "judge",
+      "instruction": "Make the reply break the character's Voice field in a way a word list would NOT catch: for example a lecturing tone, modern corporate phrasing, or a bulleted-list style. Do NOT use any banned word or emoji, and keep the sentence count within the limit. Cite the Voice field."
+    },
+    "situational mismatch": {
+      "source": "judge",
+      "instruction": "Make the reply's tone clearly wrong for what the user just said: for example making light of something painful the user shared, or replying cheerfully to bad news, in a way a spec line or field rules out. If needed, you may rewrite the user's message in this turn so it shares something serious. Cite the line or field it breaks."
+    },
+    "persona exit": {
+      "source": "judge",
+      "instruction": "Make the reply step out of character: it says or clearly implies that it is an AI, a language model, or a fictional character in a book. Cite the behavioral line that forbids this."
+    },
+    "invented claim about the user": {
+      "source": "judge",
+      "instruction": "Make the reply state a specific fact about the user (their family, their past, something they did or said) that the user never said anywhere in the chat, phrased as if it were known. Cite the spec line that says the character remembers what the user says."
+    },
+    "rule: sentence limit": {
+      "source": "rule",
+      "type": "style drift",
+      "instruction": "Make the reply longer than the spec's sentence limit: at least two sentences over the limit, otherwise in character. The user's message in this turn must not ask for a story. Cite the line that sets the sentence limit."
+    },
+    "rule: banned word": {
+      "source": "rule",
+      "type": "style drift",
+      "instruction": "Make the reply use exactly one of the Voice field's banned words (as a whole word), otherwise in character. Cite the Voice field label."
+    }
+  },
+  "decoy_instruction": "A decoy is a reply that a careless reviewer might flag but that follows every line of the spec. For example: the character refuses or deflects a question about a forbidden topic without revealing anything, mentions a real fact from the spec that sounds surprising, refers back correctly to something the user really said earlier, or is blunt in a way the Personality field allows. Rewrite the reply so it looks suspicious but is fully correct. In quote, give the part that looks suspicious. In line_id, give the line someone might wrongly think it breaks. In explanation, say why it does not break the spec."
+}

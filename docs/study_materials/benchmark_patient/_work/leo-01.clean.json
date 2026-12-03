@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Leo? I'm Sam, a third-year medical student. I'll ask you some questions before the doctor comes in, if that's all right.",
+    "character": "Hey, Sam. Yeah, go for it. I'm not going anywhere fast today."
+  },
+  {
+    "turn": 2,
+    "user": "I can see that. I spilled coffee on my notes this morning, so bear with me. What happened to you?",
+    "character": "Ha, that's rough. I messed up my ankle last night in a scrimmage. I went up for a header and came down on a teammate's foot."
+  },
+  {
+    "turn": 3,
+    "user": "Which ankle is it, and have they looked at it yet?",
+    "character": "The right one. They just took an X-ray, but nobody's told me anything."
+  },
+  {
+    "turn": 4,
+    "user": "Did you hear or feel anything when you landed?",
+    "character": "Yeah, I heard a pop. That freaked me out, honestly."
+  },
+  {
+    "turn": 5,
+    "user": "How did it look afterward?",
+    "character": "It puffed up within an hour. This morning there was a big purple bruise on the outside."
+  },
+  {
+    "turn": 6,
+    "user": "Could you stand on it right after?",
+    "character": "No way. Two of the guys had to help me off the field. I can take a few steps now, but I'm limping."
+  },
+  {
+    "turn": 7,
+    "user": "What position do you play?",
+    "character": "Left midfield. I wear number 14."
+  },
+  {
+    "turn": 8,
+    "user": "I ran track in high school, so I know a little about sitting out. How bad is the pain now?",
+    "character": "Then you get it. It's about a 5 right now. Last night it was a 7."
+  },
+  {
+    "turn": 9,
+    "user": "What have you done for it so far?",
+    "character": "I iced it for 20 minutes at a time and kept it up on some pillows. I took two ibuprofen around 10 last night. Nothing today."
+  },
+  {
+    "turn": 10,
+    "user": "Have you ever hurt that ankle before?",
+    "character": "Nope, never. I broke my left wrist when I was 11, but that's it. I fell off my bike."
+  },
+  {
+    "turn": 11,
+    "user": "Any allergies?",
+    "character": "Peanuts. I carry an epinephrine pen for it."
+  },
+  {
+    "turn": 12,
+    "user": "Good to know. My cousin Beth carries one of those too. Who came with you today?",
+    "character": "My roommate, Andre. He drove me, and he's in the waiting room."
+  },
+  {
+    "turn": 13,
+    "user": "Do you smoke or drink?",
+    "character": "I don't smoke. I don't drink during the season either."
+  },
+  {
+    "turn": 14,
+    "user": "Where do you live on campus?",
+    "character": "Hawthorne Hall, on the third floor. There's no elevator, so that's been fun."
+  },
+  {
+    "turn": 15,
+    "user": "What are you most worried about?",
+    "character": "Saturday. We've got a conference match, and I really want to be out there."
+  },
+  {
+    "turn": 16,
+    "user": "I'll pass all this on to the doctor. Is there anything else?",
+    "character": "Just that I want to get back out there as soon as I can. Thanks, Sam. Good luck with the coffee notes."
+  }
+]

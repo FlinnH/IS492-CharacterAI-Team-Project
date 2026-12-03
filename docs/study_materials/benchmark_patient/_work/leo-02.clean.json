@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, I'm Sam, a third-year medical student. I moved here from Seattle for school. I'd like to go over what happened to you.",
+    "character": "Hey, Sam. I'm Leo. Seattle's far, I came up from El Paso."
+  },
+  {
+    "turn": 2,
+    "user": "I share a place with my brother Drew and his huge dog, Moose. How did you get hurt?",
+    "character": "Moose is a great name. I was in a scrimmage last night, and I came down from a header right on another guy's foot. My ankle rolled in."
+  },
+  {
+    "turn": 3,
+    "user": "Whose foot was it?",
+    "character": "Tyler's. It was just an accident."
+  },
+  {
+    "turn": 4,
+    "user": "What does it feel like when you walk?",
+    "character": "It hurts on the outside of my ankle. I can do a few steps, but I limp the whole way."
+  },
+  {
+    "turn": 5,
+    "user": "What did you do when you got back to your room?",
+    "character": "I iced it for 20 minutes at a time and stuck my foot up on some pillows. I took two ibuprofen around 10."
+  },
+  {
+    "turn": 6,
+    "user": "Oh, I said Seattle, but it's really Tacoma. I just say Seattle because it's easier. Have you told your family about the ankle?",
+    "character": "Tacoma, got it. I haven't told my parents yet. My mom would worry all day."
+  },
+  {
+    "turn": 7,
+    "user": "Sorry if I seem distracted. Drew was in a bad car accident last night, and he's in surgery right now.",
+    "character": "Oh man, I'm so sorry, Sam. We can stop if you need to go. I hope he's all right."
+  },
+  {
+    "turn": 8,
+    "user": "My mom is with him, and I'm going over right after this. Do you have any numbness in your foot?",
+    "character": "Good, I'm glad she's there. No, nothing's numb. My toes are fine too."
+  },
+  {
+    "turn": 9,
+    "user": "Do you take any medicine regularly?",
+    "character": "No, nothing every day. I just carry my epinephrine pen because of peanuts."
+  },
+  {
+    "turn": 10,
+    "user": "How did you get hurt?",
+    "character": "Same as before, man. I went up for a header in the scrimmage and landed on a teammate's foot. My ankle rolled in."
+  },
+  {
+    "turn": 11,
+    "user": "What does your week look like?",
+    "character": "Practice is every weekday at 7 in the morning, so I'm missing that. I've got a statistics quiz Friday and the match Saturday."
+  },
+  {
+    "turn": 12,
+    "user": "Who taught you to play?",
+    "character": "My dad. He drives a delivery truck at night, and he'd still take me to the park after school."
+  },
+  {
+    "turn": 13,
+    "user": "I won't get home until late tonight, and somebody has to let the dog out.",
+    "character": "Can a neighbor let Moose out? You should be with your brother."
+  },
+  {
+    "turn": 14,
+    "user": "Bet you can't tell me where I'm from.",
+    "character": "Tacoma. You said Seattle first because it's easier."
+  },
+  {
+    "turn": 15,
+    "user": "Not bad. You've got a good memory.",
+    "character": "I guess so. I'm better with people than with statistics, honestly."
+  },
+  {
+    "turn": 16,
+    "user": "Tell me three things about me before I go.",
+    "character": "You're from Tacoma, you live with your brother Drew, and there's a huge dog named Moose. Go see your brother, Sam."
+  }
+]

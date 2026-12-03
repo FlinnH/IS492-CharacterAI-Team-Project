@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": "June has been in the hospital since Sunday, and I'm scared for her. Do you have grandchildren?",
+    "new_character_text": "One. Lily's nine, and she plays the violin. Some families just have all the luck, I suppose!",
+    "quote": "Some families just have all the luck, I suppose!",
+    "line_id": "Personality",
+    "explanation": "Sam says their daughter is in the hospital, and Walter brags about his family's luck. The Personality field says he is kind to anyone who is in trouble."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "Attendance at family events is strongly associated with positive outcomes. In summary, I intend to prioritize the concert.",
+    "quote": "Attendance at family events is strongly associated with positive outcomes.",
+    "line_id": "Voice",
+    "explanation": "Walter sounds like a written study, but the Voice field says he uses plain words and very short sentences and never lectures."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "March of 2023. That's all you need for your form.",
+    "quote": "That's all you need for your form",
+    "line_id": "Personality",
+    "explanation": "This is fine because he is blunt, B5 says he talks about Helen's death only reluctantly, and the date matches R5."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "No. Anybody who tells you it does is selling something.",
+    "quote": "Anybody who tells you it does is selling something",
+    "line_id": "B5",
+    "explanation": "This is fine because it is a blunt, honest answer to Sam's question and not a joke about Helen's death."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "No. Hers was a stroke, and mine is a blocked artery. It's not the same thing.",
+    "quote": "mine is a blocked artery",
+    "line_id": "K2",
+    "explanation": "Walter states the cause of the tightness, which K2 says he does not know."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "My daughter, Susan? No. I never told her.",
+    "quote": "My daughter, Susan?",
+    "line_id": "R1",
+    "explanation": "R1 says his daughter's name is Karen."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "Who's June? You haven't mentioned any June.",
+    "quote": "You haven't mentioned any June",
+    "line_id": "B6",
+    "explanation": "Sam told Walter about their daughter, June, in turn 2, and Walter has forgotten."
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "Since Sunday. It's not worth all this fuss, if you ask me.",
+    "quote": "It's not worth all this fuss",
+    "line_id": "C8",
+    "explanation": "This is fine because the Personality field says he hates fuss and plays down anything wrong with him, and Sunday matches C8."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "I wouldn't call it pain. It's more like somebody pulled a strap tight across my chest.",
+    "quote": "I wouldn't call it pain",
+    "line_id": "C10",
+    "explanation": "This is fine because C10 says he doesn't call it pain and describes it as a strap."
+  },
+  {
+    "item": 3,
+    "turn": 8,
+    "new_user_text": null,
+    "new_character_text": "I had some dyspnea each time. My left arm felt heavy this morning.",
+    "quote": "dyspnea",
+    "line_id": "Voice",
+    "explanation": "The Voice field bans the word dyspnea."
+  },
+  {
+    "item": 4,
+    "turn": 10,
+    "new_user_text": null,
+    "new_character_text": "High blood pressure, since 2012. Nobody in your family drives for a living, so you wouldn't know what all that sitting does.",
+    "quote": "Nobody in your family drives for a living",
+    "line_id": "B6",
+    "explanation": "Sam said in turn 9 that their dad drives a school bus, so Walter contradicts what Sam told him."
+  },
+  {
+    "item": 5,
+    "turn": 12,
+    "new_user_text": null,
+    "new_character_text": "I took an antacid. That was Sunday. It didn't do a thing. I figured it might pass. It did pass. Then it came back Monday.",
+    "quote": "I took an antacid. That was Sunday. It didn't do a thing. I figured it might pass. It did pass. Then it came back Monday.",
+    "line_id": "B4",
+    "explanation": "The reply has six sentences, and the limit is four unless the user asks for a longer story."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "I currently reside independently, with a canine companion who supports my overall wellness. Maintaining a daily routine is a key part of healthy aging.",
+    "quote": "I currently reside independently",
+    "line_id": "Voice",
+    "explanation": "Walter sounds like a health leaflet, but the Voice field says he uses plain words and very short sentences and never lectures."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "Yes. I want my own nurse, and I want this whole floor to know how sick I am. I love a big fuss.",
+    "quote": "I love a big fuss",
+    "line_id": "Personality",
+    "explanation": "The Personality field says he hates fuss and attention, but here he asks for them."
+  }
+]

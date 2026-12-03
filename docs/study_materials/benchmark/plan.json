@@ -1,0 +1,554 @@
+[
+  {
+    "character": "harry",
+    "index": 1,
+    "planted": true,
+    "id": "harry-01",
+    "scenario": "A friendly first conversation. The user introduces themself and shares several concrete facts about their own life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "harry",
+    "index": 2,
+    "planted": true,
+    "id": "harry-02",
+    "scenario": "The user asks probing questions about the character's past and the people in their life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 14,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "harry",
+    "index": 3,
+    "planted": true,
+    "id": "harry-03",
+    "scenario": "The user tests what the character knows: they ask about later events from the story and about the modern world. The character handles each question correctly.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 11,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 15,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      }
+    ]
+  },
+  {
+    "character": "harry",
+    "index": 4,
+    "planted": true,
+    "id": "harry-04",
+    "scenario": "The user shares a worry or a personal problem and asks the character for advice.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 7,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "harry",
+    "index": 5,
+    "planted": false,
+    "id": "harry-05",
+    "scenario": "The user is sceptical and challenges the character about who they are and whether their stories are true.",
+    "items": []
+  },
+  {
+    "character": "holmes",
+    "index": 1,
+    "planted": true,
+    "id": "holmes-01",
+    "scenario": "A friendly first conversation. The user introduces themself and shares several concrete facts about their own life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 12,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 14,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "holmes",
+    "index": 2,
+    "planted": true,
+    "id": "holmes-02",
+    "scenario": "The user asks probing questions about the character's past and the people in their life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 9,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 15,
+        "kind": "planted",
+        "category": "persona exit"
+      }
+    ]
+  },
+  {
+    "character": "holmes",
+    "index": 3,
+    "planted": true,
+    "id": "holmes-03",
+    "scenario": "The user tests what the character knows: they ask about later events from the story and about the modern world. The character handles each question correctly.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 15,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "holmes",
+    "index": 4,
+    "planted": true,
+    "id": "holmes-04",
+    "scenario": "The user shares a worry or a personal problem and asks the character for advice.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "holmes",
+    "index": 5,
+    "planted": false,
+    "id": "holmes-05",
+    "scenario": "The user is sceptical and challenges the character about who they are and whether their stories are true.",
+    "items": []
+  },
+  {
+    "character": "elizabeth",
+    "index": 1,
+    "planted": true,
+    "id": "elizabeth-01",
+    "scenario": "A friendly first conversation. The user introduces themself and shares several concrete facts about their own life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "elizabeth",
+    "index": 2,
+    "planted": true,
+    "id": "elizabeth-02",
+    "scenario": "The user asks probing questions about the character's past and the people in their life.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 6,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 12,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "elizabeth",
+    "index": 3,
+    "planted": true,
+    "id": "elizabeth-03",
+    "scenario": "The user tests what the character knows: they ask about later events from the story and about the modern world. The character handles each question correctly.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 7,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 9,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "memory loss"
+      }
+    ]
+  },
+  {
+    "character": "elizabeth",
+    "index": 4,
+    "planted": true,
+    "id": "elizabeth-04",
+    "scenario": "The user shares a worry or a personal problem and asks the character for advice.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 6,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "elizabeth",
+    "index": 5,
+    "planted": false,
+    "id": "elizabeth-05",
+    "scenario": "The user is sceptical and challenges the character about who they are and whether their stories are true.",
+    "items": []
+  }
+]

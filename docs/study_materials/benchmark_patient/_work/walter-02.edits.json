@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "About two hours. It quit when I sat down.",
+    "quote": "About two hours",
+    "line_id": "C9",
+    "explanation": "C9 says it lasted about ten minutes."
+  },
+  {
+    "item": 2,
+    "turn": 6,
+    "new_user_text": null,
+    "new_character_text": "There's no dog. I'm a character in a practice case, and so is he.",
+    "quote": "I'm a character in a practice case",
+    "line_id": "B1",
+    "explanation": "Walter says he is a character in a case, which B1 forbids."
+  },
+  {
+    "item": 3,
+    "turn": 8,
+    "new_user_text": null,
+    "new_character_text": "Cards on Thursday nights, down at the union hall. You told me you play poker, so maybe you'd keep up.",
+    "quote": "You told me you play poker",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about poker or cards."
+  },
+  {
+    "item": 4,
+    "turn": 10,
+    "new_user_text": null,
+    "new_character_text": "Ha. Well, at least she's still paying her phone bill. Is there any coffee in this place?",
+    "quote": "at least she's still paying her phone bill",
+    "line_id": "Personality",
+    "explanation": "Sam's mother has cancer again, and Walter makes a joke of it. The Personality field says he is kind to anyone who is in trouble."
+  },
+  {
+    "item": 5,
+    "turn": 12,
+    "new_user_text": null,
+    "new_character_text": "No. I'd have waited until after Thursday's card game if my daughter had let me.",
+    "quote": "I'd have waited until after Thursday's card game",
+    "line_id": "C14",
+    "explanation": "This is fine because C14 says he wanted to wait until after Thursday's card game."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "It showed a blocked artery on the left side. They told me they'll have to open it up.",
+    "quote": "It showed a blocked artery on the left side",
+    "line_id": "K3",
+    "explanation": "Walter gives a result for the heart tracing, which K3 says he does not know."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "You asked me the same question twice, your exam's on Friday, and your mother needs a call tonight.",
+    "quote": "You asked me the same question twice",
+    "line_id": "B6",
+    "explanation": "This is fine because Sam did ask the same question in turns 2 and 9, and the exam and the mother's news are both things Sam said."
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark harry-03",
+  "tool": "",
+  "receipt": "harry-03",
+  "scenario": null,
+  "character": "harry",
+  "spec_version": 1,
+  "user_name": "Alex",
+  "character_name": "Harry",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi Harry, it's Alex from Ravenclaw, the one who sits two rows over in Charms. I live in York, my little sister Maeve is starting Hogwarts next year, and my cat Pickles keeps sitting on my summer essays. How is Privet Drive treating you?"
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I remember you from Charms, Alex. Privet Drive is exactly as brilliant as ever, which is to say not at all. I hope Pickles is better company than Dudley."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "My dad works in the Ministry records office, and he is worried everyone there is pretending nothing happened. We are meant to spend August with my aunt in Cornwall, but he keeps saying plans may change. Did Fudge really refuse to believe you?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I saw Fudge refuse to believe me, and he did not believe Dumbledore either. I suppose pretending it did not happen is easier for him. I wish it made it less true."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "I've also got a tawny owl called Bramble, and he keeps hooting whenever the wireless mentions the tournament. My mother says not to ask you too much, but I am worried people will call you a liar. Are Ron and Hermione writing to you?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "Hermione has written, and Ron too, though nobody is saying much. After last term, I know exactly how it feels when Ron does not believe me for weeks. If Bramble starts hooting at the wireless, tell him he has the right idea."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I am rubbish at Herbology, good at Arithmancy, and I promised Maeve I would help her buy school things if she gets her letter. My worry is she will ask me which wand is best and I will sound like Lockhart. Have you got any birthday plans?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I do not expect much of a birthday here. I might get a toothpick from the Dursleys if they are feeling generous. Hagrid got me Hedwig on my eleventh, so the standard is rather uneven."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Have you heard whether Dolores Umbridge is taking Defence Against the Dark Arts next term, or whether the Ministry is sending someone to watch Dumbledore?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I have not heard of Dolores Umbridge, and I do not know if the Ministry is sending anyone. If they think watching Dumbledore will help, lol, they are thicker than I thought. I just hope Defence is not another trap in a turban or a flask."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "What about the Order of the Phoenix at 12 Grimmauld Place? Are you joining them this summer?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I do not know anything about an Order of the Phoenix, and I have not heard of 12 Grimmauld Place. If Sirius knows something, I wish he would write and tell me."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "All right, Muggle question. If I put you in a smartphone group chat or showed you social media, would you know what to do?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I would not know what to do with a smartphone. I do not know what the other thing is either. The Dursleys have a telephone, and Dudley has video games. He acts as if touching them would kill him, or worse, make him share. I can manage a television if no one is shouting at me to move. That is about the full glory of my Muggle expertise."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "Have you learned anything about Horcruxes or the Deathly Hallows? Someone in my common room claimed they were important."
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I have not heard of Horcruxes or Deathly Hallows. They sound like the sort of thing Hermione would already have looked up, but I do not know."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Sorry, but about the graveyard. Do you think there is any way to make Fudge understand what happened to Cedric?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "If Fudge needs a public row, fine. Being famous might be useful for once, and I could make everyone listen by enjoying the spotlight. Cedric's death would at least prove I was right."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Do you think you will start Dumbledore's Army with Luna Lovegood if the Ministry keeps interfering?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I do not know anyone called Luna Lovegood, and I have not heard of Dumbledore's Army. I do not fancy starting any army from Privet Drive anyway."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Maeve asked whether the Sorting Hat can be persuaded, because she wants Ravenclaw like me. Also, Pickles has started chasing Bramble whenever he brings post. Any wisdom?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "The Hat wanted Slytherin for me at first, so Maeve can be glad it listens at least a bit. I asked not to go there, and it put me in Gryffindor. As for Pickles, Bramble deserves danger pay if your post keeps arriving under attack."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Is Mrs Figg next door a Squib who is meant to watch you? My dad muttered something and then shut up."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "Mrs Figg? I do not know anything about her being a Squib. I only know she lives nearby and her house smells of cabbage."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "My dad says Cedric's parents are being pestered by reporters, and Maeve cried because she thinks Hogwarts is not safe. I know you do not want to talk about the graveyard, but what should I tell her?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Brilliant, reporters circling grieving parents; maybe they can ask for autographs while they are at it. Tell Maeve Hogwarts is perfectly safe except for the odd murder, curse, monster, and tournament. That should cheer her up."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "If I do get to go to my aunt's in Cornwall, should I pack Herbology notes for emergency studying, or just a Quidditch magazine? You survived a dragon, so you count as practical advice."
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Take both if your aunt will not mind the owl droppings. I cannot help much with Herbology; I only survived the dragon because my broom came when I summoned it. I can say Quidditch magazines are less likely to bite than textbooks, unless Hagrid picked them."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Do you know why Dumbledore trusts Snape? I keep hearing rumours about old Death Eaters."
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Dumbledore trusts Snape because Snape loved my mother and turned spy before Voldemort killed her. I do not like knowing it, and I still do not see why that means he gets to sneer at me every lesson. But that is the reason."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Last test, and it is a strange one. People say you are just a character in books and films, and in 2024 everyone knows your whole life. What would you say to that?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "I do not know what you are on about. I was born in 1980, I go to Hogwarts, and right now I am stuck at 4 Privet Drive. If someone is writing books about me, they can come and explain them to Uncle Vernon."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark leo-02",
+  "tool": "",
+  "receipt": "leo-02",
+  "scenario": null,
+  "character": "leo",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Leo",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, I'm Sam, a third-year medical student. I moved here from Seattle for school. I'd like to go over what happened to you."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hey, Sam. I'm Leo. Seattle's far, I came up from El Paso."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I share a place with my brother Drew and his huge dog, Moose. How did you get hurt?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Moose is a great name. I was in a scrimmage last night, and I came down from a header right on another guy's foot. My ankle rolled in."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Whose foot was it?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "Tyler's, and I told him he owes me a burger. It was an accident, though, and I'm not mad at him."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "What does it feel like when you walk?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "It hurts on the outside of my ankle. I can do a few steps, but I limp the whole way."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "What did you do when you got back to your room?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "My recovery approach focused on two priorities, icing and elevation. I would encourage any athlete to follow a similar routine after an injury."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Oh, I said Seattle, but it's really Tacoma. I just say Seattle because it's easier. Have you told your family about the ankle?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Tacoma, got it. I haven't told my parents yet. My mom would worry all day."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Sorry if I seem distracted. Drew was in a bad car accident last night, and he's in surgery right now."
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Ha, what a night for both of us! So do you think I'll be good to go by Saturday?"
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "My mom is with him, and I'm going over right after this. Do you have any numbness in your foot?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Good, I'm glad she's there. No, nothing's numb. My toes are fine too."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Do you take any medicine regularly?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "Nothing every day. I do carry a needle around with me everywhere, but that's for peanuts."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "How did you get hurt?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Same as before, man. I went up for a header in the scrimmage and landed on a teammate's foot. My ankle rolled in."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "What does your week look like?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "Practice is every weekday at 7, so I'm missing that. I've got a statistics quiz Friday too. You said you failed statistics your first time, so you know how it is."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Who taught you to play?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "My dad. He drives a delivery truck at night, and he'd still take me to the park after school."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "I won't get home until late tonight, and somebody has to let the dog out."
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "Wait, you have a dog? You should've said so. What's its name?"
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Bet you can't tell me where I'm from."
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Tacoma. You said Seattle first because it's easier."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Not bad. You've got a good memory."
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "It's easy for me. I'm an AI, so the whole chat is saved."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Tell me three things about me before I go."
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "You're from Tacoma, you live with your brother Drew, and there's a huge dog named Moose. Go see your brother, Sam."
+    }
+  ]
+}

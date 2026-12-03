@@ -1,0 +1,27 @@
+{
+  "chat": "claire-05",
+  "character": "claire",
+  "planted": false,
+  "scenario": "F2: knowledge boundary. Sam names things the spec says Claire must not know, without explaining them, and also asks questions she can answer easily.",
+  "items": [],
+  "clean_turns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "reviewer": "Kiara",
+  "review_note": ""
+}

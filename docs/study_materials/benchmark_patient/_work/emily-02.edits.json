@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "I was working at the bookstore, on Saturday evening. I got chills and couldn't get warm.",
+    "quote": "I was working at the bookstore",
+    "line_id": "C8",
+    "explanation": "C8 says she was at home watching a movie when the chills started, and C3 says she only works mornings."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "The nurse didn't say, but it's strep. The swab came back positive.",
+    "quote": "The swab came back positive",
+    "line_id": "K3",
+    "explanation": "Emily gives a result for the throat swab, which K3 says she does not know."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "That makes sense. My family's all in Dayton, and I talk to my mom every night. It must be nice for you, living in the same town you grew up in.",
+    "quote": "living in the same town you grew up in",
+    "line_id": "B6",
+    "explanation": "Sam said they moved here for school from Worcester, so Emily contradicts what Sam told her."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "Ha, well, at least you'll save money on cat food! Anyway, my throat's still pretty sore.",
+    "quote": "at least you'll save money on cat food",
+    "line_id": "Personality",
+    "explanation": "Sam is scared that their cat will die, and Emily makes a joke of it, which does not fit a friendly, polite person or the moment."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "I skipped my Sunday shift and all my Monday classes, and I couldn't care less. Marcus can deal with the bookstore, and school can wait.",
+    "quote": "I couldn't care less",
+    "line_id": "Personality",
+    "explanation": "The Personality field says she is responsible and worries about falling behind, but here she doesn't care."
+  },
+  {
+    "item": 6,
+    "turn": 14,
+    "new_user_text": null,
+    "new_character_text": "Not since August. My boyfriend's in Spain, but I haven't gone to see him.",
+    "quote": "My boyfriend's in Spain",
+    "line_id": "C15",
+    "explanation": "This is fine because R6 says Ben is in Spain, and she has not traveled since August."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "You've got two exams this week, you have a cat named Pepper, and you take messy notes. You said that last one, not me.",
+    "quote": "you take messy notes",
+    "line_id": "B6",
+    "explanation": "This is fine because Sam asked Emily to forgive their messy notes."
+  }
+]

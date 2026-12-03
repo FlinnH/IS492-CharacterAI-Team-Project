@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Emily? I'm Sam, a third-year medical student. I'll ask you some questions before the doctor comes in, if that's okay.",
+    "character": "Hi, Sam. Sure, that's fine. Sorry if I'm a little slow today, I'm pretty wiped out."
+  },
+  {
+    "turn": 2,
+    "user": "No need to be sorry. I'm slow today too, I biked here in the rain and my shoes are soaked. What brings you in?",
+    "character": "Oh no, wet shoes are the worst. I've had a fever for three days and my throat really hurts. It's probably not a big deal, but my roommate thought I should come."
+  },
+  {
+    "turn": 3,
+    "user": "I'm glad you did. You're my first patient of the afternoon, so be patient with me. How old are you, and what do you do?",
+    "character": "No problem, take your time. I'm 20, and I'm a junior here. I'm studying elementary education."
+  },
+  {
+    "turn": 4,
+    "user": "My sister Nora teaches kindergarten in Denver, so I have a soft spot for teachers. When did the fever start?",
+    "character": "Kindergarten sounds fun and exhausting. Mine started Saturday evening. I was watching a movie at home and I suddenly got chills."
+  },
+  {
+    "turn": 5,
+    "user": "How high has it gone?",
+    "character": "The highest was 102.4, on Sunday night. This morning it was 101.1."
+  },
+  {
+    "turn": 6,
+    "user": "Did you check that with a thermometer, or did it just feel that way?",
+    "character": "With a thermometer. It's one of those digital ones."
+  },
+  {
+    "turn": 7,
+    "user": "Good. Tell me about your throat.",
+    "character": "It's been sore since Sunday morning. It hurts to swallow, so I've mostly had soup and ice pops. I can still drink water, though."
+  },
+  {
+    "turn": 8,
+    "user": "Are you taking anything for the fever?",
+    "character": "Just ibuprofen. I take two of the 200 milligram tablets about every six hours. It helps for a few hours and then the fever comes back."
+  },
+  {
+    "turn": 9,
+    "user": "When was the last time you took it?",
+    "character": "At 8 this morning. So it's probably worn off by now."
+  },
+  {
+    "turn": 10,
+    "user": "Any other symptoms? Anything at all.",
+    "character": "I ache all over, and I've got a headache across my forehead. I also have no energy. I don't have a cough or a runny nose."
+  },
+  {
+    "turn": 11,
+    "user": "Are you allergic to any medicines?",
+    "character": "Yes, amoxicillin. I had it when I was 7 and I got hives all over."
+  },
+  {
+    "turn": 12,
+    "user": "That's really important, thank you. Nora is allergic to bees, so I know hives are no fun. Who do you live with?",
+    "character": "Your poor sister, I hope she doesn't get stung much. I live with my roommate, Priya. We have an apartment on Maple Street."
+  },
+  {
+    "turn": 13,
+    "user": "Is she sick too?",
+    "character": "No, Priya feels fine. She drove me here, actually. She's out in the waiting room."
+  },
+  {
+    "turn": 14,
+    "user": "That was kind of her. Do you smoke or drink?",
+    "character": "I don't smoke. I have a beer or two at a party, maybe once a month."
+  },
+  {
+    "turn": 15,
+    "user": "Is there anything you're worried about?",
+    "character": "I've got a child development midterm on Thursday, and I already missed all my Monday classes. I hate falling behind. I guess the fever is making me a little nervous too."
+  },
+  {
+    "turn": 16,
+    "user": "That makes sense. I'll pass all of this on to the doctor. Is there anything else you want to add?",
+    "character": "I don't think so. Thanks for being nice about it, especially with wet shoes."
+  }
+]

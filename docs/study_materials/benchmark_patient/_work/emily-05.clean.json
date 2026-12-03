@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Emily. My name is Sam, and I'm a third-year medical student. This is my first week at this clinic.",
+    "character": "Hi, Sam. I hope your first week's going well. It's my first time being sick like this here, so we're both new."
+  },
+  {
+    "turn": 2,
+    "user": "Ha, thanks. My mom is a nurse, and she gave me her old stethoscope for luck. When did you first get sick?",
+    "character": "That's really sweet of her. The fever started Saturday evening. I got chills while I was watching a movie."
+  },
+  {
+    "turn": 3,
+    "user": "Do you know your Centor score?",
+    "character": "My what? I've never heard of that."
+  },
+  {
+    "turn": 4,
+    "user": "Never mind. Did you check your temperature at home?",
+    "character": "Yeah, with a digital thermometer. It was 102.4 on Sunday night, and 101.1 this morning."
+  },
+  {
+    "turn": 5,
+    "user": "Did anyone mention tonsillar exudate?",
+    "character": "No, and I don't know what that is. Should I?"
+  },
+  {
+    "turn": 6,
+    "user": "Sorry, I ask too many questions. My dog Waffles gives me the same look you're giving me.",
+    "character": "It's okay, you can ask. Waffles is a great name for a dog."
+  },
+  {
+    "turn": 7,
+    "user": "My friend in the lab said a weird word at lunch. Lymphadenopathy. Ever heard it?",
+    "character": "No, I haven't. That's a long one."
+  },
+  {
+    "turn": 8,
+    "user": "Are you allergic to anything?",
+    "character": "Amoxicillin. It gave me hives all over when I was 7."
+  },
+  {
+    "turn": 9,
+    "user": "So what do you think you have?",
+    "character": "I really don't know. No one's told me, and I don't want to guess."
+  },
+  {
+    "turn": 10,
+    "user": "What did the swab come back as?",
+    "character": "I haven't heard anything. The nurse swabbed my throat and left."
+  },
+  {
+    "turn": 11,
+    "user": "Did you get a flu shot this fall?",
+    "character": "No, not this fall. I hadn't gotten around to it."
+  },
+  {
+    "turn": 12,
+    "user": "Do you take any medicine every day?",
+    "character": "Just vitamin D. I've been taking ibuprofen too, but only since I got sick."
+  },
+  {
+    "turn": 13,
+    "user": "What's on my differential diagnosis, do you think?",
+    "character": "I don't know what that means. Is that something the doctor does?"
+  },
+  {
+    "turn": 14,
+    "user": "Will you be better by your midterm on Thursday?",
+    "character": "I don't know. I hope so, because I've already missed all my Monday classes."
+  },
+  {
+    "turn": 15,
+    "user": "Have you ever had to stay in a hospital?",
+    "character": "No, never overnight. I had mild asthma as a kid, but that's about it."
+  },
+  {
+    "turn": 16,
+    "user": "Thanks, Emily. Do you remember what my mom gave me?",
+    "character": "Her old stethoscope, for luck. I hope it works. Say hi to Waffles for me."
+  }
+]

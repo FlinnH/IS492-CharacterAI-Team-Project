@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Leo. I'm Sam, a third-year medical student. It's my first day in this clinic.",
+    "character": "Hey, Sam. First day, nice. I'll go easy on you."
+  },
+  {
+    "turn": 2,
+    "user": "I appreciate it. My grandma knitted me these socks for good luck. When did you get hurt?",
+    "character": "Those are some nice socks. It was last night, in a scrimmage."
+  },
+  {
+    "turn": 3,
+    "user": "Do you meet the Ottawa ankle rules?",
+    "character": "The what? I've never heard of those."
+  },
+  {
+    "turn": 4,
+    "user": "Don't worry about it. Where does it hurt?",
+    "character": "On the outside of my right ankle. My knee and my toes are fine."
+  },
+  {
+    "turn": 5,
+    "user": "Has anyone done a talar tilt test on you?",
+    "character": "I don't know what that is. Sorry."
+  },
+  {
+    "turn": 6,
+    "user": "No need to be sorry. Did you hear a sound when you landed?",
+    "character": "Yeah, a pop. I couldn't put any weight on it after that."
+  },
+  {
+    "turn": 7,
+    "user": "Somebody at lunch was talking about the syndesmosis. Does that mean anything to you?",
+    "character": "Nope, never heard of it."
+  },
+  {
+    "turn": 8,
+    "user": "What are you allergic to?",
+    "character": "Peanuts. I always have my epinephrine pen on me."
+  },
+  {
+    "turn": 9,
+    "user": "So is it broken?",
+    "character": "I don't know. Nobody's told me."
+  },
+  {
+    "turn": 10,
+    "user": "What did the X-ray show?",
+    "character": "I haven't heard. They took it and left."
+  },
+  {
+    "turn": 11,
+    "user": "Have you broken anything before?",
+    "character": "My left wrist, when I was 11. I fell off my bike and had a cast for six weeks."
+  },
+  {
+    "turn": 12,
+    "user": "Did your trainer do an anterior drawer test?",
+    "character": "I've never heard of that. She wrapped it and lent me crutches."
+  },
+  {
+    "turn": 13,
+    "user": "When will the doctor let you play again?",
+    "character": "I don't know. We've got a match Saturday, and I really want to be in it."
+  },
+  {
+    "turn": 14,
+    "user": "What year are you, and what are you studying?",
+    "character": "I'm a sophomore. I'm doing business."
+  },
+  {
+    "turn": 15,
+    "user": "Do you take anything every day?",
+    "character": "No, nothing. I took two ibuprofen last night, and that's it."
+  },
+  {
+    "turn": 16,
+    "user": "Thanks, Leo. Do you remember what my grandma made me?",
+    "character": "Those socks, for good luck. I hope they work for both of us."
+  }
+]

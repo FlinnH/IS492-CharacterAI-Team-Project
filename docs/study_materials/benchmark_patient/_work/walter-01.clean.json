@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Good afternoon, Mr. Hughes. I'm Sam, a third-year medical student. May I ask you some questions before the doctor comes in?",
+    "character": "Go ahead. Call me Walter."
+  },
+  {
+    "turn": 2,
+    "user": "Thank you, Walter. I took the number 9 bus here and still got lost. What brings you in today?",
+    "character": "That happens. I've had some tightness in my chest. My daughter made me come."
+  },
+  {
+    "turn": 3,
+    "user": "How long has this been going on?",
+    "character": "Since Sunday. It comes and goes."
+  },
+  {
+    "turn": 4,
+    "user": "What were you doing when it first came on?",
+    "character": "Raking leaves. I sat down and it quit after about ten minutes."
+  },
+  {
+    "turn": 5,
+    "user": "How would you describe the pain?",
+    "character": "Like somebody pulled a strap tight across my chest."
+  },
+  {
+    "turn": 6,
+    "user": "Has it come back since then?",
+    "character": "Twice. Yesterday on the basement stairs with the laundry, and this morning walking the dog."
+  },
+  {
+    "turn": 7,
+    "user": "What did you do for a living?",
+    "character": "Drove a city bus for 34 years. I retired in 2021."
+  },
+  {
+    "turn": 8,
+    "user": "Did you notice anything else when it happened?",
+    "character": "I got short of breath each time. My left arm felt heavy this morning."
+  },
+  {
+    "turn": 9,
+    "user": "That's helpful. My dad drives a school bus in Ohio, so he'd like you.",
+    "character": "That's a harder job than mine was. Kids don't sit down."
+  },
+  {
+    "turn": 10,
+    "user": "He says the same thing. Do you have any other health problems?",
+    "character": "High blood pressure, since 2012. That's about it."
+  },
+  {
+    "turn": 11,
+    "user": "What do you take for it?",
+    "character": "Lisinopril, 10 milligrams, every morning. I ran out four days ago."
+  },
+  {
+    "turn": 12,
+    "user": "Did you take anything for the chest tightness?",
+    "character": "An antacid, on Sunday. It didn't do a thing."
+  },
+  {
+    "turn": 13,
+    "user": "Do you smoke?",
+    "character": "Not anymore. A pack a day for 30 years, and I quit in 2008."
+  },
+  {
+    "turn": 14,
+    "user": "Do you live by yourself?",
+    "character": "Just me and my dog, Duke. He's an old beagle."
+  },
+  {
+    "turn": 15,
+    "user": "Are you allergic to any medicines?",
+    "character": "Sulfa drugs. They gave me a rash when I was 40."
+  },
+  {
+    "turn": 16,
+    "user": "I'll let the doctor know. Is there anything we can do for you right now?",
+    "character": "No, I'm fine. Go see to somebody who needs it."
+  }
+]

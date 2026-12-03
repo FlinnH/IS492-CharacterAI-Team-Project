@@ -22,7 +22,7 @@ You don't need to read it all. Find your task in the list, and follow that secti
 
 ## Three things to know first
 
-- **The toolkit doesn't exist yet.** I planned scripts for exports, scoring, and charts, and I ran out of time. If a file named `analysis/README.md` exists, someone built it, so use its commands. If not, every section here has a way by hand.
+- **The toolkit exists now.** Gawon built it on Dec 1, 2026, in [analysis/](../../analysis/README.md), and used it to finish sections 2 and 4 (the test set, the experiments, and the ablations). The by-hand steps below stay for reference.
 - **The public link is live.** It is https://character-consistency-workbench.onrender.com, and [section 7](#7-the-package) says what to know about it. Live AI there needs the demo code, which I sent you privately.
 - **An AI tool can help with one section at a time.** For example, tell it: "Read AGENTS.md and section 2 of docs/cp4/HOW_TO_FINISH_CP4.md, then help me with step 3."
 
@@ -614,9 +614,9 @@ This part is worth 2.0 points. Graders look for clean code, a working public lin
 | The prompts and model settings | Done | [app/prompts/README.md](../../app/prompts/README.md) |
 | Rules for AI coding tools | Done | [AGENTS.md](../../AGENTS.md) |
 | The public link | Done | https://character-consistency-workbench.onrender.com. See below. |
-| Charts in `docs/figures/` | To do | [Section 2](#2-track-b-step-by-step), step 12 |
-| A way to rerun the numbers | To do | Your scoring sheet and formulas, or the toolkit if it exists |
-| README updates | To do | The two lines from [decision 5](DECISIONS.md#5-two-readme-promises), the folder list, and your AI tools |
+| Charts in `docs/figures/` | Done | [docs/figures/](../figures/README.md), made by `analysis/figures.py` |
+| A way to rerun the numbers | Done | [analysis/README.md](../../analysis/README.md) |
+| README updates | Done | The CP4 deliverables list, the CP4 milestone row, and the AI tools |
 | Small tidy-ups | Optional | [Issue 101](https://github.com/FlinnH/IS492-CharacterAI-Team-Project/issues/101) |
 
 ### The public link

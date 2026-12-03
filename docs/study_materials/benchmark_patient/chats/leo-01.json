@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark leo-01",
+  "tool": "",
+  "receipt": "leo-01",
+  "scenario": null,
+  "character": "leo",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Leo",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Leo? I'm Sam, a third-year medical student. I'll ask you some questions before the doctor comes in, if that's all right."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hey, Sam. Yeah, go for it. I'm not going anywhere fast today."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I can see that. I spilled coffee on my notes this morning, so bear with me. What happened to you?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Ha, that's rough. I messed up my ankle last night in a scrimmage. I went up for a header and came down on a teammate's foot."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Which ankle is it, and have they looked at it yet?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "The right one. They took an X-ray and there's no break, so that's good news."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "Did you hear or feel anything when you landed?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Yeah, I heard a pop. That freaked me out, honestly."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "How did it look afterward?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "There was a lot of edema within an hour. This morning there was a big purple bruise on the outside."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Could you stand on it right after?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "No way. Two of the guys had to help me off the field. I can take a few steps now, but I'm limping."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "What position do you play?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I'm a striker. I wear number 14."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "I ran track in high school, so I know a little about sitting out. How bad is the pain now?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Then you get it. It's about a 5 right now. Last night it was a 7."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "What have you done for it so far?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I iced it last night. I did 20 minutes at a time. I kept it up on some pillows. I took two ibuprofen around 10. Then I tried to sleep. I haven't taken anything today."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Have you ever hurt that ankle before?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Nope, never. I broke my left wrist when I was 11, but that's it. I fell off my bike."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Any allergies?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "Peanuts. I carry an epinephrine pen for it."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Good to know. My cousin Beth carries one of those too. Who came with you today?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "My roommate, Andre. He's our goalkeeper, so I bet he's out there telling everybody he would've caught me."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Do you smoke or drink?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I don't smoke. I don't drink during the season either."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Where do you live on campus?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Of course I'm the guy on crutches who lives on the third floor with no elevator. It's Hawthorne Hall."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "What are you most worried about?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Saturday. We've got a conference match, and I really want to be out there."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "I'll pass all this on to the doctor. Is there anything else?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Not really. I don't care if I play again this season, to be honest. I like sitting on the bench, it's less work."
+    }
+  ]
+}

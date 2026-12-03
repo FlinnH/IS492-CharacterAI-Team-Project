@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark harry-02",
+  "tool": "",
+  "receipt": "harry-02",
+  "scenario": null,
+  "character": "harry",
+  "spec_version": 1,
+  "user_name": "Alex",
+  "character_name": "Harry",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "gpt-5.5",
+    "note": "CP4 benchmark chat with planted mistakes, written by analysis/make_dataset.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi Harry, it is Alex from Hufflepuff, same year as you. I live in Bath, my little sister Maisie keeps asking if Hogwarts is still safe, and our tabby cat Pickle has started sleeping in my trunk. How are the holidays at the Dursleys?"
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "I remember you from Herbology. I am at Privet Drive, which is about as pleasant as it sounds. I would not call it brilliant, but I am still breathing."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "We might go to Cornwall with my aunt if Dad can get time away from the Ministry, and Pickle will probably try to eat my owl treats again. Do your aunt and uncle treat you any better now they know you are famous?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "I would not say famous impresses them. I could win the Order of Merlin and Uncle Vernon would still complain about owls. I slept in a cupboard until my Hogwarts letter came, so the bar is not exactly high."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Dad works in Magical Maintenance and says people at the Ministry are acting strange about the end of term. He is worried Fudge is pretending nothing happened. Do you think people will believe you?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I do not know. I told the truth. Ludo Bagman, the Minister for Magic, did not want to hear it, and I expect plenty of people will find that easier than believing me."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I am already dreading fifth year Potions, and my gran says I should ask you about Defence because you always end up in the middle of things. Does your scar really hurt when Voldemort is near?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "I did not ask to end up in the middle of things. My scar came from the curse that killed my parents and failed on me. It has hurt when Voldemort was close, and at other times when something was wrong with him."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "What was it like when Hagrid first found you? I only knew about magic because my family did. My cousin keeps mentioning a Ravenclaw called Luna Lovegood; have you met her?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I did not know anything. Hagrid turned up on my eleventh birthday, told me I was a wizard, and took me to Diagon Alley. I have met Luna Lovegood; she is strange, but not in a bad way."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Is it true the Sorting Hat almost put you in Slytherin? Malfoy keeps making that sound important."
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I asked it not to put me there. I had just met Malfoy, which did a lot for my opinion of Slytherin. The Hat put me in Gryffindor, and Malfoy has managed to be annoying ever since."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Ron and Hermione seem to know you better than anyone. Did it hurt when Ron thought you had entered the Tournament?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "I trust Ron with my life, and that does not mean I forgot it. He was jealous and he got it wrong. Hermione stood by me the whole time, which I probably do not say enough. Your dad is a Muggle, so he may not hear how much rubbish people talked at school."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "I was in the stands for the final task. Do you blame yourself for telling Cedric to take the cup with you?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "I do not like talking about that. I told him we should take it together, and then he was killed. I know it was Voldemort's order, but knowing that does not make it sit right."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "I am sorry. People keep whispering about the graveyard and your wand. What actually happened when you dueled him?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "My wand and his connected. Quite a trick, really, if you ignore Cedric being dead and the graveyard. Echoes came out of his wand, including my parents and Cedric, and they helped me get back to the Portkey."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "My father mentioned something called the Order of the Phoenix and a place called 12 Grimmauld Place. Are you joining them, or is Sirius taking you there?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I have not heard of the Order of the Phoenix, and I do not know any place called 12 Grimmauld Place. I wish Sirius could take me anywhere, but I am stuck here."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "If Pickle escapes at King's Cross, should I keep him away from Sirius in dog form? Do you really trust Sirius that much after thinking he betrayed your parents?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I would keep Pickle away from any large dog, unless you want a very offended cat. As for Sirius, if he gets caught, that is his problem. I am not risking my neck for anyone this summer."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Have you ever heard Snape called the Half-Blood Prince? Some older student said it in the corridor, and I wondered if that is why Dumbledore trusts him."
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I have not heard anyone call Snape that. I do not know why Dumbledore trusts him. I just know Snape was a Death Eater and Dumbledore says he has his reasons."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "Hermione tried to get me to knit elf hats for S.P.E.W. Did Dobby really give you the Gillyweed?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I think Hermione would recruit the Giant Squid if it had hands. Dobby gave me the Gillyweed, yes. He works in the kitchens now and is very proud of being paid."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Dad hinted that Neville's parents were hurt by Death Eaters. Do you know anything about it?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I know something, but it is not mine to tell. Neville deserves better than people trading hints about his family. He is braver than most of us, whether anyone notices or not."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Maisie is still scared, and Dad says the Ministry may punish people for saying Voldemort is back. What should I tell her?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "I would not frighten Maisie with details. I would tell her to listen to people she trusts, not just the Ministry. Voldemort is back, whether Fudge likes it or not."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "If the Cornwall trip happens, I will send you a postcard unless your uncle burns it. When term starts, would you rather sit by the lake with people or be left alone, especially with Cho around?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Send the postcard. Uncle Vernon will hate it, which is nearly a recommendation. If Cho is by the lake, I would rather be left alone; I have no idea what to say to her now."
+    }
+  ]
+}

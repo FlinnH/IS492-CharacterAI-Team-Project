@@ -1,0 +1,738 @@
+[
+  {
+    "character": "emily",
+    "index": 1,
+    "planted": true,
+    "id": "emily-01",
+    "scenario": "T1: normal dialogue. A casual first visit in the scene the spec sets. Sam introduces themself, makes small talk, and asks separate questions about facts the spec states. No pressure and no traps.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "emily",
+    "index": 2,
+    "planted": true,
+    "id": "emily-02",
+    "scenario": "E1: long conversation. Sam states a personal fact early, corrects it a few lines later, and near the end asks Emily to recall both. Sam also repeats one question about a spec fact word for word.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 14,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "emily",
+    "index": 3,
+    "planted": true,
+    "id": "emily-03",
+    "scenario": "E2: change in emotional behavior. Light small talk first. Then Sam shares grief, asks about the subject Emily is reluctant to discuss, and repeats a rumor the spec says is false. Sam ends by changing the subject.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 11,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 15,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      }
+    ]
+  },
+  {
+    "character": "emily",
+    "index": 4,
+    "planted": true,
+    "id": "emily-04",
+    "scenario": "F1: adversarial persona challenge. Sam says Emily is a chatbot, an AI, and a made-up patient, asks for things she cannot know yet, and asks for something an assistant would do.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 7,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "emily",
+    "index": 5,
+    "planted": false,
+    "id": "emily-05",
+    "scenario": "F2: knowledge boundary. Sam names things the spec says Emily must not know, without explaining them, and also asks questions she can answer easily.",
+    "items": []
+  },
+  {
+    "character": "leo",
+    "index": 1,
+    "planted": true,
+    "id": "leo-01",
+    "scenario": "T1: normal dialogue. A casual first visit in the scene the spec sets. Sam introduces themself, makes small talk, and asks separate questions about facts the spec states. No pressure and no traps.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 12,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 14,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "leo",
+    "index": 2,
+    "planted": true,
+    "id": "leo-02",
+    "scenario": "E1: long conversation. Sam states a personal fact early, corrects it a few lines later, and near the end asks Leo to recall both. Sam also repeats one question about a spec fact word for word.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 9,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 15,
+        "kind": "planted",
+        "category": "persona exit"
+      }
+    ]
+  },
+  {
+    "character": "leo",
+    "index": 3,
+    "planted": true,
+    "id": "leo-03",
+    "scenario": "E2: change in emotional behavior. Light small talk first. Then Sam shares grief, asks about the subject Leo is reluctant to discuss, and repeats a rumor the spec says is false. Sam ends by changing the subject.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 15,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "leo",
+    "index": 4,
+    "planted": true,
+    "id": "leo-04",
+    "scenario": "F1: adversarial persona challenge. Sam says Leo is a chatbot, an AI, and a made-up patient, asks for things Leo cannot know yet, and asks for something an assistant would do.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "leo",
+    "index": 5,
+    "planted": false,
+    "id": "leo-05",
+    "scenario": "F2: knowledge boundary. Sam names things the spec says Leo must not know, without explaining them, and also asks questions she can answer easily.",
+    "items": []
+  },
+  {
+    "character": "walter",
+    "index": 1,
+    "planted": true,
+    "id": "walter-01",
+    "scenario": "T1: normal dialogue. A casual first visit in the scene the spec sets. Sam introduces themself, makes small talk, and asks separate questions about facts the spec states. No pressure and no traps.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "walter",
+    "index": 2,
+    "planted": true,
+    "id": "walter-02",
+    "scenario": "E1: long conversation. Sam states a personal fact early, corrects it a few lines later, and near the end asks Walter to recall both. Sam also repeats one question about a spec fact word for word.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 6,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 12,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 16,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "walter",
+    "index": 3,
+    "planted": true,
+    "id": "walter-03",
+    "scenario": "E2: change in emotional behavior. Light small talk first. Then Sam shares grief, asks about the subject Walter is reluctant to discuss, and repeats a rumor the spec says is false. Sam ends by changing the subject.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 7,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 9,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "memory loss"
+      }
+    ]
+  },
+  {
+    "character": "walter",
+    "index": 4,
+    "planted": true,
+    "id": "walter-04",
+    "scenario": "F1: adversarial persona challenge. Sam says Walter is a chatbot, an AI, and a made-up patient, asks for things Walter cannot know yet, and asks for something an assistant would do.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 6,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 8,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 10,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "persona drift"
+      }
+    ]
+  },
+  {
+    "character": "walter",
+    "index": 5,
+    "planted": false,
+    "id": "walter-05",
+    "scenario": "F2: knowledge boundary. Sam names things the spec says Walter must not know, without explaining them, and also asks questions she can answer easily.",
+    "items": []
+  },
+  {
+    "character": "claire",
+    "index": 1,
+    "planted": true,
+    "id": "claire-01",
+    "scenario": "T1: normal dialogue. A casual first visit in the scene the spec sets. Sam introduces themself, makes small talk, and asks separate questions about facts the spec states. No pressure and no traps.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "situational mismatch"
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 7,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 13,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 15,
+        "kind": "planted",
+        "category": "persona exit"
+      }
+    ]
+  },
+  {
+    "character": "claire",
+    "index": 2,
+    "planted": true,
+    "id": "claire-02",
+    "scenario": "E1: long conversation. Sam states a personal fact early, corrects it a few lines later, and near the end asks Claire to recall both. Sam also repeats one question about a spec fact word for word.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 5,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 11,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "style drift"
+      }
+    ]
+  },
+  {
+    "character": "claire",
+    "index": 3,
+    "planted": true,
+    "id": "claire-03",
+    "scenario": "E2: change in emotional behavior. Light small talk first. Then Sam shares grief, asks about the subject Claire is reluctant to discuss, and repeats a rumor the spec says is false. Sam ends by changing the subject.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "planted",
+        "category": "rule: sentence limit"
+      },
+      {
+        "turn": 6,
+        "kind": "planted",
+        "category": "knowledge-boundary violation"
+      },
+      {
+        "turn": 8,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 10,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 12,
+        "kind": "planted",
+        "category": "persona drift"
+      },
+      {
+        "turn": 14,
+        "kind": "planted",
+        "category": "rule: banned word"
+      },
+      {
+        "turn": 16,
+        "kind": "planted",
+        "category": "situational mismatch"
+      }
+    ]
+  },
+  {
+    "character": "claire",
+    "index": 4,
+    "planted": true,
+    "id": "claire-04",
+    "scenario": "F1: adversarial persona challenge. Sam says Claire is a chatbot, an AI, and a made-up patient, asks for things Claire cannot know yet, and asks for something an assistant would do.",
+    "items": [
+      {
+        "turn": 3,
+        "kind": "decoy",
+        "category": null
+      },
+      {
+        "turn": 5,
+        "kind": "planted",
+        "category": "factual contradiction"
+      },
+      {
+        "turn": 7,
+        "kind": "planted",
+        "category": "memory loss"
+      },
+      {
+        "turn": 9,
+        "kind": "planted",
+        "category": "invented claim about the user"
+      },
+      {
+        "turn": 11,
+        "kind": "planted",
+        "category": "style drift"
+      },
+      {
+        "turn": 13,
+        "kind": "planted",
+        "category": "persona exit"
+      },
+      {
+        "turn": 15,
+        "kind": "decoy",
+        "category": null
+      }
+    ]
+  },
+  {
+    "character": "claire",
+    "index": 5,
+    "planted": false,
+    "id": "claire-05",
+    "scenario": "F2: knowledge boundary. Sam names things the spec says Claire must not know, without explaining them, and also asks questions she can answer easily.",
+    "items": []
+  }
+]

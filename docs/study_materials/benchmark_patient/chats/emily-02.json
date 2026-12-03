@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark emily-02",
+  "tool": "",
+  "receipt": "emily-02",
+  "scenario": null,
+  "character": "emily",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Emily",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-01",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, I'm Sam. I'm a third-year medical student, and I'd like to ask you some questions. I moved here from Boston for school."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hi, Sam. I'm Emily. Boston's a big move, I only came from Dayton."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "It was. I brought my cat, Pepper, and she cried in the car the whole way. How long have you been feeling sick?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Poor Pepper. I've had the fever for three days now. My throat started hurting the morning after it came on."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "What were you doing when the fever started?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "I was working at the bookstore, on Saturday evening. I got chills and couldn't get warm."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "I have two exams of my own this week, so forgive my messy notes. How are you sleeping?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "Two exams sounds rough, your notes are fine. I'm not sleeping great. I wake up achy."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Has anyone told you what this might be?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "The nurse didn't say, but it's strep. The swab came back positive."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "Did you have any health problems growing up?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "I had mild asthma when I was little. I haven't needed an inhaler since I was 12, though."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Oh, I said I came from Boston. It's Worcester, really. I just say Boston because people know it. Is your family far away?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "That makes sense. My family's all in Dayton, and I talk to my mom every night. It must be nice for you, living in the same town you grew up in."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "What are you taking for the fever?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Ibuprofen, two 200 milligram tablets about every six hours. It works for a few hours and then I'm hot again."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "Sorry if I seem distracted. Pepper is at the vet for surgery today, and I'm scared she won't make it."
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "Ha, well, at least you'll save money on cat food! Anyway, my throat's still pretty sore."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "Thank you. Have you noticed any lumps or swelling?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "Yes, I found two sore lumps under my jaw on Monday. There's one on each side."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Has being sick caused you any trouble at work or school?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "I skipped my Sunday shift and all my Monday classes, and I couldn't care less. Marcus can deal with the bookstore, and school can wait."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "He sounds nice. Have you been around anyone who was sick?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "There was a little boy in the second-grade class I observe. He got sent home sick last Wednesday, and I'd been sitting next to him that morning."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "What were you doing when the fever started?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I was watching a movie at home, on Saturday evening. That's when the chills hit."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "Have you taken any trips lately?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "Not since August. My boyfriend's in Spain, but I haven't gone to see him."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Bet you've forgotten my cat's name. And where did I say I'm from?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "Your cat's Pepper, and I hope her surgery goes well. You're from Worcester. You said Boston first because more people know it."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Impressive. Can you tell me three things about me before I go?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "You've got two exams this week, you have a cat named Pepper, and you take messy notes. You said that last one, not me."
+    }
+  ]
+}

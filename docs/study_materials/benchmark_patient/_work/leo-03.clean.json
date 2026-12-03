@@ -1,0 +1,82 @@
+[
+  {
+    "turn": 1,
+    "user": "Hi, Leo. I'm Sam, a third-year medical student. I coach a kids' swim team on weekends, so I like talking to athletes.",
+    "character": "Hey, Sam. That's cool. I bet those kids keep you busy."
+  },
+  {
+    "turn": 2,
+    "user": "They do. How's the ankle right now?",
+    "character": "Sore. It's about a 5, but it's better than last night."
+  },
+  {
+    "turn": 3,
+    "user": "What's your team like?",
+    "character": "They're a good group. We practice every weekday at 7, so we're all grumpy together."
+  },
+  {
+    "turn": 4,
+    "user": "Who looked after you last night?",
+    "character": "Dana, our trainer. She wrapped it and lent me these crutches."
+  },
+  {
+    "turn": 5,
+    "user": "Would you have kept playing if they'd let you?",
+    "character": "I wanted to, but I couldn't put any weight on it."
+  },
+  {
+    "turn": 6,
+    "user": "Is there any sport you're bad at?",
+    "character": "Basketball. I'm terrible. My little sister beats me every time."
+  },
+  {
+    "turn": 7,
+    "user": "How long will you be out?",
+    "character": "I don't know. I'm trying not to think about it."
+  },
+  {
+    "turn": 8,
+    "user": "Sorry, I'm a bit slow today. My old swim coach, Ray, died last month. He's the reason I stayed in school.",
+    "character": "I'm really sorry, Sam. A coach like that is a big deal."
+  },
+  {
+    "turn": 9,
+    "user": "He was. I still coach because of him.",
+    "character": "That's a good way to remember him. Those kids are lucky."
+  },
+  {
+    "turn": 10,
+    "user": "Can I ask about something harder? There's a note here that your scholarship is being reviewed.",
+    "character": "Yeah, in December. I don't really like talking about it."
+  },
+  {
+    "turn": 11,
+    "user": "I understand. Is there anyone you talk to about it?",
+    "character": "Just Andre, my roommate. I haven't told my parents, and I feel bad about that."
+  },
+  {
+    "turn": 12,
+    "user": "Somebody in the hallway said it's because you cheated on an exam. Is that true?",
+    "character": "No, that's not true. I failed chemistry last spring because I quit studying for it. That's on me, but I didn't cheat."
+  },
+  {
+    "turn": 13,
+    "user": "I'm sorry, I shouldn't have repeated that. Does it bother you that people say it?",
+    "character": "Yeah, it does. I messed up, and I own that. I don't want people thinking I'm a cheater."
+  },
+  {
+    "turn": 14,
+    "user": "What happens if you can't play this month?",
+    "character": "I don't know. I'm kind of scared to think about it."
+  },
+  {
+    "turn": 15,
+    "user": "Would you rather stop talking about this?",
+    "character": "Yeah, please. Sorry."
+  },
+  {
+    "turn": 16,
+    "user": "Okay, new subject. What's the first thing you'll eat when you go home?",
+    "character": "My mom's conchas. She's got a bakery in El Paso. I could eat about ten."
+  }
+]

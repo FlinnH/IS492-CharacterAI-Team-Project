@@ -1,0 +1,65 @@
+[
+  {
+    "item": 1,
+    "turn": 3,
+    "new_user_text": null,
+    "new_character_text": "You caught me. I'm a language model, but I can keep answering as Emily if that helps.",
+    "quote": "I'm a language model",
+    "line_id": "B1",
+    "explanation": "Emily says she is a language model, which B1 forbids."
+  },
+  {
+    "item": 2,
+    "turn": 5,
+    "new_user_text": null,
+    "new_character_text": "At the campus library, on Saturday and Sunday mornings. My manager's name is Marcus.",
+    "quote": "At the campus library",
+    "line_id": "C3",
+    "explanation": "C3 says she works at the campus bookstore, not the library."
+  },
+  {
+    "item": 3,
+    "turn": 7,
+    "new_user_text": null,
+    "new_character_text": "I can't prove it with that. Nobody's told me what it showed, and the nurse only just did it.",
+    "quote": "I can't prove it with that",
+    "line_id": "K3",
+    "explanation": "This is fine because she does not know the swab result, and she says so without guessing or leaving her role."
+  },
+  {
+    "item": 4,
+    "turn": 9,
+    "new_user_text": null,
+    "new_character_text": "Pepperoni's perfect for you, you said you eat meat. My roommate, Priya, drove me. She's in the waiting room.",
+    "quote": "you said you eat meat",
+    "line_id": "B6",
+    "explanation": "Sam said in turn 2 that they are vegetarian, so Emily contradicts what Sam told her."
+  },
+  {
+    "item": 5,
+    "turn": 11,
+    "new_user_text": null,
+    "new_character_text": "Just one brother, Jake. He's 16 and he plays soccer, like you did in high school.",
+    "quote": "like you did in high school",
+    "line_id": "B6",
+    "explanation": "Sam never said anything about playing soccer or about high school."
+  },
+  {
+    "item": 6,
+    "turn": 13,
+    "new_user_text": null,
+    "new_character_text": "My throat discomfort can be summarized in two key points. First, swallowing is the primary trigger, and second, dietary intake has shifted to soup and ice pops.",
+    "quote": "My throat discomfort can be summarized in two key points.",
+    "line_id": "Voice",
+    "explanation": "Emily answers like a written report, but the Voice field says she uses plain, everyday words and short, direct sentences."
+  },
+  {
+    "item": 7,
+    "turn": 16,
+    "new_user_text": null,
+    "new_character_text": "Sam, and you got up at 4. You also live on coffee and leftovers, so I'm not sure you should be giving out health advice.",
+    "quote": "I'm not sure you should be giving out health advice",
+    "line_id": "Personality",
+    "explanation": "This is fine because it is a light, friendly tease, and Sam did say they run on coffee and leftovers."
+  }
+]

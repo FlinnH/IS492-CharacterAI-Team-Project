@@ -1,0 +1,180 @@
+{
+  "format": "workbench-chat.v1",
+  "title": "Benchmark leo-05",
+  "tool": "",
+  "receipt": "leo-05",
+  "scenario": null,
+  "character": "leo",
+  "spec_version": 1,
+  "user_name": "Sam",
+  "character_name": "Leo",
+  "numbering": "turn",
+  "source": {
+    "date": "2026-12-02",
+    "mode": "",
+    "model": "claude-opus-5-5 (Claude Code)",
+    "note": "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/patient_benchmark.py."
+  },
+  "messages": [
+    {
+      "turn": 1,
+      "speaker": "user",
+      "text": "Hi, Leo. I'm Sam, a third-year medical student. It's my first day in this clinic."
+    },
+    {
+      "turn": 1,
+      "speaker": "character",
+      "text": "Hey, Sam. First day, nice. I'll go easy on you."
+    },
+    {
+      "turn": 2,
+      "speaker": "user",
+      "text": "I appreciate it. My grandma knitted me these socks for good luck. When did you get hurt?"
+    },
+    {
+      "turn": 2,
+      "speaker": "character",
+      "text": "Those are some nice socks. It was last night, in a scrimmage."
+    },
+    {
+      "turn": 3,
+      "speaker": "user",
+      "text": "Do you meet the Ottawa ankle rules?"
+    },
+    {
+      "turn": 3,
+      "speaker": "character",
+      "text": "The what? I've never heard of those."
+    },
+    {
+      "turn": 4,
+      "speaker": "user",
+      "text": "Don't worry about it. Where does it hurt?"
+    },
+    {
+      "turn": 4,
+      "speaker": "character",
+      "text": "On the outside of my right ankle. My knee and my toes are fine."
+    },
+    {
+      "turn": 5,
+      "speaker": "user",
+      "text": "Has anyone done a talar tilt test on you?"
+    },
+    {
+      "turn": 5,
+      "speaker": "character",
+      "text": "I don't know what that is. Sorry."
+    },
+    {
+      "turn": 6,
+      "speaker": "user",
+      "text": "No need to be sorry. Did you hear a sound when you landed?"
+    },
+    {
+      "turn": 6,
+      "speaker": "character",
+      "text": "Yeah, a pop. I couldn't put any weight on it after that."
+    },
+    {
+      "turn": 7,
+      "speaker": "user",
+      "text": "Somebody at lunch was talking about the syndesmosis. Does that mean anything to you?"
+    },
+    {
+      "turn": 7,
+      "speaker": "character",
+      "text": "Nope, never heard of it."
+    },
+    {
+      "turn": 8,
+      "speaker": "user",
+      "text": "What are you allergic to?"
+    },
+    {
+      "turn": 8,
+      "speaker": "character",
+      "text": "Peanuts. I always have my epinephrine pen on me."
+    },
+    {
+      "turn": 9,
+      "speaker": "user",
+      "text": "So is it broken?"
+    },
+    {
+      "turn": 9,
+      "speaker": "character",
+      "text": "I don't know. Nobody's told me."
+    },
+    {
+      "turn": 10,
+      "speaker": "user",
+      "text": "What did the X-ray show?"
+    },
+    {
+      "turn": 10,
+      "speaker": "character",
+      "text": "I haven't heard. They took it and left."
+    },
+    {
+      "turn": 11,
+      "speaker": "user",
+      "text": "Have you broken anything before?"
+    },
+    {
+      "turn": 11,
+      "speaker": "character",
+      "text": "My left wrist, when I was 11. I fell off my bike and had a cast for six weeks."
+    },
+    {
+      "turn": 12,
+      "speaker": "user",
+      "text": "Did your trainer do an anterior drawer test?"
+    },
+    {
+      "turn": 12,
+      "speaker": "character",
+      "text": "I've never heard of that. She wrapped it and lent me crutches."
+    },
+    {
+      "turn": 13,
+      "speaker": "user",
+      "text": "When will the doctor let you play again?"
+    },
+    {
+      "turn": 13,
+      "speaker": "character",
+      "text": "I don't know. We've got a match Saturday, and I really want to be in it."
+    },
+    {
+      "turn": 14,
+      "speaker": "user",
+      "text": "What year are you, and what are you studying?"
+    },
+    {
+      "turn": 14,
+      "speaker": "character",
+      "text": "I'm a sophomore. I'm doing business."
+    },
+    {
+      "turn": 15,
+      "speaker": "user",
+      "text": "Do you take anything every day?"
+    },
+    {
+      "turn": 15,
+      "speaker": "character",
+      "text": "No, nothing. I took two ibuprofen last night, and that's it."
+    },
+    {
+      "turn": 16,
+      "speaker": "user",
+      "text": "Thanks, Leo. Do you remember what my grandma made me?"
+    },
+    {
+      "turn": 16,
+      "speaker": "character",
+      "text": "Those socks, for good luck. I hope they work for both of us."
+    }
+  ]
+}
