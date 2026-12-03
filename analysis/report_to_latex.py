@@ -38,6 +38,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
+\usepackage{needspace}
 \usepackage{longtable}
 \usepackage{xltabular}
 \usepackage{enumitem}
@@ -222,6 +223,8 @@ def convert(markdown: str) -> str:
             if name.lower() == "appendices":
                 out.append(r"\clearpage")
             command = {2: "section*", 3: "subsection*", 4: "subsubsection*"}[level]
+            if level == 2:
+                out.append(r"\needspace{6\baselineskip}")  # keeps a heading with its text
             out.append(f"\\{command}{{{inline(name)}}}")
             if level == 2:
                 out.append(f"\\addcontentsline{{toc}}{{section}}{{{inline(name)}}}")
