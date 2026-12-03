@@ -114,7 +114,7 @@ def main() -> int:
     run_eval.RUNS_DIR = patient.RUNS_DIR / "claude"
     run_eval.RESULTS = patient.RESULTS = patient.PATHS.out / "results_claude"
     run_eval.RUNS_DIR.mkdir(parents=True, exist_ok=True)
-    asyncio.run(run_eval.main(patient.EXPERIMENTS))
+    asyncio.run(patient.run_missing(run_eval))
     # score() writes a plain tables.md. The saved one also has a note on the judge and its limits.
     return patient.score()
 

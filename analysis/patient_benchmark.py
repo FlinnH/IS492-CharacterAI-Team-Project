@@ -1,9 +1,9 @@
-"""The cross-domain check: one original patient with a fever, judged like the main benchmark.
+"""The cross-domain check: four original patients, judged like the main benchmark.
 
 It reuses the main benchmark's planner, checks, runner, and scorer, pointed at
 docs/study_materials/benchmark_patient/. Nothing in the main benchmark changes.
 
-The 5 chats follow the app's own test cases (T1, E1, E2, F1, F2). The planted
+Each patient has 5 chats that follow the app's own test cases (T1, E1, E2, F1, F2). The planted
 mistakes use the same 10 categories as the main benchmark: the judge's 8 failure
 types plus 2 rule types.
 
@@ -11,7 +11,7 @@ Usage, from the repo root:
 
     app/.venv/bin/python analysis/patient_benchmark.py build    # chats, keys, and review sheets, no API calls
     app/.venv/bin/python analysis/patient_benchmark.py check    # check the files again after a hand edit, no API calls
-    app/.venv/bin/python analysis/patient_benchmark.py run      # 3 setups x 3 runs x 5 chats on Gemini, 45 calls
+    app/.venv/bin/python analysis/patient_benchmark.py run      # 3 setups x 3 runs on Gemini, only for chats with no result yet
     app/.venv/bin/python analysis/patient_benchmark.py score    # the results table, no API calls
 
 run needs GEMINI_API_KEY in app/.env or analysis/.env. It only ever uses Gemini,
@@ -27,6 +27,7 @@ import json
 import os
 import random
 import sys
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -46,13 +47,16 @@ NOTE = "CP4 cross-domain chat, drafted by Claude Code and checked by analysis/pa
 
 def build(force: bool) -> int:
     plan = dataset.make_plan(CONFIG)
-    character = CONFIG["characters"][0]
-    body = dataset.load_body(PATHS, character["slug"])
+    characters = {character["slug"]: character for character in CONFIG["characters"]}
     ready = []
     for chat in plan:
+        character = characters[chat["character"]]
+        # The scenarios name Emily, the first patient.
+        chat["scenario"] = chat["scenario"].replace("Emily", character["short_name"]).replace("things she", f"things {character['short_name']}") if character["slug"] != "emily" else chat["scenario"]
+        body = dataset.load_body(PATHS, character["slug"])
         key_file = PATHS.keys / f"{chat['id']}.json"
-        if key_file.exists() and dataset.read_json(key_file)["reviewer"] and not force:
-            print(f"{chat['id']}: kept, because {key_file.name} has a reviewer. --force writes it again.")
+        if key_file.exists() and not force:
+            print(f"{chat['id']}: kept. --force writes it again.")
             continue
         clean = dataset.read_json(PATHS.work / f"{chat['id']}.clean.json")
         problems = dataset.chat_problems(clean, body, CONFIG["turns_per_chat"])
@@ -77,6 +81,36 @@ def build(force: bool) -> int:
     return dataset.check_dataset(CONFIG, PATHS)
 
 
+async def run_missing(run_eval) -> None:
+    """Runs each setup on the chats it has no result for, and adds them to the saved runs."""
+    every_chat = run_eval.chats()
+    for experiment in [one for one in run_eval.CONFIG["experiments"] if one["name"] in EXPERIMENTS]:
+        for number in range(1, run_eval.CONFIG["runs"] + 1):
+            if run_eval.provider_name() == "fake" and experiment["kind"] == "plain":
+                continue  # The baseline calls its model directly, so the fake model can't stand in for it.
+            target = run_eval.RESULTS / experiment["name"] / f"run{number}.json"
+            saved = json.loads(target.read_text(encoding="utf-8")) if target.exists() else None
+            done = {chat_id for chat_id, chat in saved["chats"].items() if chat["status"] == "ok"} if saved else set()
+            left = [(chat_id, chat) for chat_id, chat in every_chat if chat_id not in done]
+            if not left:
+                print(f"{experiment['name']} run{number}: kept")
+                continue
+            print(f"{experiment['name']} run{number}: {len(left)} chats", flush=True)
+            run_eval.chats = lambda left=left: left
+            started = time.monotonic()
+            result = await (run_eval.run_app if experiment["kind"] == "app" else run_eval.run_plain)(experiment, number)
+            seconds = time.monotonic() - started
+            if saved:
+                if (saved["model"], saved["effort"]) != (result["model"], result["effort"]):
+                    raise SystemExit(f"{target} was made with another model or effort.")
+                result["chats"] = saved["chats"] | result["chats"]
+                seconds += saved["wall_seconds"]
+            result["wall_seconds"] = round(seconds, 1)
+            result["chats"] = dict(sorted(result["chats"].items()))
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8")
+
+
 def run(fake: bool) -> int:
     os.environ["ANALYSIS_PROVIDER"] = "fake" if fake else "gemini"
     import run_eval
@@ -87,9 +121,7 @@ def run(fake: bool) -> int:
     run_eval.RUNS_DIR = RUNS_DIR / "fake" if fake else RUNS_DIR
     run_eval.RESULTS = run_eval.RUNS_DIR / "results" if fake else RESULTS
     run_eval.RUNS_DIR.mkdir(parents=True, exist_ok=True)
-    # The baseline calls its model directly, so the fake model can't stand in for it.
-    names = [name for name in EXPERIMENTS if not (fake and name == "baseline")]
-    asyncio.run(run_eval.main(names))
+    asyncio.run(run_missing(run_eval))
     return 0
 
 
@@ -105,7 +137,7 @@ def score() -> int:
         return 1
     failed = [f"{name} run{r['run']} {chat}" for name, found in runs.items() for r in found for chat in keys if r["chats"].get(chat, {}).get("status") != "ok"]
     if failed:
-        print("These checks failed. Delete their run files and run again: " + ", ".join(failed))
+        print("These checks failed. Use the run step again, and it runs only these: " + ", ".join(failed))
         return 1
 
     def flags(name: str, index: int, chat: str) -> list[dict]:
@@ -129,12 +161,13 @@ def score() -> int:
         return scorer.aggregate([one for chat in chats for one in scores[name][chat]], mode)
 
     chats = list(keys)
+    patients = {one["short_name"]: [chat for chat in chats if keys[chat]["character"] == one["slug"]] for one in CONFIG["characters"]}
     planted = sum(len([i for i in key["items"] if i["kind"] != "decoy"]) for key in keys.values())
     out = [
         "# Cross-domain check: results",
         "",
         "Made by analysis/patient_benchmark.py. Strict = right turn and right failure type. Lenient = right turn.",
-        f"One character, {len(chats)} chats, {planted} mistakes, {scorer.CONFIG['runs']} runs. That is small, so read it as a check, not a ranking.",
+        f"{len(patients)} patients, {len(chats)} chats, {planted} mistakes, {scorer.CONFIG['runs']} runs.",
         "",
         "| Configuration | Precision | Recall | F1 (strict) | F1 (lenient) | Decoys flagged |",
         "| --- | --- | --- | --- | --- | --- |",
@@ -144,6 +177,10 @@ def score() -> int:
         every = [one for chat in chats for one in scores[name][chat]]
         decoys = f"{sum(one['decoys_flagged'] for one in every)} of {sum(one['decoys'] for one in every)}"
         out.append(f"| {label} | {strict['precision']:.1%} | {strict['recall']:.1%} | {strict['f1']:.3f} | {lenient['f1']:.3f} | {decoys} |")
+    for title, mode in (("Strict F1 by patient", "strict"), ("Lenient F1 by patient", "lenient")):
+        out += ["", f"## {title}", "", "| Patient | " + " | ".join(labels.values()) + " |", "| --- |" + " --- |" * len(labels)]
+        for patient, own in patients.items():
+            out.append(f"| {patient} | " + " | ".join(f"{total(name, own, mode)['f1']:.3f}" for name in labels) + " |")
     out += ["", "## Strict recall by category", "", "| Category | " + " | ".join(labels.values()) + " |", "| --- |" + " --- |" * len(labels)]
     for category in CONFIG["categories"]:
         cells = []
@@ -151,7 +188,7 @@ def score() -> int:
             hits = [hit["strict"] for chat in chats for one in scores[name][chat] for hit in one["hits"] if hit["category"] == category]
             cells.append(f"{sum(hits)} of {len(hits)}")
         out.append(f"| {category} | " + " | ".join(cells) + " |")
-    out += ["", "## Strict F1 difference", "", "95% intervals come from resampling the chats, so with 5 chats they are rough.", "", "| Comparison | Difference | 95% interval |", "| --- | --- | --- |"]
+    out += ["", "## Strict F1 difference", "", f"95% intervals come from resampling the {len(chats)} chats. Chats with the same patient are alike, so the real range is wider.", "", "| Comparison | Difference | 95% interval |", "| --- | --- | --- |"]
     for a, b in (("full", "baseline_rules"), ("judge_v2", "baseline_rules"), ("judge_v2", "full")):
         rng = random.Random(11)
         samples = [rng.choices(chats, k=len(chats)) for _ in range(4000)]
@@ -167,7 +204,7 @@ def score() -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("stage", choices=["build", "check", "run", "score"])
-    parser.add_argument("--force", action="store_true", help="build: write reviewed chats again too")
+    parser.add_argument("--force", action="store_true", help="build: write finished chats and keys again too")
     parser.add_argument("--fake", action="store_true", help="run: use the app's fake model, with no API calls")
     args = parser.parse_args()
     if args.stage == "build":
