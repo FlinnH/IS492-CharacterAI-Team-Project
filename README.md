@@ -10,16 +10,17 @@
 
 **Stack:** Python 3.11 or newer, FastAPI, Uvicorn, and SQLite. The app calls Gemini 3.1 and 3.5 Flash-Lite through the OpenAI Python library, and its screens are the CP2 prototype's plain HTML, CSS, and JavaScript. To run it, see [How to run the app](#how-to-run-the-app).
 
-**CP4 in progress:** the team's start page is [docs/cp4/TEAM_START_HERE.md](docs/cp4/TEAM_START_HERE.md).
+**CP4:** the [final report](docs/FINAL_REPORT.md), the [slides](slides/cp4/), and the [deliverables](#cp4-deliverables) below. The team's working page is [docs/cp4/TEAM_START_HERE.md](docs/cp4/TEAM_START_HERE.md).
 
 ## CP4 deliverables
 
 ```
 ├── /docs/
-│   ├── FINAL_REPORT.md         # The final report (also FINAL_REPORT.pdf, built from report/FINAL_REPORT.tex)
-│   ├── /study_materials/       # The Track B benchmark: specs, 15 test chats, answer keys, results
+│   ├── FINAL_REPORT.md         # The final report (also FINAL_REPORT.pdf, built from report/FINAL_REPORT.tex in the ACL paper style)
+│   ├── /study_materials/       # The Track B benchmark: specs, 35 test chats in 2 domains, answer keys, results
 │   └── /figures/               # Charts: F1 by configuration, recall by category, latency, cost, consistency
 ├── /app/                       # The workbench: clean, deployable, open-source code
+├── /slides/cp4/                # The CP4 talk: 8 slides and 2 backup slides
 ├── /analysis/                  # Scripts that build the test set, run the experiments, score them, and draw the charts
 └── (Live Deployed URL)         # https://character-consistency-workbench.onrender.com
 ```
@@ -27,20 +28,29 @@
 | Deliverable | Where |
 | --- | --- |
 | Final report | [docs/FINAL_REPORT.md](docs/FINAL_REPORT.md), and as a PDF: [docs/FINAL_REPORT.pdf](docs/FINAL_REPORT.pdf) (LaTeX source: [docs/report/FINAL_REPORT.tex](docs/report/FINAL_REPORT.tex)) |
-| Benchmark test set and results | [docs/study_materials/benchmark/](docs/study_materials/README.md) |
+| Benchmark test set and results: novels | [docs/study_materials/benchmark/](docs/study_materials/README.md) |
+| Benchmark test set and results: medical interviews | [docs/study_materials/benchmark_patient/](docs/study_materials/benchmark_patient/README.md) |
+| Slides | [slides/cp4/](slides/cp4/) |
 | Figures | [docs/figures/](docs/figures/README.md) |
 | Code | [app/](app/INSTALL.md) |
 | Scripts that rerun the numbers | [analysis/](analysis/README.md) |
 | Live demo | https://character-consistency-workbench.onrender.com |
 
-**CP4 results at a glance** (15 test chats, 60 planted mistakes, 3 runs each; details in [the final report](docs/FINAL_REPORT.md)):
+**CP4 results at a glance.** The benchmark has 35 chats in two domains: 15 with characters from novels (Harry Potter, Sherlock Holmes, and Elizabeth Bennet) and 20 with invented patients whom a medical student interviews. It holds 140 planted mistakes in 10 categories. Every setup judged each chat 3 times with Gemini 3.5 Flash-Lite. Strict F1 counts a catch only when the reply and the failure type are both right.
 
-| Configuration | Precision | Recall | Strict F1 | Cost per check |
-| --- | --- | --- | --- | --- |
-| Single-prompt baseline (Gemini 3.5 Flash-Lite) | 88.5% | 47.2% | 0.616 | $0.0052 |
-| Our full pipeline (rule checks, judge.v1, evidence check) | 85.4% | 68.3% | 0.759 | $0.0069 |
-| Full pipeline with the judge.v2 prompt | 90.5% | 73.9% | 0.813 | $0.0074 |
-| Full pipeline with a frontier judge (GPT-5.4) | 67.7% | 83.9% | 0.749 | $0.0572 |
+| Setup | F1, novels | F1, interviews | F1, both | Precision, both | Recall, both |
+| --- | --- | --- | --- | --- | --- |
+| Single prompt (baseline) | 0.616 | 0.730 | 0.686 | 82.8% | 58.6% |
+| Baseline + our rule checks | 0.739 | 0.816 | 0.786 | 85.7% | 72.6% |
+| Our full pipeline with judge.v1 (the app's default) | 0.759 | 0.855 | 0.816 | 85.2% | 78.3% |
+| Our full pipeline with judge.v2 | 0.813 | 0.935 | 0.886 | 92.7% | 84.8% |
+
+- **What helps:** most of the gain comes from simple rule checks in code, and the revised judge prompt adds a clear gain on top.
+- **What the judge misses:** mostly the wrong tone, such as a joke right after bad news.
+- **Cost:** a check costs about $0.007 and takes about 6 seconds, against $0.005 and 4 seconds for the single prompt.
+- **Limits:** AI wrote the chats and the mistakes, and we did not run a user study.
+
+[The final report](docs/FINAL_REPORT.md) has the rest, including how to repair each type of break. Every table is in [docs/study_materials/both_domains.md](docs/study_materials/both_domains.md).
 
 ---
 
@@ -223,7 +233,7 @@ We checked the Windows steps against the code, but haven't run them on a Windows
 
 ## What the app does
 
-The app covers the seven features in [validation/OPPORTUNITY_FRAMING.md](validation/OPPORTUNITY_FRAMING.md). Our example character is Harry Potter right after book 4.
+The app covers the seven features in [validation/OPPORTUNITY_FRAMING.md](validation/OPPORTUNITY_FRAMING.md). The app comes with one example character, Harry Potter right after book 4. The other six characters of the CP4 benchmark are files in [docs/study_materials/](docs/study_materials/README.md), not in the app.
 
 | # | Feature | Where it is in the app | Walkthrough |
 | --- | --- | --- | --- |
@@ -251,13 +261,14 @@ The app covers the seven features in [validation/OPPORTUNITY_FRAMING.md](validat
 - **Screens.** Plain HTML, CSS, and JavaScript in `app/static/`, copied from the CP2 prototype, with Google's Material 3 design. They add a first-visit tour and a few quiet drawings, like a theater-mask mascot in empty screens, drawn in the page itself so they work offline. The Decorations switch in Settings turns the drawings off.
 - **Tests.** pytest 9.1, with a fake model in place of the real ones. The tests that cover the screens check the page's files without opening a browser.
 
-**The CP3 docs:**
+**The app's docs:**
 
 - [docs/architecture.md](docs/architecture.md): the architecture diagram and the parts.
 - [docs/use-cases.md](docs/use-cases.md): each flow and edge case, with its tests.
 - [docs/observability.md](docs/observability.md): the telemetry plan, what we log, and debugging queries.
 - [docs/safety_privacy.md](docs/safety_privacy.md): safety and privacy.
 - [app/prompts/README.md](app/prompts/README.md): the prompts and model settings.
+- [docs/deployment.md](docs/deployment.md): the public demo, how it works, and its limits.
 
 ---
 
@@ -335,17 +346,17 @@ way to report or repair them.
    where identity breaks and which failure caused it: memory loss, factual
    contradiction, style drift, situational mismatch, or knowledge the character
    should not have.
-3. Repair and compare by adjusting memory, retrieval, and conditioning
-   settings, re-running the same scenario, and checking whether consistency
-   actually improved.
+3. Repair the character by rewriting the spec line that broke, saving it as a new
+   version, and running the same test case again.
 
 **What success looks like:** A creator can take a character from specification
 to a version that holds up across a long conversation without blind prompt
-rewriting. We are hoping that in
-the integrated approach to test it directly: the combined configuration should
-produce measurably fewer consistency failures than baseline prompting with Gen AI on the
-same character and scenario. We plan to run that comparison as a formal ablation
-in Checkpoint 4.
+rewriting.
+
+**What we tested in CP4:** whether our review pipeline finds more breaks than a
+single prompt, and it does ([results](#cp4-deliverables)). We have not yet tested
+whether creators do better with the tool, or whether a repaired character breaks
+less often.
 
 ---
 
@@ -374,6 +385,12 @@ figures are industry estimates, not peer-reviewed.</sub>
 
 > *What are we building, and why is generative AI functionally essential to it
 > rather than decorative?*
+
+**Note:** this section is our CP1 plan, kept as we wrote it. We built the
+structured spec, the character runtime, and the evaluation layer. We did not build
+the long-term memory, retrieval, style conditioning, or preference-based alignment,
+so the runtime sends only the spec and the chat. The final report lists memory and
+retrieval as future work.
 
 We are building a creator-facing workbench for designing, running, and evaluating
 LLM characters. A creator starts with a structured character specification:
@@ -427,9 +444,9 @@ technology and the object of evaluation.
 | **CP1** | Sep 17 *(confirmed)* | Public repo and project board, literature review with individual reflections, formal proposal, and kickoff presentation. |
 | **CP2** | Oct 8 *(confirmed)* | A prompting study of three existing tools (Claude, ChatGPT, and Gemini) covering typical, edge, and failure cases; speed-dating interviews and a gap analysis read through the Gonzalez et al. (2026) complementarity framework; a design spec with user journeys, key screens, and collaboration mechanics; and a clickable prototype of the Define, Stress-test, Diagnose, and Repair loop. |
 | **CP3** | Oct 30 *(estimated)* | A working end-to-end MVP: a character runtime that generates dialogue from a structured specification, and an evaluation layer that reports where and why a character breaks. Demonstrated live on Harry Potter, our example character, with setup instructions and an architecture diagram. |
-| **CP4** | Dec 3 *(confirmed)* | A Track B benchmark: the full evaluation pipeline against single-prompt baseline prompting on 15 test chats across 3 characters, with ablations, cost, latency, and an error analysis; the public demo link; and the final report. The user study with character creators moved to future work. |
+| **CP4** | Dec 3 *(confirmed)* | A Track B benchmark: the full evaluation pipeline against a single prompt on 35 test chats with 7 characters in 2 domains (novels and medical interviews), with ablations, cost, latency, an error analysis, and proposals for repairing each type of break; the public demo link; the final report; and the talk on Dec 4. The user study with character creators moved to future work. |
 
-> CP3 delivered the spec-only character runtime and the evaluation layer, and memory and retrieval move to CP4 as on and off comparisons against this baseline.
+> CP3 delivered the spec-only character runtime and the evaluation layer, and CP4 evaluated that layer. Memory and retrieval were planned as comparisons for CP4 but not built, and they are now future work.
 
 ---
 
@@ -446,9 +463,10 @@ LICENSE           MIT License
 /slides/          Checkpoint presentation decks, one folder per checkpoint
   cp1/, cp2/      The CP1 and CP2 decks and figures, and the CP2 slide plan
   cp3/            CP3_SLIDE_PLAN.md, the CP3 slide plan
+  cp4/            The CP4 deck and the CP4 slide plan
 /validation/      CP2 prompting study, interviews, gap analysis, theory lens, and the chat receipts
 /prototype/       CP2 clickable prototype (frozen)
-/app/             CP3 app: run.sh, INSTALL.md, .env.example, requirements.txt
+/app/             The app, built in CP3, with the public demo mode added in CP4: run.sh, INSTALL.md, .env.example, requirements.txt
   workbench/      The Python server: routes, services, model gateway, providers, and migrations
   static/         The screens: index.html, styles.css, api.js, app.js
   prompts/        The rubric's /prompts/: versioned system prompts, output schemas, and model settings
@@ -457,7 +475,12 @@ LICENSE           MIT License
   scripts/        preflight.py (checks the model setup with real calls), reset_demo.py (resets
                   the database before a demo), and judge_snapshot.py (remakes the judge snapshot)
   data/           The SQLite database, made on the first run (git ignores it)
-/docs/            Architecture, use cases, observability, safety and privacy, and the CP2 storyboard and wireframes
+/analysis/        CP4 scripts: build the test set, run the experiments, score them, draw the figures, build the PDF
+/docs/            The final report, architecture, use cases, observability, safety and privacy, deployment, and the
+                  CP2 storyboard and wireframes
+  study_materials/  The CP4 benchmark (both domains), its results, and the drafted user study
+  figures/        The report's figures
+  cp4/            The team's CP4 plan, decisions, and work log
 /tests/           The app's tests (pytest, with a fake model, no key, and no network)
   fixtures/       Small chat files for the import tests
 ```
@@ -475,6 +498,8 @@ itself sends to models are in [app/prompts/](app/prompts/README.md).
 | Anthropic | Literature search, README drafting and editing, repo initial file template | Flynn |
 | Anthropic | Competitive landscape research and drafting, bibliography formatting | Kiara |
 | Claude Code | CP4: the four-patient test set. The test questions and the testing were done by a person and AI together: Kiara chose the patients, the spec format, the test categories, and the difficulty, and Claude Code drafted the specs, chats, and answer keys, wrote the scripts, and ran the tests | Kiara |
+| Claude Code | CP4: drafting the user study protocol, adding the medical interviews to the final report and restructuring it around three research questions, scoring both domains together, moving the PDF to the ACL paper style, and updating the CP4 docs, from Kiara's direction and review | Kiara |
+| Claude | CP4: AI-assisted slides. Claude helped generate the deck and its speaker notes from the team's results, and Kiara directed and reviewed them | Kiara |
 | ChatGPT| Refining md writings and slide texts| Gawon |
 | NotebookLM | understanding and extracting key information for Literature Review | Gawon |
 | Anthropic | CP2: planning the workflow + starter files | Flynn |
@@ -485,11 +510,11 @@ itself sends to models are in [app/prompts/](app/prompts/README.md).
 | Claude Code | CP4: writing the analysis scripts in analysis/ (test-set generation, experiment runner, scoring, charts, LaTeX build), running the Track B benchmark, and drafting the final report, from Gawon's evaluation design and prompts | Gawon |
 | GPT-5.5 (OpenAI API) | CP4: generating the Holmes and Elizabeth specs and the 15 benchmark chats, and planting their mistakes (analysis/make_dataset.py) | Gawon |
 
-Datasets: the character spec was written by the team from the Harry Potter books' canon, the CP2 chats came from Claude, ChatGPT, and Gemini, and the seeded transcript and the planted-instruction sample are team-written.
+Datasets: the Harry Potter spec was written by the team from the Harry Potter books' canon, the CP2 chats came from Claude, ChatGPT, and Gemini, and the seeded transcript and the planted-instruction sample are team-written. AI wrote the CP4 benchmark's other specs, its chats, and its planted mistakes, as the table says.
 
-Claude (Sonnet 5.5), ChatGPT, and Gemini (Flash-Lite) were also the subjects of the CP2 prompting study. Their outputs are logged in [validation/transcripts/](validation/transcripts/).
+Claude (Sonnet 5.5), ChatGPT, and Gemini (Flash-Lite) were also the subjects of the CP2 prompting study. Their outputs are logged in [validation/transcripts/](validation/transcripts/). In CP4, Gemini 3.5 and 3.1 Flash-Lite and GPT-5.4 were the judges under test.
 
-The CP3 app calls AI models itself. By default it uses Google's free tier:
+The app calls AI models itself. By default it uses Google's free tier:
 
 - Gemini 3.1 Flash-Lite plays the character.
 - Gemini 3.5 Flash-Lite is the AI judge and the follow-up re-check.
