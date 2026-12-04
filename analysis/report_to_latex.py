@@ -2,7 +2,8 @@
 
 The Markdown stays the one source. This handles the subset the report uses:
 headings, paragraphs, bold, italics, inline code, links, bullet and numbered
-lists, pipe tables, indented code blocks, and images (as figures).
+lists, pipe tables (an italic "Table N." line above one is its caption), indented code
+blocks, and images (as figures). The PDF uses the official ACL paper style, docs/report/acl.sty.
 
 Usage, from the repo root:
 
@@ -28,49 +29,32 @@ OUT_DIR = ROOT / "docs" / "report"
 TEX = OUT_DIR / "FINAL_REPORT.tex"
 PDF = ROOT / "docs" / "FINAL_REPORT.pdf"
 
-PREAMBLE = r"""\documentclass[11pt]{article}
-\usepackage[letterpaper,margin=1in]{geometry}
+PREAMBLE = r"""% Made by analysis/report_to_latex.py from docs/FINAL_REPORT.md. Edit that file, not this one.
+% acl.sty is the official style of the Association for Computational Linguistics, unchanged:
+% https://github.com/acl-org/acl-style-files
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage{latexsym}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
 \usepackage{microtype}
-\usepackage{xcolor}
+\usepackage{inconsolata}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{tabularx}
 \usepackage{array}
-\usepackage{needspace}
-\usepackage{longtable}
-\usepackage{xltabular}
 \usepackage{enumitem}
-\usepackage{caption}
-\usepackage{float}
 \usepackage{fvextra}
-\usepackage{titlesec}
-\usepackage{fancyhdr}
-\usepackage[hidelinks]{hyperref}
-\definecolor{accent}{HTML}{2A78D6}
-\definecolor{ink2}{HTML}{52514E}
-\hypersetup{colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent}
-\titleformat{\section}{\large\bfseries\color{black}}{}{0pt}{}[\vspace{-0.4em}{\color{accent}\rule{\linewidth}{0.6pt}}]
-\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
-\titleformat{\subsubsection}{\normalsize\itshape}{}{0pt}{}
-\titlespacing*{\section}{0pt}{1.4em}{0.6em}
-\titlespacing*{\subsection}{0pt}{1.0em}{0.3em}
-\setlength{\parskip}{0.45em}
-\setlength{\parindent}{0pt}
-\setlist{itemsep=0.15em,topsep=0.3em}
-\captionsetup{font=small,labelfont=bf}
-\renewcommand{\arraystretch}{1.25}
-\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small\color{ink2}Beyond a Single Prompt: Building Consistent LLM Characters}
-\fancyhead[R]{\small\color{ink2}IS 492, Fall 2026}
-\fancyfoot[C]{\small\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
-\fvset{breaklines=true,fontsize=\footnotesize,frame=single,rulecolor=\color{ink2!40}}
-\sloppy
-\begin{document}
+\setlist{leftmargin=1.4em,itemsep=0.1em,topsep=0.3em,parsep=0pt}
+\fvset{breaklines=true,breaksymbolleft={},fontsize=\scriptsize}
+\renewcommand{\arraystretch}{1.12}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@dblfptop}{0pt}\makeatother
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\renewcommand{\dblfloatpagefraction}{0.8}
 """
 
 SPECIAL = {
@@ -107,7 +91,7 @@ def inline(text: str, tokens: list[str] | None = None) -> str:
         return value.replace("%", r"\%").replace("#", r"\#")
 
     # Inline code first, so nothing inside it is touched.
-    text = re.sub(r"`([^`]+)`", lambda m: keep(r"\texttt{" + escape(m.group(1)).replace("/", r"/\allowbreak{}") + "}"), text)
+    text = re.sub(r"`([^`]+)`", lambda m: keep(r"\texttt{" + escape(m.group(1)).replace("/", r"/\allowbreak{}").replace(r"\textbackslash{}", r"\textbackslash{}\allowbreak{}") + "}"), text)
     text = re.sub(
         r"\[([^\]]+)\]\(([^)]+)\)",
         lambda m: keep(r"\href{" + url(m.group(2)) + "}{" + inline(m.group(1), tokens) + "}")
@@ -118,6 +102,8 @@ def inline(text: str, tokens: list[str] | None = None) -> str:
     text = re.sub(r"(https?://[^\s)]+[^\s).,;])", lambda m: keep(r"\url{" + url(m.group(1)) + "}"), text)
     text = re.sub(r"\*\*([^*]+)\*\*", lambda m: keep(r"\textbf{" + inline(m.group(1), tokens) + "}"), text)
     text = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", lambda m: keep(r"\emph{" + inline(m.group(1), tokens) + "}"), text)
+    # A long file path in plain text may break after a slash.
+    text = re.sub(r"(?<!\S)\(?[\w.-]+(?:/[\w.-]*)+", lambda m: keep(escape(m.group(0)).replace("/", r"/\allowbreak{}").replace(r"\_", r"\_\allowbreak{}")) if m.group(0).count("/") > 1 or "." in m.group(0) else m.group(0), text)
     parts = re.split(r"(\x00\d+\x00)", text)
     text = "".join(part if part.startswith("\x00") else quotes(escape(part)) for part in parts)
     if top:
@@ -138,7 +124,7 @@ def quotes(text: str) -> str:
     return "".join(out)
 
 
-def table(lines: list[str]) -> str:
+def table(lines: list[str], caption: str = "") -> str:
     rows = [[cell.strip() for cell in line.strip().strip("|").split("|")] for line in lines]
     header, body = rows[0], rows[2:]
     columns = len(header)
@@ -159,16 +145,19 @@ def table(lines: list[str]) -> str:
         return r">{\raggedright\arraybackslash\hsize=" + f"{share:.2f}" + r"\hsize}X"
 
     spec = "".join(x_column(index) if index in wide else ("r" if numeric[index] else "l") for index in range(columns))
-    size = r"\footnotesize" if columns >= 6 else r"\small"
-    # xltabular is tabularx that can break across pages, with the header repeated.
-    out = ["{" + size, r"\begin{xltabular}{\linewidth}{" + spec + "}", r"\toprule"]
+    # A table with much text or many columns spans both columns of the page.
+    spans = columns >= 5 or sum(longest) > 110
+    env = "table*" if spans else "table"
+    out = [r"\begin{" + env + "}[t]", r"\centering\small\setlength{\tabcolsep}{4pt}", r"\begin{tabularx}{\linewidth}{@{}" + spec + "@{}}", r"\toprule"]
     out.append(" & ".join(r"\textbf{" + inline(cell) + "}" for cell in header) + r" \\")
     out.append(r"\midrule")
-    out.append(r"\endhead")
     for row in body:
         row = (row + [""] * columns)[:columns]
         out.append(" & ".join(inline(cell) for cell in row) + r" \\")
-    out += [r"\bottomrule", r"\end{xltabular}", "}"]
+    out += [r"\bottomrule", r"\end{tabularx}"]
+    if caption:
+        out.append(r"\caption{" + inline(caption) + "}")
+    out.append(r"\end{" + env + "}")
     return "\n".join(out)
 
 
@@ -186,14 +175,17 @@ def convert(markdown: str) -> str:
         if lines[i].strip():
             meta.append(lines[i].strip())
         i += 1
-    out.append(r"\thispagestyle{plain}")
-    out.append(r"\begin{center}")
-    out.append(r"{\LARGE\bfseries " + inline(title) + r"\par}\vspace{0.8em}")
-    for index, line in enumerate(meta):
-        size = r"\large" if index == 0 else r"\small\color{ink2}"
-        out.append("{" + size + " " + inline(line) + r"\par}")
-    out.append(r"\end{center}")
-    out.append(r"\vspace{0.5em}")
+    links = [line for line in meta if "http" in line]
+    affiliation = [part for line in meta[1:] if line not in links for part in line.split(", University")]
+    authors = [name.strip() for name in meta[0].strip("*").split(",")]
+    block = [r"\quad ".join(inline(name) for name in authors)]
+    if affiliation:
+        block += [r"\normalfont University" + inline(affiliation[-1]), r"\normalfont " + inline(affiliation[0])]
+    out.append(r"\title{" + inline(title) + "}")
+    out.append(r"\author{" + " \\\\\n".join(block) + "}")
+    out.append(r"\begin{document}")
+    out.append(r"\maketitle")
+    caption = ""
 
     while i < len(lines):
         line = lines[i]
@@ -218,28 +210,34 @@ def convert(markdown: str) -> str:
                     paragraph.append(lines[i].strip())
                     i += 1
                 body = " ".join(p for p in paragraph if p)
-                out.append(r"\begin{center}\begin{minipage}{0.9\linewidth}\small\textbf{Abstract.} " + inline(body) + r"\end{minipage}\end{center}")
+                out.append("\\begin{abstract}\n" + inline(body) + "\n\\end{abstract}")
+                # The repository and demo links, as an unnumbered footnote on the first page.
+                out.append(r"\renewcommand{\thefootnote}{}\footnotetext{\raggedright " + r" \\ ".join(inline(link) for link in links) + r"}\renewcommand{\thefootnote}{\arabic{footnote}}")
                 continue
             if name.lower() == "appendices":
-                out.append(r"\clearpage")
-            command = {2: "section*", 3: "subsection*", 4: "subsubsection*"}[level]
-            if level == 2:
-                out.append(r"\needspace{6\baselineskip}")  # keeps a heading with its text
+                out.append(r"\clearpage\appendix")
+                i += 1
+                continue
+            # LaTeX numbers the sections, so the numbers typed in the Markdown go.
+            appendix = re.match(r"^Appendix [A-Z]\.\s+(.*)$", name)
+            name = appendix.group(1) if appendix else re.sub(r"^\d+(\.\d+)*\.?\s+", "", name)
+            command = "section*" if in_references else "section" if appendix else {2: "section", 3: "subsection", 4: "subsubsection"}[level]
             out.append(f"\\{command}{{{inline(name)}}}")
-            if level == 2:
-                out.append(f"\\addcontentsline{{toc}}{{section}}{{{inline(name)}}}")
             i += 1
             continue
         image = re.match(r"^!\[(.*)\]\((.*)\)$", stripped)
         if image:
             path = (SOURCE.parent / image.group(2)).resolve()
             relative = os.path.relpath(path, OUT_DIR).replace("\\", "/")
-            out.append(r"\begin{figure}[H]\centering")
-            # Diagrams carry small text, so they get the full width; charts get a little less.
-            width = r"\linewidth" if "architecture" in relative else r"0.82\linewidth"
-            out.append(r"\includegraphics[width=" + width + "]{" + relative + "}")
-            out.append(r"\caption*{" + inline(image.group(1)) + "}")
-            out.append(r"\end{figure}")
+            # Figures with two panels or small text span both columns of the page.
+            env = "figure*" if "architecture" in relative or "by_domain" in relative and "recall" in relative else "figure"
+            text = re.sub(r"^Figure \d+\.\s+", "", image.group(1))
+            out += [r"\begin{" + env + r"}[t]\centering", r"\includegraphics[width=\linewidth]{" + relative + "}", r"\caption{" + inline(text) + "}", r"\end{" + env + "}"]
+            i += 1
+            continue
+        titled = re.match(r"^\*Table \d+\.\s+(.*)\*$", stripped)
+        if titled:
+            caption = titled.group(1)
             i += 1
             continue
         if stripped.startswith("|"):
@@ -247,7 +245,8 @@ def convert(markdown: str) -> str:
             while i < len(lines) and lines[i].strip().startswith("|"):
                 block.append(lines[i])
                 i += 1
-            out.append(table(block))
+            out.append(table(block, caption))
+            caption = ""
             continue
         if line.startswith("    "):
             block = []
@@ -304,7 +303,7 @@ def convert(markdown: str) -> str:
             i += 1
         text = inline(" ".join(paragraph))
         if in_references:
-            out.append(r"\noindent\hangindent=1.5em\hangafter=1 " + text + r"\par")
+            out.append(r"{\small\noindent\hangindent=1em\hangafter=1 " + text + r"\par}\vspace{0.3em}")
         else:
             out.append(text + "\n")
     return PREAMBLE + "\n".join(out) + "\n\\end{document}\n"
