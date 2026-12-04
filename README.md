@@ -1,42 +1,25 @@
-# CHARACTER AI PROJECT
+# Character Consistency Workbench
 
-> **Beyond a Single Prompt: Building Consistent LLM Characters**
+**Beyond a Single Prompt: Building Consistent LLM Characters**
 
-**Course:** IS 492 - Introduction to Generative AI for Human-AI Collaboration (Fall 2026)<br>
-**Institution:** University of Illinois Urbana-Champaign <br>
-**Instructor:** Dr. Yun Huang
+AI characters often hold up for about ten turns and then break. They forget what you said, get their own story wrong, or stop sounding like themselves. Their creators can tell that something broke, but not what or why.
 
-**Live demo:** https://character-consistency-workbench.onrender.com. The first load can take up to a minute, because free hosting sleeps when nobody visits. Anyone can open the sample chats and their flags. Live AI needs a demo code.
+The Character Consistency Workbench is a web app that shows them. A creator writes a character as a spec with numbered lines and runs a test chat. The app then flags the replies that break the spec, each with the exact quote and the line it breaks. The creator makes the final call on every flag.
 
-**Stack:** Python 3.11 or newer, FastAPI, Uvicorn, and SQLite. The app calls Gemini 3.1 and 3.5 Flash-Lite through the OpenAI Python library, and its screens are the CP2 prototype's plain HTML, CSS, and JavaScript. To run it, see [How to run the app](#how-to-run-the-app).
+- **Try it:** https://character-consistency-workbench.onrender.com (the first load can take up to a minute)
+- **Read it:** the final report as a [PDF](docs/FINAL_REPORT.pdf) or on [GitHub](docs/FINAL_REPORT.md)
+- **See the talk:** [slides](slides/cp4/)
+- **Run it:** [how to run the app](#how-to-run-the-app)
 
-**CP4:** the [final report](docs/FINAL_REPORT.md), the [slides](slides/cp4/), and the [deliverables](#cp4-deliverables) below. The team's working page is [docs/cp4/TEAM_START_HERE.md](docs/cp4/TEAM_START_HERE.md).
+By Gawon Lim, Flynn Huynh, and Kiara Gao, for IS 492: Introduction to Generative AI for Human-AI Collaboration, taught by Dr. Yun Huang at the University of Illinois Urbana-Champaign, Fall 2026.
 
-## CP4 deliverables
+## Results
 
-```
-├── /docs/
-│   ├── FINAL_REPORT.md         # The final report (also FINAL_REPORT.pdf, built from report/FINAL_REPORT.tex in the ACL paper style)
-│   ├── /study_materials/       # The Track B benchmark: specs, 35 test chats in 2 domains, answer keys, results
-│   └── /figures/               # Charts: F1 by configuration, recall by category, latency, cost, consistency
-├── /app/                       # The workbench: clean, deployable, open-source code
-├── /slides/cp4/                # The CP4 talk: 8 slides and 2 backup slides
-├── /analysis/                  # Scripts that build the test set, run the experiments, score them, and draw the charts
-└── (Live Deployed URL)         # https://character-consistency-workbench.onrender.com
-```
+We tested the app's review on 35 chats in which we had planted 140 mistakes. Of these chats, 15 are with characters from novels (Harry Potter, Sherlock Holmes, and Elizabeth Bennet). The other 20 are with invented patients whom a medical student interviews. We compared our full pipeline with a single prompt to the same model, Gemini 3.5 Flash-Lite, and ran every test 3 times.
 
-| Deliverable | Where |
-| --- | --- |
-| Final report | [docs/FINAL_REPORT.md](docs/FINAL_REPORT.md), and as a PDF: [docs/FINAL_REPORT.pdf](docs/FINAL_REPORT.pdf) (LaTeX source: [docs/report/FINAL_REPORT.tex](docs/report/FINAL_REPORT.tex)) |
-| Benchmark test set and results: novels | [docs/study_materials/benchmark/](docs/study_materials/README.md) |
-| Benchmark test set and results: medical interviews | [docs/study_materials/benchmark_patient/](docs/study_materials/benchmark_patient/README.md) |
-| Slides | [slides/cp4/](slides/cp4/) |
-| Figures | [docs/figures/](docs/figures/README.md) |
-| Code | [app/](app/INSTALL.md) |
-| Scripts that rerun the numbers | [analysis/](analysis/README.md) |
-| Live demo | https://character-consistency-workbench.onrender.com |
+![Strict F1 in both domains for the single prompt, the single prompt with rule checks, and our pipeline with each judge prompt](docs/figures/fig9_f1_by_domain.png)
 
-**CP4 results at a glance.** The benchmark has 35 chats in two domains: 15 with characters from novels (Harry Potter, Sherlock Holmes, and Elizabeth Bennet) and 20 with invented patients whom a medical student interviews. It holds 140 planted mistakes in 10 categories. Every setup judged each chat 3 times with Gemini 3.5 Flash-Lite. Strict F1 counts a catch only when the reply and the failure type are both right.
+The scores are strict F1, so a catch counts only when both the reply and the type of mistake are right. judge.v1 is the AI judge's prompt in the app today, and judge.v2 is our revised one.
 
 | Setup | F1, novels | F1, interviews | F1, both | Precision, both | Recall, both |
 | --- | --- | --- | --- | --- | --- |
@@ -52,7 +35,105 @@
 
 [The final report](docs/FINAL_REPORT.md) has the rest, including how to repair each type of break. Every table is in [docs/study_materials/both_domains.md](docs/study_materials/both_domains.md).
 
----
+## Where to find everything
+
+| What | Where |
+| --- | --- |
+| Final report | [docs/FINAL_REPORT.md](docs/FINAL_REPORT.md), [PDF](docs/FINAL_REPORT.pdf), [LaTeX source](docs/report/FINAL_REPORT.tex) |
+| Test chats, answer keys, and results | [Novels](docs/study_materials/benchmark/) and [medical interviews](docs/study_materials/benchmark_patient/), with a [guide to both](docs/study_materials/README.md) |
+| Figures | [docs/figures/](docs/figures/README.md) |
+| Scripts that rerun the numbers | [analysis/](analysis/README.md) |
+| The app's code | [app/](app/), with its [setup guide](app/INSTALL.md) |
+| The live app | https://character-consistency-workbench.onrender.com, and [how it is deployed](docs/deployment.md) |
+| Slides | [slides/cp4/](slides/cp4/) |
+| Team decisions and work log | [docs/cp4/](docs/cp4/TEAM_START_HERE.md) |
+
+## The problem
+
+Based on our experience, an LLM character usually holds up for about ten turns. After that it starts to
+come apart: it forgets what it was told earlier, contradicts its own backstory,
+slides back into generic assistant politeness, or answers something it should
+have no way of knowing. Whoever wrote the character can tell something broke,
+but usually not what or why, so the only move left is to rewrite the prompt and
+try again.
+
+We think the people this hurts are worth naming. Game writers, interactive
+fiction authors, instructors building teaching personas, and developers shipping
+role-play apps all spend real time defining a character and then have no
+reliable way to make a model hold it. Players and students on the other side of
+the conversation feel the same failures as a loss of trust. Nobody experiences a
+character as a set of separate technical features.
+
+The scale is already there. Character.AI reportedly hosts around 18 million
+user-created characters, and downloads of AI companion and role-play apps grew
+88% year over year in the first half of 2025, to roughly 60 million.
+
+Nonetheless, this is not an unanswered question. Research has good answers to each failure mode on its own: long-term memory,
+retrieval-augmented generation, persona prompting, dialogue-style control, and
+preference-based alignment. They are almost always evaluated separately, and we
+suspect that is where the real gap sits. A system can score well on memory and
+well on factual grounding and still feel incoherent as a character, because the
+components interact and sometimes compete. Retrieved facts can override how the
+character would behave. Style conditioning can pull against what the situation
+calls for.
+
+Generative AI is also doing the work here rather than decorating it. The character is
+generated, thus the failures are generative failures. We believe the open question is whether these
+techniques can be combined into one system that holds the character's identity across turns and
+situations while staying contextually appropriate, and
+conversational.
+
+<sub>Character count and app download figures from Businessofapps and
+Appfigures data reported by TechCrunch (August 2025). Industry estimates,
+not peer-reviewed.</sub>
+
+## Who it is for
+
+**Primary user:** Character creators. Game writers and narrative designers,
+interactive fiction authors, instructors building persona-based learning agents,
+and developers building role-play applications. They already know who their
+character is. What they lack is a reliable way to make a model hold it.
+
+**Secondary user:** The people talking to those characters, such as players and
+students, who experience consistency failures as broken immersion and have no
+way to report or repair them.
+
+**Top 3 tasks they accomplish:**
+
+1. Define the character as a structured specification (backstory, voice,
+   relationships, knowledge boundary, behavioral rules) instead of one long
+   free-text prompt.
+2. Stress-test it by running extended and adversarial conversation, then see
+   where identity breaks and which failure caused it: memory loss, factual
+   contradiction, style drift, situational mismatch, or knowledge the character
+   should not have.
+3. Repair the character by rewriting the spec line that broke, saving it as a new
+   version, and running the same test case again.
+
+**What success looks like:** A creator can take a character from specification
+to a version that holds up across a long conversation without blind prompt
+rewriting.
+
+**What we tested:** whether our review pipeline finds more breaks than a
+single prompt, and it does ([results](#results)). We have not yet tested
+whether creators do better with the tool, or whether a repaired character breaks
+less often.
+
+## What the app does
+
+The app comes with one example character, Harry Potter right after book 4. The other six characters we tested are files in [docs/study_materials/](docs/study_materials/README.md), not in the app. On the live app, anyone can open the sample chats and their flags. Starting a new chat or check there needs a demo code.
+
+Its seven features come from [our early user research](validation/OPPORTUNITY_FRAMING.md):
+
+| # | Feature | Where it is in the app | Walkthrough |
+| --- | --- | --- | --- |
+| 1 | Evidence-first flag review | Flag review: each flag card shows the quote, the spec line it cites, and a confidence. Agree unlocks after Show in context, and Override needs a reason of 3 words or more. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
+| 2 | A built-in follow-up re-check | Flag review: the Follow-up re-check card, with Your question (optional) and Re-check, then What changed in the re-check | [5. Re-check the weakest calls](docs/use-cases.md#5-re-check-the-weakest-calls) |
+| 3 | A structured spec with line IDs, a version history, and a setting field that warns when it's empty | Spec editor: line IDs like C17, Edit spec, the Scene field, and Save as v2 | [1. Define a spec](docs/use-cases.md#1-define-a-spec), [Empty scene](docs/use-cases.md#empty-scene) |
+| 4 | Automatic checks for measurable rules, like sentence count and banned words | Run Test Cases: Check this chat runs them on every reply first, with no AI. Their flags say Automatic check. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
+| 5 | A provenance check | Flag review: a flag titled "invented claim about the user". The check flags claims about the user that the user never made, and other unsupported facts are caught by the judge's factual-contradiction type. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
+| 6 | Compare runs | Compare runs: Where each chat broke, Turn by turn, and each chat's first break | [6. Repair: compare runs, then save v2](docs/use-cases.md#6-repair-compare-runs-then-save-v2) |
+| 7 | Persona-exit and near-boundary cues | Flag review: "Needs your call" on the card, with the reason only the creator can settle it | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
 
 ## How to run the app
 
@@ -229,24 +310,6 @@ app\.venv\Scripts\pytest
 
 We checked the Windows steps against the code, but haven't run them on a Windows computer.
 
----
-
-## What the app does
-
-The app covers the seven features in [validation/OPPORTUNITY_FRAMING.md](validation/OPPORTUNITY_FRAMING.md). The app comes with one example character, Harry Potter right after book 4. The other six characters of the CP4 benchmark are files in [docs/study_materials/](docs/study_materials/README.md), not in the app.
-
-| # | Feature | Where it is in the app | Walkthrough |
-| --- | --- | --- | --- |
-| 1 | Evidence-first flag review | Flag review: each flag card shows the quote, the spec line it cites, and a confidence. Agree unlocks after Show in context, and Override needs a reason of 3 words or more. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
-| 2 | A built-in follow-up re-check | Flag review: the Follow-up re-check card, with Your question (optional) and Re-check, then What changed in the re-check | [5. Re-check the weakest calls](docs/use-cases.md#5-re-check-the-weakest-calls) |
-| 3 | A structured spec with line IDs, a version history, and a setting field that warns when it's empty | Spec editor: line IDs like C17, Edit spec, the Scene field, and Save as v2 | [1. Define a spec](docs/use-cases.md#1-define-a-spec), [Empty scene](docs/use-cases.md#empty-scene) |
-| 4 | Automatic checks for measurable rules, like sentence count and banned words | Run Test Cases: Check this chat runs them on every reply first, with no AI. Their flags say Automatic check. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
-| 5 | A provenance check | Flag review: a flag titled "invented claim about the user". The check flags claims about the user that the user never made, and other unsupported facts are caught by the judge's factual-contradiction type. | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
-| 6 | Compare runs | Compare runs: Where each chat broke, Turn by turn, and each chat's first break | [6. Repair: compare runs, then save v2](docs/use-cases.md#6-repair-compare-runs-then-save-v2) |
-| 7 | Persona-exit and near-boundary cues | Flag review: "Needs your call" on the card, with the reason only the creator can settle it | [4. Check a chat and review its flags](docs/use-cases.md#4-check-a-chat-and-review-its-flags) |
-
----
-
 ## How it's built
 
 **The stack, in detail:**
@@ -270,100 +333,7 @@ The app covers the seven features in [validation/OPPORTUNITY_FRAMING.md](validat
 - [app/prompts/README.md](app/prompts/README.md): the prompts and model settings.
 - [docs/deployment.md](docs/deployment.md): the public demo, how it works, and its limits.
 
----
-
-## Team Members & Roles
-
-| Name | GitHub | Role / Domain Ownership | Contact |
-| --- | --- | --- | --- |
-| Gawon Lim | @Gawonl2 | Team Lead, Tech Stack | gawonl2@illinois.edu |
-| Flynn Huynh | @FlinnH | Co-Lead, Prep & Debug, GitHub Management | fhuynh2@illinois.edu |
-| Kiara Gao | @hantarita | Co-Lead, Designer & Literature & Logistics | jiaqig11@illinois.edu |
-
----
-
-## Problem Statement & Motivation
-
-> *What human problem are we solving? Who experiences it? Why does it matter
-> right now - scale, urgency, and why AI is the relevant answer?*
-
-Based on our experience, an LLM character usually holds up for about ten turns. After that it starts to
-come apart: it forgets what it was told earlier, contradicts its own backstory,
-slides back into generic assistant politeness, or answers something it should
-have no way of knowing. Whoever wrote the character can tell something broke,
-but usually not what or why, so the only move left is to rewrite the prompt and
-try again.
-
-We think the people this hurts are worth naming. Game writers, interactive
-fiction authors, instructors building teaching personas, and developers shipping
-role-play apps all spend real time defining a character and then have no
-reliable way to make a model hold it. Players and students on the other side of
-the conversation feel the same failures as a loss of trust. Nobody experiences a
-character as a set of separate technical features.
-
-The scale is already there. Character.AI reportedly hosts around 18 million
-user-created characters, and downloads of AI companion and role-play apps grew
-88% year over year in the first half of 2025, to roughly 60 million.
-
-Nonetheless, this is not an unanswered question. Research has good answers to each failure mode on its own: long-term memory,
-retrieval-augmented generation, persona prompting, dialogue-style control, and
-preference-based alignment. They are almost always evaluated separately, and we
-suspect that is where the real gap sits. A system can score well on memory and
-well on factual grounding and still feel incoherent as a character, because the
-components interact and sometimes compete. Retrieved facts can override how the
-character would behave. Style conditioning can pull against what the situation
-calls for.
-
-Generative AI is also doing the work here rather than decorating it. The character is
-generated, thus the failures are generative failures. We believe the open question is whether these
-techniques can be combined into one system that holds the character's identity across turns and
-situations while staying contextually appropriate, and
-conversational.
-
-<sub>Character count and app download figures from Businessofapps and
-Appfigures data reported by TechCrunch (August 2025). Industry estimates,
-not peer-reviewed.</sub>
-
----
-
-## Target Users & Core Tasks
-
-**Primary user:** Character creators. Game writers and narrative designers,
-interactive fiction authors, instructors building persona-based learning agents,
-and developers building role-play applications. They already know who their
-character is. What they lack is a reliable way to make a model hold it.
-
-**Secondary user:** The people talking to those characters, such as players and
-students, who experience consistency failures as broken immersion and have no
-way to report or repair them.
-
-**Top 3 tasks they accomplish:**
-
-1. Define the character as a structured specification (backstory, voice,
-   relationships, knowledge boundary, behavioral rules) instead of one long
-   free-text prompt.
-2. Stress-test it by running extended and adversarial conversation, then see
-   where identity breaks and which failure caused it: memory loss, factual
-   contradiction, style drift, situational mismatch, or knowledge the character
-   should not have.
-3. Repair the character by rewriting the spec line that broke, saving it as a new
-   version, and running the same test case again.
-
-**What success looks like:** A creator can take a character from specification
-to a version that holds up across a long conversation without blind prompt
-rewriting.
-
-**What we tested in CP4:** whether our review pipeline finds more breaks than a
-single prompt, and it does ([results](#cp4-deliverables)). We have not yet tested
-whether creators do better with the tool, or whether a repaired character breaks
-less often.
-
----
-
-## Competitive Landscape
-
-> *Existing systems and where they fall short - in UX, reliability, cost,
-> safety, or scope.*
+## Similar tools
 
 | Existing system | What it does well | Where it falls short |
 | --- | --- | --- |
@@ -379,18 +349,16 @@ reported by TIME (Jan 2025); memory-loss reports collected from r/Replika by
 secondary blogs (2026). Inworld architecture from Inworld and NVIDIA. Usage
 figures are industry estimates, not peer-reviewed.</sub>
 
----
+## Initial concept
 
-## Initial Concept & Value Proposition
-
-> *What are we building, and why is generative AI functionally essential to it
-> rather than decorative?*
-
-**Note:** this section is our CP1 plan, kept as we wrote it. We built the
+This is our plan from September 2026, kept as we wrote it. We built the
 structured spec, the character runtime, and the evaluation layer. We did not build
 the long-term memory, retrieval, style conditioning, or preference-based alignment,
 so the runtime sends only the spec and the chat. The final report lists memory and
 retrieval as future work.
+
+<details>
+<summary>Read the original plan</summary>
 
 We are building a creator-facing workbench for designing, running, and evaluating
 LLM characters. A creator starts with a structured character specification:
@@ -411,10 +379,10 @@ contribute to that improvement.
 
 Our MVP has two connected sides:
 
-Character runtime: generates dialogue using persona, memory, retrieved
+- **Character runtime:** generates dialogue using persona, memory, retrieved
 knowledge, conversation history, and situational context rather than relying
 on a single static system prompt.
-Evaluation and debugging layer: tracks failures such as persona drift,
+- **Evaluation and debugging layer:** tracks failures such as persona drift,
 memory loss, factual contradiction, inappropriate knowledge, style drift, and
 situational mismatch so creators can identify what failed instead of blindly
 rewriting the prompt.
@@ -435,9 +403,11 @@ first place. At the same time, using an LLM creates the consistency problem this
 project is designed to investigate, making generative AI both the enabling
 technology and the object of evaluation.
 
----
+</details>
 
-## Milestones Roadmap
+## Milestones
+
+The course had four checkpoints (CP1 to CP4).
 
 | Checkpoint | Target | Deliverables |
 | --- | --- | --- |
@@ -448,9 +418,7 @@ technology and the object of evaluation.
 
 > CP3 delivered the spec-only character runtime and the evaluation layer, and CP4 evaluated that layer. Memory and retrieval were planned as comparisons for CP4 but not built, and they are now future work.
 
----
-
-## Repository Structure
+## Repository structure
 
 ```
 README.md         This page
@@ -485,7 +453,13 @@ LICENSE           MIT License
   fixtures/       Small chat files for the import tests
 ```
 
----
+## Team
+
+| Name | GitHub | Role / Domain Ownership | Contact |
+| --- | --- | --- | --- |
+| Gawon Lim | @Gawonl2 | Team Lead, Tech Stack | gawonl2@illinois.edu |
+| Flynn Huynh | @FlinnH | Co-Lead, Prep & Debug, GitHub Management | fhuynh2@illinois.edu |
+| Kiara Gao | @hantarita | Co-Lead, Designer & Literature & Logistics | jiaqig11@illinois.edu |
 
 ## AI Use Disclosure
 
@@ -521,8 +495,6 @@ The app calls AI models itself. By default it uses Google's free tier:
 - In Settings, a creator can switch to gpt-oss:20b on their own computer through Ollama, or to another OpenAI-compatible service.
 
 Its prompts, output schemas, and model settings are in [app/prompts/](app/prompts/README.md).
-
----
 
 ## License
 
