@@ -463,7 +463,7 @@ LICENSE           MIT License
 /slides/          Checkpoint presentation decks, one folder per checkpoint
   cp1/, cp2/      The CP1 and CP2 decks and figures, and the CP2 slide plan
   cp3/            CP3_SLIDE_PLAN.md, the CP3 slide plan
-  cp4/            The CP4 deck and the CP4 slide plan
+  cp4/            The CP4 deck, as a PDF
 /validation/      CP2 prompting study, interviews, gap analysis, theory lens, and the chat receipts
 /prototype/       CP2 clickable prototype (frozen)
 /app/             The app, built in CP3, with the public demo mode added in CP4: run.sh, INSTALL.md, .env.example, requirements.txt

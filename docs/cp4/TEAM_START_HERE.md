@@ -68,7 +68,7 @@ The how-to has a [day-by-day plan](HOW_TO_FINISH_CP4.md#9-a-day-by-day-plan) you
 | [docs/FINAL_REPORT.md](../FINAL_REPORT.md) | The report's skeleton | While writing |
 | [docs/study_materials/](../study_materials/README.md) | Templates for the test set, the scoring, and a study | While you make and score the test set |
 | [docs/figures/](../figures/README.md) | The charts, each with how it was made | After scoring |
-| [slides/cp4/CP4_SLIDE_PLAN.md](../../slides/cp4/CP4_SLIDE_PLAN.md) | The 8 slides | The last week |
+| [slides/cp4/](../../slides/cp4/) | The finished deck, as a PDF | The talk |
 | [AGENTS.md](../../AGENTS.md) | Rules for AI coding tools | Before a tool edits anything |
 | `.github/` | Issue and pull request templates, and the tests GitHub runs | They work by themselves |
 | [The CP4 milestone](https://github.com/FlinnH/IS492-CharacterAI-Team-Project/milestone/4) | The 8 issues, each with a checklist | To take and tick off work |

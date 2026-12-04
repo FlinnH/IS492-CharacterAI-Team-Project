@@ -44,7 +44,6 @@ KIT_FILES = [
     "docs/study_materials/answer_key_TEMPLATE.md",
     "docs/study_materials/error_analysis_TEMPLATE.md",
     "docs/figures/README.md",
-    "slides/cp4/CP4_SLIDE_PLAN.md",
     ".github/pull_request_template.md",
     ".github/ISSUE_TEMPLATE/task.md",
     ".github/ISSUE_TEMPLATE/decision.md",
