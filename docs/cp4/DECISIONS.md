@@ -11,7 +11,7 @@ The five items under "Decide first" are for your first meeting. After that, each
 | 1 | Track A (a user study) or Track B (a benchmark) | Track B | Track B |
 | 2 | The test set: how many chats, how we make them, who makes them | Real chats from the app, mistakes planted by hand, about 4 each | 15 GPT-written chats over 3 characters, mistakes planted by GPT and checked by code |
 | 3 | What we compare | A plain prompt versus our full judge, plus three knob tests | Plain prompt vs full pipeline, plus evidence, rules, model, and effort ablations |
-| 4 | Who does what, and by when | About 4 test chats and half the report each | |
+| 4 | Who does what, and by when | About 4 test chats and half the report each | Gawon: the toolkit, the book set, and the report draft. Kiara: the patient set, the slides, and submitting |
 | 5 | Two README promises we won't build | Edit those lines | Edit those lines |
 
 The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-CharacterAI-Team-Project/issues/102).
@@ -86,7 +86,7 @@ The place to talk about these is [issue 102](https://github.com/FlinnH/IS492-Cha
 - Flynn: the plain prompt versus the full judge, plus the three knobs. Drop the thinking-effort knob if the toolkit isn't there.
 - Gawon: the plain prompt versus the full pipeline. Ablations: the evidence check and the rule checks on and off (free, from the same runs), the judge model (3.5 vs 3.1 Flash-Lite), and the thinking effort (minimal, medium, high). Also a Jaccard check of run-to-run consistency. 3 runs each.
 - Kiara:
-- **Decided:** as Gawon wrote. analysis/run_eval.py runs it. After the error analysis, two follow-ups were added: a frontier judge (GPT-5.4) and a revised judge prompt (judge.v2). Both are in the report's section 5.7.
+- **Decided:** as Gawon wrote. analysis/run_eval.py runs it. After the error analysis, two follow-ups were added: a frontier judge (GPT-5.4) and a revised judge prompt (judge.v2). Both are in the report's section 5.4.
 - **Date:** Dec 1, 2026
 
 ### 4. Who does what, and by when
@@ -100,20 +100,20 @@ The owners are now Gawon and Kiara. Where a cell is filled in, it is only Flynn'
 | Setup: the team kit | Flynn. Done. |
 | Setup: the public link | Flynn. Done. |
 | Setup: the toolkit | Gawon. Done, in analysis/. |
-| Test set | Both, about 4 chats each |
-| Running the evaluation and the analysis | Gawon. Done. |
-| Final report (half each) | Gawon drafted it on Dec 1. Both read it through. |
-| Slides, demo recording, and the talk | Gawon or Kiara: ____ |
-| Final check and submit | Whoever submits: ____ |
+| Test set | Gawon: the book set, 15 chats. Kiara: the patient set, 20 chats. Done. |
+| Running the evaluation and the analysis | Gawon: the book set. Kiara: the patient set. Done. |
+| Final report | Gawon drafted it on Dec 1. Kiara added the patient results on Dec 2. Each reads the other's part. |
+| Slides and the live demo | Kiara. The slides are done. |
+| Final check and submit | Kiara |
 
-**Our deadlines:** CP4 is due Thu Dec 3, 2026, at ____ (the time on Canvas). The talk is on ____. Test set done by ____, results by ____, report draft by ____, slides by 11:59 PM the day before the talk. Meeting 2: ____ (Flynn's suggestion: around Mon Nov 30).
+**Our deadlines:** CP4 is due Thu Dec 3, 2026, and Canvas has the time. The talk is on Fri Dec 4, 2026, so the slides are due by 11:59 PM on Thu Dec 3.
 
 The how-to has a [day-by-day plan](HOW_TO_FINISH_CP4.md#9-a-day-by-day-plan) with suggested dates.
 
 **Recommended:** about 4 test chats each and half the report each. Every other chunk has one owner from start to finish.
 
-- **Decided:**
-- **Date:**
+- **Decided:** the owners in the table above. The demo is live on the public link, with no recording.
+- **Date:** Dec 3, 2026
 
 ### 5. Two README promises
 

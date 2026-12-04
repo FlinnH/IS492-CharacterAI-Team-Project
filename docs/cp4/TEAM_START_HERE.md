@@ -16,6 +16,8 @@ Before I left, I finished the working app (CP3), this team kit, a step-by-step g
 
 **Update, Dec 1, 2026 (Gawon):** Track B is done. The test set, the experiments, the scoring, the charts, and the report draft are in the repo. What's left is the slides, the talk, the reflections, and submitting.
 
+**Update, Dec 3, 2026 (Kiara):** The patient set, its results, and the slides are done. The talk is on Fri Dec 4. What's left is a last read of the report, one rehearsal, the reflections, and submitting.
+
 | Piece | Status | Notes and links |
 | --- | --- | --- |
 | Team kit | Done | This page, [the how-to](HOW_TO_FINISH_CP4.md), the templates, and the 8 issues. [The map](#the-map) lists them. |
@@ -23,11 +25,11 @@ Before I left, I finished the working app (CP3), this team kit, a step-by-step g
 | Toolkit | Done | Gawon built it in [analysis/](../../analysis/README.md): it makes the test set, runs the experiments, scores them, draws the charts, and builds the report PDF. |
 | Package polish | Mostly done | The charts, the scripts that rerun the numbers, and the README updates are in. [Section 7](HOW_TO_FINISH_CP4.md#7-the-package) lists what is left. |
 | Decisions | Done | Track B, decided Dec 1. [DECISIONS.md](DECISIONS.md), [issue 102][102]. |
-| Test set | Done | 15 chats over 3 characters, with 60 planted mistakes and 24 decoys: [the benchmark](../study_materials/README.md). [Issue 104][104]. |
-| Evaluation | Done | 8 experiments of 3 runs each, two of them follow-ups, scored as 13 configurations. The numbers are in [tables.md](../study_materials/benchmark/results/tables.md). [Issue 105][105]. |
-| Report | Draft done | [FINAL_REPORT.md](../FINAL_REPORT.md) and its [PDF](../FINAL_REPORT.pdf), about 4,200 words. Please read it through. [Issue 106][106]. |
-| Slides | To do | The [slide plan](../../slides/cp4/CP4_SLIDE_PLAN.md) now says what each slide shows, with the real numbers. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk), [issue 107][107]. |
-| Talk | To do | One timed rehearsal. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk). |
+| Test set | Done | Book set: 15 chats over 3 characters, with 60 planted mistakes and 24 decoys: [the benchmark](../study_materials/README.md). Patient set: 20 chats over 4 patients, with 80 planted mistakes and 32 decoys: [the patient set](../study_materials/benchmark_patient/README.md). [Issue 104][104]. |
+| Evaluation | Done | 8 experiments of 3 runs each, two of them follow-ups, scored as 13 configurations. The numbers are in [tables.md](../study_materials/benchmark/results/tables.md). The patient set has its own [tables.md](../study_materials/benchmark_patient/results/tables.md). [Issue 105][105]. |
+| Report | Draft done | [FINAL_REPORT.md](../FINAL_REPORT.md) and its [PDF](../FINAL_REPORT.pdf), about 4,330 words with tables, without references and appendices. Please read it through. [Issue 106][106]. |
+| Slides | Done | 8 slides and 2 backup slides, in [slides/cp4/](../../slides/cp4/). [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk), [issue 107][107]. |
+| Talk | To do | Fri Dec 4, with a live demo on the public link. One timed rehearsal is left. [Section 6](HOW_TO_FINISH_CP4.md#6-the-slides-and-the-talk). |
 | Reflections | To do | One each. [Section 8](HOW_TO_FINISH_CP4.md#8-submitting). |
 | Submission | To do | [Section 8](HOW_TO_FINISH_CP4.md#8-submitting), [issue 108][108]. |
 
