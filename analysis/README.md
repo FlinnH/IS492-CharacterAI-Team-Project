@@ -8,8 +8,10 @@ Scripts for the CP4 benchmark. They live outside `app/`, so they never change th
 | `run_eval.py` | Runs every experiment in `eval_config.json`, 3 times each, with a fresh database per run | Gemini (or OpenAI if no Gemini key) |
 | `score.py` | Scores every run against the answer keys: precision, recall, F1, bootstrap intervals, win rates, Jaccard consistency, cost, latency, and the error analysis | No |
 | `figures.py` | Draws the charts in `docs/figures/` from `results/summary.json` | No |
+| `patient_benchmark.py` | Builds, runs, and scores the second domain, four simulated patients ([its README](../docs/study_materials/benchmark_patient/README.md)) | Gemini, for `run` |
+| `both_domains.py` | Scores the two domains side by side and together, into `docs/study_materials/both_domains.md`, and draws fig9 and fig10 | No |
 | `architecture_diagram.py` | Draws `docs/figures/fig0_architecture.png`, the architecture diagram in the report | No |
-| `report_to_latex.py` | Turns `docs/FINAL_REPORT.md` into `docs/report/FINAL_REPORT.tex`, and with `--pdf`, into `docs/FINAL_REPORT.pdf` | No |
+| `report_to_latex.py` | Turns `docs/FINAL_REPORT.md` into `docs/report/FINAL_REPORT.tex`, and with `--pdf`, into `docs/FINAL_REPORT.pdf`, in the official ACL paper style (`docs/report/acl.sty`, from [acl-org/acl-style-files](https://github.com/acl-org/acl-style-files)) | No |
 | `keys.py` | Finds the API keys without printing them | No |
 
 ## How to run it

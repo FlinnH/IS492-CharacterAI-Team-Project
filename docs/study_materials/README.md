@@ -15,7 +15,9 @@ We picked Track B ([decision 1](../cp4/DECISIONS.md#1-track-a-or-track-b)). The 
 | [benchmark/results/](benchmark/results/) | Every run of every configuration, plus `summary.json`, `tables.md`, and `error_analysis.md` |
 | [benchmark/plan.json](benchmark/plan.json) and [benchmark/generation_log.jsonl](benchmark/generation_log.jsonl) | Which category went on which turn, and every generation call with its tokens and time |
 
-The baselines, the ablations, and the metrics are described in section 4 of [the final report](../FINAL_REPORT.md), and the scripts that make and score all of it are in [analysis/](../../analysis/README.md). The two follow-up experiments (a GPT-5.4 judge and the judge.v2 prompt) are in `results/strong_gpt/` and `results/judge_v2/`, and in section 5.7 of the report.
+The baselines, the ablations, and the metrics are described in section 4 of [the final report](../FINAL_REPORT.md), and the scripts that make and score all of it are in [analysis/](../../analysis/README.md). The two follow-up experiments (a GPT-5.4 judge and the judge.v2 prompt) are in `results/strong_gpt/` and `results/judge_v2/`, and in section 5.4 of the report.
+
+The second domain, four simulated patients, is in [benchmark_patient/](benchmark_patient/README.md), with the same layout: 20 chats, 80 planted mistakes, and 32 decoys. [both_domains.md](both_domains.md) scores the two domains side by side and together.
 
 [protocol.md](protocol.md) is Kiara's Track A draft. We didn't run it for CP4, and it is kept for the follow-up user study.
 

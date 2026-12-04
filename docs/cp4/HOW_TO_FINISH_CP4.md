@@ -553,7 +553,7 @@ Before you submit, delete the comments, the Owner lines, and the Suggested lengt
 
 ## 6. The slides and the talk
 
-The talk is 8 slides in 8 minutes or less. [CP4_SLIDE_PLAN.md](../../slides/cp4/CP4_SLIDE_PLAN.md) has a row for each slide, with what the course wants on it.
+The talk is 8 slides in 8 minutes or less. [CP4_REQUIREMENTS.md](CP4_REQUIREMENTS.md#the-talk-8-slides-8-minutes-or-less) has a row for each slide, with what the course wants on it. The finished deck is in [slides/cp4/](../../slides/cp4/).
 
 Please plan the talk without me. I may not be back in time.
 
