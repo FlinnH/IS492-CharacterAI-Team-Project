@@ -20,7 +20,7 @@ OUT = ROOT / "docs" / "figures" / "fig0_architecture.png"
 INK = "#0b0b0b"
 INK_2 = "#52514e"
 EDGE = "#a9a8a2"
-SURFACE = "#fcfcfb"
+SURFACE = "white"
 CODE_FILL = "#f1f0ec"   # code only, no model
 AI_FILL = "#dbe8f8"     # calls a model
 AI_EDGE = "#2a78d6"
@@ -32,9 +32,9 @@ HUMAN_EDGE = "#eb6834"
 
 def box(ax, x, y, w, h, title, body, fill=CODE_FILL, edge=EDGE):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.004,rounding_size=0.012",
-                                linewidth=1.1, edgecolor=edge, facecolor=fill, zorder=2))
-    ax.text(x + w / 2, y + h - 0.024, title, ha="center", va="top", fontsize=7.6, fontweight="bold", color=INK, zorder=3)
-    ax.text(x + w / 2, y + h - 0.064, body, ha="center", va="top", fontsize=6.3, color=INK_2, linespacing=1.35, zorder=3)
+                                linewidth=0.7, edgecolor=edge, facecolor=fill, zorder=2))
+    ax.text(x + w / 2, y + h - 0.024, title, ha="center", va="top", fontsize=7.8, fontweight="bold", color=INK, zorder=3)
+    ax.text(x + w / 2, y + h - 0.064, body, ha="center", va="top", fontsize=6.6, color=INK, linespacing=1.15, zorder=3)
 
 
 def arrow(ax, start, end, style="-|>", rad=0.0):
@@ -44,12 +44,13 @@ def arrow(ax, start, end, style="-|>", rad=0.0):
 
 def band(ax, y, h, label):
     ax.add_patch(FancyBboxPatch((0.01, y), 0.98, h, boxstyle="round,pad=0.004,rounding_size=0.01",
-                                linewidth=0.8, edgecolor="#e4e3de", facecolor="#f7f7f4", zorder=0))
+                                linewidth=0.8, edgecolor="#c9c8c3", facecolor="white", zorder=0))
     ax.text(0.025, y + h - 0.018, label, ha="left", va="top", fontsize=8.2, fontweight="bold", color=INK)
 
 
 def main() -> None:
-    fig = plt.figure(figsize=(9.0, 5.6), facecolor=SURFACE)
+    plt.rcParams["font.family"] = "STIXGeneral"
+    fig = plt.figure(figsize=(6.5, 4.5), facecolor=SURFACE)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
@@ -60,10 +61,10 @@ def main() -> None:
     h, top = 0.19, 0.735
     cols = [(0.025, 0.17), (0.218, 0.14), (0.381, 0.2), (0.604, 0.17), (0.797, 0.183)]
     box(ax, cols[0][0], top, cols[0][1], h, "Browser screens", "Spec editor\nRun Test Cases, Free Chat\nFlag review\nCompare runs, Settings")
-    box(ax, cols[1][0], top, cols[1][1], h, "FastAPI server", "main.py routes\nJSON and\nserver-sent events\n(demo.py in demo mode)")
+    box(ax, cols[1][0], top, cols[1][1], h, "FastAPI server", "main.py routes\nJSON and\nserver-sent events\n(demo.py: demo mode)")
     box(ax, cols[2][0], top, cols[2][1], h, "Services", "specs: versioned spec, line IDs\nruntime: plays the character\njudge + rules + evidence\nrecheck, review")
     box(ax, cols[3][0], top, cols[3][1], h, "Gateway", "call spacing, daily cap\nretries, fallback model\nredaction\none log row per attempt")
-    box(ax, cols[4][0], top, cols[4][1], h, "Model providers", "Gemini 3.1 Flash-Lite: character\nGemini 3.5 Flash-Lite: judge\nor Ollama, or any\nOpenAI-compatible service",
+    box(ax, cols[4][0], top, cols[4][1], h, "Model providers", "Gemini 3.1 (character)\nGemini 3.5 (judge)\nor any other\nOpenAI-compatible service",
         fill=AI_FILL, edge=AI_EDGE)
     for (x1, w1), (x2, _) in zip(cols, cols[1:]):
         arrow(ax, (x1 + w1, top + h / 2), (x2, top + h / 2))
@@ -110,7 +111,7 @@ def main() -> None:
             arrow(ax, (x - gap, y + h2 / 2), (x, y + h2 / 2))
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(OUT, dpi=220, facecolor=SURFACE)
+    fig.savefig(OUT, dpi=400, facecolor=SURFACE)
     print(f"wrote {OUT}")
 
 
